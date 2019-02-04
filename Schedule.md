@@ -3,8 +3,6 @@
 - Homework and readings are due *on the week they are mentioned*.
 - Reading responses are due *the day before the class*.
 
-***
-
 ## Table of contents
 - [1 - 06/02 - Introduction](#week-1)
 - [2 - 13/02 - Unity basics](#week-2)
@@ -15,12 +13,12 @@
 - [7 - 20/03 - Gallery Opening](#week-7)
 - Spring Break
 - [8 - 03/04 - Project Design & Development](#week-8)
-- [9 - 10/04 - Principles & exhibition and curation](#week-9)
-- [10 - 17/04 - Work Session](#week-10)
-- [11 - 24/04 - Project presentation and review](#week-11)
-- [12 - 03/05 - Museum Visit](#week-12)
-- [13 - 10/05 - Design & accessibility in public and digital spaces](#week-13)
-- [14 - 17/05 - Museums & online technology](#week-14)
+- [9 - 10/04 - Museums and Education](#week-9)
+- [10 - 17/04 - Museum visit](#week-10)
+- [11 - 24/04 - Work Session](#week-11)
+- [12 - 03/05 - Project presentation and review](#week-12)
+- [13 - 10/05 - Museums & online technology](#week-13)
+- [14 - 17/05 - Exhibiting digital artworks](#week-14)
 - [15 - 24/05 - Design presentations & conclusion](#week-15)
 
 ***
@@ -47,168 +45,284 @@
 #### Week 2
 
 ##### Readings
-- Sutherland, I. *The Ultimate Display*.
-- Azuma, R. T., *A Survey of Augmented Reality*.
-- Unity, *Unity Tutorials - Interface Essentials*, videos 1 - 7
+- [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
+- [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
+- [*Unity Tutorials - Interface Overview*](https://unity3d.com/learn/tutorials/topics/interface-essentials/interface-overview?playlist=17090), videos 1 - 8.
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 
 ##### Homework
+- Build an application that exposes an object's story.
+  - **MINUMUM** Develop a simple screen interaction which cycles through at least 4 images and 4 texts providing context to that object. Follow the online tutorial for the code, but use your own assets and descriptions to create your own narrative.
+  - **EXTRA** Integrate audio/video files, playback and volume control.
 
 ##### Lecture
+- Augmented Reality, past, present and future
 
 ##### Technical
+- ARKit and ARCore
+- Build systems for iOS and Android
+- Procedural instantiation and modification of GameObjects
+- Importing Assets in Unity
 
 ***
 
 #### Week 3
 
 ##### Readings
+- [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
+- [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
+- [*Computers as Theater*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Laurel_ComputersAsTheater.pdf), Brenda Laurel, Addison-Wesley, 2014, pp.1-16.
 
 ##### Homework
+- Develop an AR application which allows your user to position multiple objects around the physical world.
+  - **MINIMUM** The objects that you choose should tell a broader story through their relationship. You should implement an input for your user to place objects, and UI components to provide feedback and information.
+  - **EXTRA** Allow the user to manipulate the objects after having placed them.
 
 ##### Lecture
+- Interaction design and interface design
+- The interface effect
+- Virtual objects and cybernetics
 
 ##### Technical
+- UI and Canvas in Unity
+- Event System and Touch Inputs
+- AR Markers
 
 ***
 
 #### Week 4
 
 ##### Readings
+- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
+- [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMusem.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
+- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
+- Develop an application with ARKit using a marker to tell a story about a particular place or object.
+  - **MINIMUM** You can use text, images, 3D models and/or sound.
+  - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
 
 ##### Lecture
+- The purpose of the museum
+- The museum object, the object in the museum
+- Overview of technology use in museums
 
 ##### Technical
+- ARKit visualization and spatialization
+- Best practices in AR
+- Unity Animation
 
 ***
 
 #### Week 5
 
 ##### Readings
+- [*What Art Is and Where It Belongs*](https://www.e-flux.com/journal/10/61356/what-art-is-and-where-it-belongs/), Paul Chan, e-flux, 2009.
+- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
+- Develop an application with ARKit that takes into account the space in which the user stands, telling a story around the built environment, the natural environment, the social environment and the media environment.
+  - **MINIMUM** Implement one storyline, using multimedia content (2D, 3D and sound)
+  - **EXTRA** Implement multiple storylines that the user can switch between at any time.
 
 ##### Lecture
+- Art in space
+- The purpose of the art gallery
 
 ##### Technical
+- ARKit Sessions
+- ARKit multi-users
+- Unity Scene Management
 
 ***
 
 #### Week 6
 
 ##### Readings
+- [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
+- [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
 
 ##### Homework
+- Choose an application developed by one of your classmates and modify it (e.g. adding new marker detection, device orientation, UI elements, virtual object manipulation, etc.). Think about how you're enriching the original intent.
+  - **MINIMUM** Add at least three assets and one more feature.
+  - **EXTRA** Add at least six assets and two more features.
 
 ##### Lecture
+- Visit to Zönoteka, meeting with the curator and head of installation
+- The art exhibition
 
 ##### Technical
+- none
 
 ***
 
 #### Week 7
 
 ##### Readings
+- [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
+- [*Is a Museum a Factory?*](https://www.e-flux.com/journal/07/61390/is-a-museum-a-factory/), Hito Steyerl, e-flux, 2009.
+- [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterpublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
 
 ##### Homework
+- Come up with a short draft of an idea for your gallery project: concept, purpose, technology. Post it on the class website and be ready to talk about it in class.
 
 ##### Lecture
+- The sociology of art
+- User experiences and user stories
+- Group formation
 
 ##### Technical
+- Advanced Programming in Unity
+
+***
+
+**SPRING BREAK**
+
+**SPRING BREAK**
+
+**SPRING BREAK**
 
 ***
 
 #### Week 8
 
 ##### Readings
+- [*Tlön, Uqbar, Orbis Tertius*](http://art.yale.edu/file_columns/0000/0066/borges.pdf), José Luis Borges, in Fictions, 1961.
 
 ##### Homework
+- none
 
 ##### Lecture
+- Design document and Technical specification
+- Digital accessibility
 
 ##### Technical
+- Work session on design and technical documents
 
 ***
 
 #### Week 9
 
 ##### Readings
+- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
+- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
 
 ##### Homework
+- Present your design and technical documents.
+- Show the progress you've made on your project.
 
 ##### Lecture
+- The educational mission of museums
+- Games for learning
 
 ##### Technical
+-
 
 ***
 
 #### Week 10
 
 ##### Readings
+- [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Homework
+- Research on the Bauhaus (as a school, an ideology, a cultural influence, etc.) before the visit, and post your findings on your blog. After the visit, write a follow up to that post about what you learned during the visit, and what the visit left out.
 
 ##### Lecture
+- Museum visit
 
 ##### Technical
+- none
 
 ***
 
 #### Week 11
 
 ##### Readings
+- TBD
 
 ##### Homework
+- Make significant progress on your prototype. Come prepared to show it in class.
 
 ##### Lecture
+- Work session
 
 ##### Technical
+- Work session
 
 ***
 
-#### Week 12
+### Week 12
+##### Project Presentation
+
+**Project due**
 
 ##### Readings
+- none
 
 ##### Homework
+- Complete your design and technical specification.
 
 ##### Lecture
+- Project review
+- Final project presentation
 
 ##### Technical
+- Photoshop, InDesign and Illustrator
 
 ***
 
 #### Week 13
 
 ##### Readings
+- [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
+- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
+- Choose a museum website, explore its contents and write a blog post listing:
+  - the online-first *features* (user accounts, interactive maps and plans)
+  - the online-first *content* (collections, informations, downloadable assets)
 
 ##### Lecture
+- Museums and online technology
 
 ##### Technical
+- Beyond Unity, HTTP and APIs
+- Accessing museums databases through Unity
 
 ***
 
 #### Week 14
 
 ##### Readings
+- [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://books.google.de/books?hl=en&lr=&id=6noWDAAAQBAJ&oi=fnd&pg=PP1&dq=Circulating+Contexts:+Curating+Media/Net/Art&ots=RYZ4W7BzWt&sig=Ytju53OFplw5YyZ4hQaW7uLs1LI&redir_esc=y#v=onepage&q=Circulating%20Contexts%3A%20Curating%20Media%2FNet%2FArt&f=false), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
+- [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
 
 ##### Homework
+- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Write a short response about the appropriateness of the presentation method. Did it feel like an artwork? Did it feel representative of its context?
 
 ##### Lecture
+- Digital technology as an artwork
+- Exhibiting digital artworks
+- Archiving and conserving digital artworks
 
 ##### Technical
+- 3D scanning
+- Photogrammetry
 
 ***
 
 #### Week 15
 
 ##### Readings
+- none
 
 ##### Homework
+- none
 
 ##### Lecture
+- Final session
+- Presentation of projects
 
 ##### Technical
+- none
