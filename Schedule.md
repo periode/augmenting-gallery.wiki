@@ -51,6 +51,8 @@
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 
 ##### Homework
+- Create a GitHub account.
+- Setup a blog.
 - Build an application that exposes an object's story.
   - **MINUMUM** Develop a simple screen interaction which cycles through at least 4 images and 4 texts providing context to that object. Follow the online tutorial for the code, but use your own assets and descriptions to create your own narrative.
   - **EXTRA** Integrate audio/video files, playback and volume control.
