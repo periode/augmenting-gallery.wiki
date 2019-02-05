@@ -3,5 +3,6 @@
 ## Class resources
 
 - [Schedule](https://github.com/periode/augmenting-gallery/wiki/Schedule)
-- [Projects](https://github.com/periode/augmenting-gallery/wiki/Projects)
+- [Assignments Guidelines](https://github.com/periode/augmenting-gallery/wiki/Assignments)
+- [Student blogs](https://github.com/periode/augmenting-gallery/wiki/Resources)
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources)

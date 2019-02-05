@@ -54,8 +54,8 @@
 - Create a GitHub account.
 - Setup a blog.
 - Build an application that exposes an object's story.
-  - **MINUMUM** Develop a simple screen interaction which cycles through at least 4 images and 4 texts providing context to that object. Follow the online tutorial for the code, but use your own assets and descriptions to create your own narrative.
-  - **EXTRA** Integrate audio/video files, playback and volume control.
+  - **MINUMUM** Develop a simple screen interaction which displays at least 4 images on input and 4 snippets of text providing context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative.
+  - **EXTRA** Integrate audio files.
 
 ##### Lecture
 - Augmented Reality, past, present and future
@@ -135,6 +135,7 @@
 - ARKit Sessions
 - ARKit multi-users
 - Unity Scene Management
+- 3D Modeling in Blender
 
 ***
 
