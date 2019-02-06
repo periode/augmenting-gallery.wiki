@@ -4,5 +4,5 @@
 
 - [Schedule](https://github.com/periode/augmenting-gallery/wiki/Schedule)
 - [Assignments Guidelines](https://github.com/periode/augmenting-gallery/wiki/Assignments)
-- [Student blogs](https://github.com/periode/augmenting-gallery/wiki/Resources)
+- [Student blogs](https://github.com/periode/augmenting-gallery/wiki/Blog)
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources)
