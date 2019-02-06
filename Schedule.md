@@ -53,9 +53,10 @@
 ##### Homework
 - Create a GitHub account.
 - Setup a blog.
+- Add your blog in the [Blog section](https://github.com/periode/augmenting-gallery/wiki/Blog).
 - Build an application that exposes an object's story.
-  - **MINUMUM** Develop a simple screen interaction which displays at least 4 images on input and 4 snippets of text providing context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative.
-  - **EXTRA** Integrate audio files.
+  - **MINUMUM** Develop a simple screen interaction which displays at least 4 images on input and 4 snippets of text providing context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type).
+  - **EXTRA** Integrate audio/video files.
 
 ##### Lecture
 - Augmented Reality, past, present and future
