@@ -1,1 +1,2 @@
 - [pierre](https://pierredepaz.net)
+- [ivory] (https://ivorygallery.wordpress.com/)
