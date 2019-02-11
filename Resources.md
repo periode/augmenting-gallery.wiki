@@ -9,3 +9,11 @@
 - [ProBuilder](http://www.procore3d.com/probuilder/) - 3D Modeling made easy.
 - [QLone](https://www.qlone.pro/) - 3D Scanning
 - [GitHub Learning Lab](https://lab.github.com/) - Learn GitHub easily.
+
+#### 3D Models
+
+- [SketchFab](https://sketchfab.com/features/download)
+- [Clara.io](https://clara.io/library)
+- [TurboSquid](https://www.turbosquid.com)
+- [Thingiverse](https://www.thingiverse.com/)
+- [CGTrader](https://www.cgtrader.com/)
