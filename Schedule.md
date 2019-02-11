@@ -53,9 +53,11 @@
 ##### Homework
 - Create a GitHub account.
 - Setup a blog.
-- Add your blog in the [Blog section](https://github.com/periode/augmenting-gallery/wiki/Blog).
+- Send me your GitHub username; I will add you to the website and you will be able to edit the [Blog section](https://github.com/periode/augmenting-gallery/wiki/Blog) in order to add your blog.
 - Build an application that exposes an object's story.
-  - **MINUMUM** Develop a simple screen interaction which displays at least 4 images on input and 4 snippets of text providing context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type, then click Apply). Once you have your image selected as a Sprite, you can add it to the *AppManager* GameObject.
+  - [Download the scaffolding](https://github.com/periode/augmenting-gallery/raw/master/code/01_Augmented_Scaffolding_ObjectStory.zip). Unzip it and open it in Unity.
+  - When you click play, the webcam turns on, and you can click on the different buttons to bring up different texts and images.
+  - **MINUMUM** Create a simple narrative in which you display at least 4 images on input and 4 snippets of text in order to provide context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type, then click Apply). Once you have your image selected as a Sprite, you can add it to the *AppManager* GameObject's relevant field.
   - **EXTRA** Integrate audio/video files.
 
 ##### Lecture
