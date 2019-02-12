@@ -1,3 +1,4 @@
 - [pierre](https://pierredepaz.net)
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
+- [mar] (www.augmentingthegallery.tumblr.com/)
