@@ -1,0 +1,1 @@
+My blog url is www.augmentingthegallery.tumblr.com
