@@ -1,5 +1,5 @@
 - [pierre](https://pierredepaz.net)
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
-- [mar](http://augmentingthegallery.tumblr.com/)
-- [mickey](https://mickeysinteractiveblog.wordpress.com/)
+- [mar](www.augmentingthegallery.tumblr.com/)
+- [jumana](https://jumanaisthename.tumblr.com/)
