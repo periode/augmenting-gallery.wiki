@@ -2,4 +2,4 @@
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
 - [mar](http://augmentingthegallery.tumblr.com/)
-- [mickey] (https://mickeysinteractiveblog.wordpress.com/)
+- [mickey](https://mickeysinteractiveblog.wordpress.com/)
