@@ -7,3 +7,7 @@
 - [Student blogs](https://github.com/periode/augmenting-gallery/wiki/Blog)
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources)
 
+## Class Apple ID
+
+ID: augmenting.gallery@gmail.com
+PW: AugmentedPassword2019
