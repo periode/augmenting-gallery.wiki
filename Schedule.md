@@ -79,9 +79,10 @@
 - [*Computers as Theater*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Laurel_ComputersAsTheater.pdf), Brenda Laurel, Addison-Wesley, 2014, pp.1-16.
 
 ##### Homework
-- Develop an AR application which allows your user to position multiple objects around the physical world.
-  - **MINIMUM** The objects that you choose should tell a broader story through their relationship. You should implement an input for your user to place objects, and UI components to provide feedback and information.
-  - **EXTRA** Allow the user to manipulate the objects after having placed them.
+- Develop an AR application which allows your user to position at least 8 different objects around the physical world.
+  - **MINIMUM** The most important part of the homework this week is to be able to properly export a project from Unity into your device (iPhone or iPad). It is complicated the first time to set everything up, but if it has worked once, you're good to go for the rest of the semester!
+  - **MINIMUM** The objects that you choose should tell a broader story through their relationship. Think of the features we discussed in class (when was it made, how was it made, where was it made, etc.), in order to choose an interesting set of relationships between objects. You can find some websites for 3D models in the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) page.
+  - **EXTRA** Implement an input for your user to place objects, and UI components to provide feedback and information.
 
 ##### Lecture
 - Interaction design and interface design
