@@ -6,3 +6,4 @@
 - [gilad](https://www.tumblr.com/blog/augmentinggallerieswithgilad)
 - [hoya](https://hoyayayacom.wordpress.com)
 - [ava](https://silly--boi.tumblr.com)
+- [shalini] (https://wordpress.com/view/augmentedrealitypress.wordpress.com)
