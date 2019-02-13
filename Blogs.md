@@ -1,4 +1,3 @@
-- [pierre](https://pierredepaz.net)
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
 - [mar](www.augmentingthegallery.tumblr.com/)
@@ -7,3 +6,4 @@
 - [hoya](https://hoyayayacom.wordpress.com)
 - [ava](https://silly--boi.tumblr.com)
 - [shalini](https://wordpress.com/view/augmentedrealitypress.wordpress.com)
+- [angelica](https://wp.nyu.edu/angelicarichardson/)
