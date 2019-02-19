@@ -104,9 +104,9 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Develop an application with ARKit using Canvas UI to place text and images around the world.
-  - **MINIMUM** Place three different texts and three different images.
-  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story.
+- Develop an application with ARKit using Canvas UI to place text and images around the world in order to constitute a guide for a place that never existed. Think about how these tell a story about this palce. Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Is it fiction, documentary or poetry? 
+  - **MINIMUM** Place five different texts and five different images.
+  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
 
 
 ##### Lecture
@@ -128,7 +128,7 @@
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
-- Develop an application with ARKit that takes into account the space in which the user stands, telling a story around the built environment, the natural environment, the social environment and the media environment.
+- Develop an application with ARKit that starts from one image. Populate it 
   - **MINIMUM** You can use text, images, 3D models and/or sound, with at least one AR Marker
   - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
 
