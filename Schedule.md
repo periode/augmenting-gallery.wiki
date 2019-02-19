@@ -92,7 +92,7 @@
 ##### Technical
 - UI and Canvas in Unity
 - Event System and Touch Inputs
-- AR Markers
+- ARKit Remote
 
 ***
 
@@ -104,9 +104,10 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Develop an application with ARKit using a marker to tell a story about a particular place or object.
-  - **MINIMUM** You can use text, images, 3D models and/or sound.
-  - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
+- Develop an application with ARKit using Canvas UI to place text and images around the world.
+  - **MINIMUM** Place three different texts and three different images.
+  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story.
+
 
 ##### Lecture
 - The purpose of the museum
@@ -115,7 +116,7 @@
 
 ##### Technical
 - ARKit visualization and spatialization
-- Best practices in AR
+- AR Markers
 - Unity Animation
 
 ***
@@ -128,8 +129,8 @@
 
 ##### Homework
 - Develop an application with ARKit that takes into account the space in which the user stands, telling a story around the built environment, the natural environment, the social environment and the media environment.
-  - **MINIMUM** Implement one storyline, using multimedia content (2D, 3D and sound)
-  - **EXTRA** Implement multiple storylines that the user can switch between at any time.
+  - **MINIMUM** You can use text, images, 3D models and/or sound, with at least one AR Marker
+  - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
 
 ##### Lecture
 - Art in space
