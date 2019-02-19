@@ -1,6 +1,6 @@
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
-- [mar](www.augmentingthegallery.tumblr.com/)
+- [mar](https://augmentingthegallery.tumblr.com/)
 - [jumana](https://jumanaisthename.tumblr.com/)
 - [gilad](https://www.tumblr.com/blog/augmentinggallerieswithgilad)
 - [hoya](https://hoyayayacom.wordpress.com)
