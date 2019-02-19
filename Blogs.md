@@ -2,7 +2,7 @@
 - [sammy](https://sammy-ray.tumblr.com/)
 - [mar](https://augmentingthegallery.tumblr.com/)
 - [jumana](https://jumanaisthename.tumblr.com/)
-- [gilad](https://www.tumblr.com/blog/augmentinggallerieswithgilad)
+- [gilad](https://augmentinggallerieswithgilad.tumblr.com/)
 - [hoya](https://hoyayayacom.wordpress.com)
 - [ava](https://silly--boi.tumblr.com)
 - [shalini](https://wordpress.com/view/augmentedrealitypress.wordpress.com)
