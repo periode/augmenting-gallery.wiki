@@ -104,7 +104,7 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Develop an application with ARKit using Canvas UI to place text and images around the world in order to constitute a guide for a place that never existed. Think about how these tell a story about this palce. Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Is it fiction, documentary or poetry? 
+- Develop an application with ARKit using Canvas UI to place text and images around the world in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry? 
   - **MINIMUM** Place five different texts and five different images.
   - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
 
