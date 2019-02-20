@@ -9,4 +9,4 @@
 - [angelica](https://wp.nyu.edu/angelicarichardson/)
 - [swee](https://augment.persona.co/)
 - [smrithi](https://smrithinair.wordpress.com/)
-- [iva] (https://github.com/IvaTomevska)
+- [iva](https://github.com/IvaTomevska)
