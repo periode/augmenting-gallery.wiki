@@ -10,3 +10,4 @@
 - [swee](https://augment.persona.co/)
 - [smrithi](https://smrithinair.wordpress.com/)
 - [iva](https://github.com/IvaTomevska)
+- [tony](https://wp.nyu.edu/imny9001s19_tonywu/)
