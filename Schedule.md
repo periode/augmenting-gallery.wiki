@@ -14,9 +14,9 @@
 - Spring Break
 - [8 - 03/04 - Project Design & Development](#week-8)
 - [9 - 10/04 - Museums and Education](#week-9)
-- [10 - 17/04 - Museum visit](#week-10)
-- [11 - 24/04 - Work Session](#week-11)
-- [12 - 03/05 - Project presentation and review](#week-12)
+- [10 - 17/04 - Work Session](#week-10)
+- [11 - 24/04 - Project presentation and review](#week-11)
+- [12 - 03/05 - Museum4punkt0](#week-12)
 - [13 - 10/05 - Museums & online technology](#week-13)
 - [14 - 17/05 - Exhibiting digital artworks](#week-14)
 - [15 - 24/05 - Design presentations & conclusion](#week-15)
@@ -128,7 +128,7 @@
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
-- Develop an application with ARKit that starts from one image. Populate it 
+- Develop an application with ARKit that starts from one image. Populate it with interactable, multimedia content that relate to the image that you've chosen.
   - **MINIMUM** You can use text, images, 3D models and/or sound, with at least one AR Marker
   - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
 
@@ -140,7 +140,7 @@
 - ARKit Sessions
 - ARKit multi-users
 - Unity Scene Management
-- 3D Modeling in Blender
+- 3D Modeling
 
 ***
 
@@ -224,43 +224,28 @@
 - Games for learning
 
 ##### Technical
--
+- Beyond Unity, HTTP and APIs
+- Accessing museums databases through Unity
 
 ***
 
 #### Week 10
 
 ##### Readings
-- [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+- TBD
 
 ##### Homework
-- Research on the Bauhaus (as a school, an ideology, a cultural influence, etc.) before the visit, and post your findings on your blog. After the visit, write a follow up to that post about what you learned during the visit, and what the visit left out.
+- Make significant progress on your prototype. Come prepared to show and discuss it in class.
 
 ##### Lecture
-- Museum visit
+- Work session
 
 ##### Technical
-- none
+- Work session
 
 ***
 
 #### Week 11
-
-##### Readings
-- TBD
-
-##### Homework
-- Make significant progress on your prototype. Come prepared to show it in class.
-
-##### Lecture
-- Work session
-
-##### Technical
-- Work session
-
-***
-
-### Week 12
 ##### Project Presentation
 
 **Project due**
@@ -269,14 +254,31 @@
 - none
 
 ##### Homework
-- Complete your design and technical specification.
+- Finish, polish and test your project!
 
 ##### Lecture
 - Project review
 - Final project presentation
 
+***
+
+### Week 12
+
+##### Readings
+- [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+
+##### Homework
+- Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, uuser accounts, interactive maps or plans, etc.).
+- - How does it contribute to the museum's mission?
+- - Who is it aimed at?
+- - What did you find interesting?
+- - What would you improve?
+
+##### Lecture
+- Visit to Museum4punkt0
+
 ##### Technical
-- Photoshop, InDesign and Illustrator
+- none
 
 ***
 
@@ -287,16 +289,15 @@
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
-- Choose a museum website, explore its contents and write a blog post listing:
-  - the online-first *features* (user accounts, interactive maps and plans)
-  - the online-first *content* (collections, informations, downloadable assets)
+- Given your use-case, meet with your group and come up with a project proposal. Be ready it discuss it in class for feedback.
 
 ##### Lecture
 - Museums and online technology
 
 ##### Technical
-- Beyond Unity, HTTP and APIs
-- Accessing museums databases through Unity
+- 3D scanning
+- Photogrammetry
+
 
 ***
 
@@ -315,8 +316,7 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- 3D scanning
-- Photogrammetry
+- Photoshop, InDesign and Illustrator
 
 ***
 
