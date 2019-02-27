@@ -152,6 +152,10 @@
 - Pick one artwork, either displayed in Saint Agnes, or the Academic Center. Develop an application with ARKit which recognizes, and is centered around this image. Populate it with interactable, multimedia content that relate to the image that you've chosen. Think in terms of *user-center*, or *visitor-center*. What is one supposed to learn/feel/retain/do when presented with this image? How can you use image, text, sound and objects to reinforce/redirect or subvert that message?
   - **MINIMUM** Use one AR Image Anchor.
   - **EXTRA** Use multiple AR Image Anchor, and weave a narrative thread between them.
+- Write a blog post about your project, centered around these three questions:
+  - **What** did you do? (description)
+  - **Why** did you do it? (reasoning)
+  - **How** did you do it? (design and development decisions)
 
 ##### Lecture
 - Visit to Zönoteka, meeting with the curator and head of installation
