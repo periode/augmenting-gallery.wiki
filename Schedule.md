@@ -128,9 +128,7 @@
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
-- Develop an application with ARKit that starts from one image. Populate it with interactable, multimedia content that relate to the image that you've chosen.
-  - **MINIMUM** You can use text, images, 3D models and/or sound, with at least one AR Marker
-  - **EXTRA** Use multiple AR Markers seamlessly integrated in the environment.
+- none
 
 ##### Lecture
 - Art in space
@@ -138,7 +136,7 @@
 
 ##### Technical
 - ARKit Sessions
-- ARKit multi-users
+- ARKit Multi-users
 - Unity Scene Management
 - 3D Modeling
 
@@ -151,9 +149,9 @@
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
 
 ##### Homework
-- Choose an application developed by one of your classmates and modify it (e.g. adding new marker detection, device orientation, UI elements, virtual object manipulation, etc.). Think about how you're enriching the original intent.
-  - **MINIMUM** Add at least three assets and one more feature.
-  - **EXTRA** Add at least six assets and two more features.
+- Pick one artwork, either displayed in Saint Agnes, or the Academic Center. Develop an application with ARKit which recognizes, and is centered around this image. Populate it with interactable, multimedia content that relate to the image that you've chosen. Think in terms of *user-center*, or *visitor-center*. What is one supposed to learn/feel/retain/do when presented with this image? How can you use image, text, sound and objects to reinforce/redirect or subvert that message?
+  - **MINIMUM** Use one AR Image Anchor.
+  - **EXTRA** Use multiple AR Image Anchor, and weave a narrative thread between them.
 
 ##### Lecture
 - Visit to Zönoteka, meeting with the curator and head of installation
