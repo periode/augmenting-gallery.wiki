@@ -116,7 +116,6 @@
 
 ##### Technical
 - ARKit visualization and spatialization
-- AR Markers
 - Unity Animation
 
 ***
@@ -128,15 +127,15 @@
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
-- none
+- Find a partner for the homework next week. Read through the description of the homework and start developing a concept around it. What picture did you choose? What do you think it means? Why is it there? How would you convey its message through augmented reality?
 
 ##### Lecture
 - Art in space
 - The purpose of the art gallery
 
 ##### Technical
+- ARImage Anchor
 - ARKit Sessions
-- ARKit Multi-users
 - Unity Scene Management
 - 3D Modeling
 
