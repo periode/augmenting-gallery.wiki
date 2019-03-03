@@ -123,7 +123,7 @@
 #### Week 5
 
 ##### Readings
-- [*What Art Is and Where It Belongs*](https://www.e-flux.com/journal/10/61356/what-art-is-and-where-it-belongs/), Paul Chan, e-flux, 2009.
+- [*What Art Is and Where It Belongs*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Chan_WhatArtIs.pdf), Paul Chan, e-flux, 2009.
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
