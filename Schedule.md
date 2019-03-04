@@ -148,6 +148,8 @@
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
 
 ##### Homework
+- Read the [ad/venture press release](https://github.com/periode/augmenting-gallery/blob/master/resources/ad-venture_press_release.pdf).
+
 - Pick one artwork, either displayed in Saint Agnes, or the Academic Center. Develop an application with ARKit which recognizes, and is centered around this image. Populate it with interactable, multimedia content that relate to the image that you've chosen. Think in terms of *user-center*, or *visitor-center*. What is one supposed to learn/feel/retain/do when presented with this image? How can you use image, text, sound and objects to reinforce/redirect or subvert that message?
   - **MINIMUM** Use one AR Image Anchor.
   - **EXTRA** Use multiple AR Image Anchor, and weave a narrative thread between them.
@@ -181,7 +183,7 @@
 - Group formation
 
 ##### Technical
-- Advanced Programming in Unity
+- work session
 
 ***
 
