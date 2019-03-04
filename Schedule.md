@@ -12,10 +12,10 @@
 - [6 - 13/03 - Gallery Visit](#week-6)
 - [7 - 20/03 - Gallery Opening](#week-7)
 - Spring Break
-- [8 - 03/04 - Project Design & Development](#week-8)
-- [9 - 10/04 - Museums and Education](#week-9)
-- [10 - 17/04 - Work Session](#week-10)
-- [11 - 24/04 - Project presentation and review](#week-11)
+- [8 - 03/04 - Work Session](#week-8)
+- [9 - 10/04 - Project presentation and review](#week-9)
+- [10 - 17/04 - Museums and Education ](#week-10)
+- [11 - 24/04 - Project Design & Development](#week-11)
 - [12 - 03/05 - Museum4punkt0](#week-12)
 - [13 - 10/05 - Museums & online technology](#week-13)
 - [14 - 17/05 - Exhibiting digital artworks](#week-14)
@@ -137,9 +137,7 @@
 
 ##### Technical
 - ARImage Anchor
-- ARKit Sessions
-- Unity Scene Management
-- 3D Modeling
+- Unity Physics
 
 ***
 
@@ -175,7 +173,7 @@
 - [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterpublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
 
 ##### Homework
-- Come up with a short draft of an idea for your gallery project: concept, purpose, technology. Post it on the class website and be ready to talk about it in class.
+- Come up with a short draft of an idea for your gallery project: what do you want to do? why do you think it's worth doing it? how are you going to achieve it? Post it on the class website and be ready to talk about it in class.
 
 ##### Lecture
 - The sociology of art
@@ -204,51 +202,15 @@
 - none
 
 ##### Lecture
-- Design document and Technical specification
-- Digital accessibility
+- Make significant progress on your prototype. Come prepared to show and discuss it in class.
 
 ##### Technical
-- Work session on design and technical documents
+- Work session
 
 ***
 
 #### Week 9
 
-##### Readings
-- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
-- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
-
-##### Homework
-- Present your design and technical documents.
-- Show the progress you've made on your project.
-
-##### Lecture
-- The educational mission of museums
-- Games for learning
-
-##### Technical
-- Beyond Unity, HTTP and APIs
-- Accessing museums databases through Unity
-
-***
-
-#### Week 10
-
-##### Readings
-- TBD
-
-##### Homework
-- Make significant progress on your prototype. Come prepared to show and discuss it in class.
-
-##### Lecture
-- Work session
-
-##### Technical
-- Work session
-
-***
-
-#### Week 11
 ##### Project Presentation
 
 **Project due**
@@ -261,7 +223,52 @@
 
 ##### Lecture
 - Project review
-- Final project presentation
+
+##### Technical
+- Beyond Unity, HTTP and APIs
+- Accessing museums databases through Unity
+
+***
+
+#### Week 10
+
+##### Readings
+- [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
+- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
+
+##### Homework
+Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, uuser accounts, interactive maps or plans, etc.).
+- - How does it contribute to the museum's mission?
+- - Who is it aimed at?
+- - What did you find interesting?
+- - What would you improve?
+
+##### Lecture
+- The Virtual Museum
+- Beyond the walls of the museum
+- Internet and museums
+
+##### Lecture
+- 3D scanning
+- Photogrammetry
+
+***
+
+#### Week 11
+
+##### Readings
+- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
+- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
+
+##### Homework
+- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
+
+##### Lecture
+- The educational mission of museums
+- Games for learning
+
+##### Technical
+- ARKit Sessions and multi-users
 
 ***
 
@@ -271,11 +278,7 @@
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Homework
-- Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, uuser accounts, interactive maps or plans, etc.).
-- - How does it contribute to the museum's mission?
-- - Who is it aimed at?
-- - What did you find interesting?
-- - What would you improve?
+- none
 
 ##### Lecture
 - Visit to Museum4punkt0
@@ -288,30 +291,12 @@
 #### Week 13
 
 ##### Readings
-- [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
-- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
-
-##### Homework
-- Given your use-case, meet with your group and come up with a project proposal. Be ready it discuss it in class for feedback.
-
-##### Lecture
-- Museums and online technology
-
-##### Technical
-- 3D scanning
-- Photogrammetry
-
-
-***
-
-#### Week 14
-
-##### Readings
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://books.google.de/books?hl=en&lr=&id=6noWDAAAQBAJ&oi=fnd&pg=PP1&dq=Circulating+Contexts:+Curating+Media/Net/Art&ots=RYZ4W7BzWt&sig=Ytju53OFplw5YyZ4hQaW7uLs1LI&redir_esc=y#v=onepage&q=Circulating%20Contexts%3A%20Curating%20Media%2FNet%2FArt&f=false), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
 
 ##### Homework
-- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Write a short response about the appropriateness of the presentation method. Did it feel like an artwork? Did it feel representative of its context?
+- Given your use-case, meet with your group and complete your project proposal. Be ready it discuss it in class for feedback.
+- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Pick one artwork and write a short response on your blog post after having experience.
 
 ##### Lecture
 - Digital technology as an artwork
@@ -319,7 +304,23 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- Photoshop, InDesign and Illustrator
+- InDesign and Illustrator for documentation
+
+***
+
+#### Week 14
+
+##### Readings
+- none
+
+##### Homework
+- none
+
+##### Lecture
+- Work session
+
+##### Technical
+- none
 
 ***
 
@@ -329,7 +330,8 @@
 - none
 
 ##### Homework
-- none
+- Prepare your slides for in-person presentation.
+- Prepare a one-page poster as a hand-out.
 
 ##### Lecture
 - Final session
