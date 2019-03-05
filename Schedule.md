@@ -127,7 +127,7 @@
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 
 ##### Homework
-- Find a partner for the homework next week. Read through the description of the homework and start developing a concept around it.
+- Find a partner for the homework next week. Read through [the description of the homework](#week-6) and start developing a concept around it.
 - - Post a photo of the image you chose on your blog.
 - - Write a post explaining your thought process: What picture did you choose? What do you think it means? Why is it there? How do you intend to convey its message through augmented reality?
 
