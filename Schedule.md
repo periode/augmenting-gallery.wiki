@@ -278,6 +278,7 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 
 ##### Readings
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
 
 ##### Homework
 - none
