@@ -17,9 +17,9 @@
 - [10 - 17/04 - Museums and Education ](#week-10)
 - [11 - 24/04 - Project Design & Development](#week-11)
 - [12 - 03/05 - Museum4punkt0](#week-12)
-- [13 - 10/05 - Museums & online technology](#week-13)
-- [14 - 17/05 - Exhibiting digital artworks](#week-14)
-- [15 - 24/05 - Design presentations & conclusion](#week-15)
+- [13 - 08/05 - Museums & online technology](#week-13)
+- [14 - 15/05 - Exhibiting digital artworks](#week-14)
+- [15 - 22/05 - Design presentations & conclusion](#week-15)
 
 ***
 
