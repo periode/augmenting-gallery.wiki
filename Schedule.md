@@ -172,7 +172,7 @@
 ##### Readings
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 - [*Is a Museum a Factory?*](https://www.e-flux.com/journal/07/61390/is-a-museum-a-factory/), Hito Steyerl, e-flux, 2009.
-- [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterpublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
+- [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterPublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
 
 ##### Homework
 - Come up with a short draft of an idea for your gallery project: what do you want to do? why do you think it's worth doing it? how are you going to achieve it? Post it on the class website and be ready to talk about it in class.
