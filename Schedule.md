@@ -175,7 +175,7 @@
 - [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterPublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
 
 ##### Homework
-- Come up with a short draft of an idea for your gallery project. Post it on the class website and be ready to talk about it in class.
+- Come up with a short draft of an idea for your gallery project, along with one or more pictures that you will use as ImageAnchors. Post it on your blog and be ready to talk about it in class.
 - - What aspect of the exhibition do you want to highlight to the public? Which invisible parts do you relate to which visible parts?
 - - Why do you think this aspect is more interesting than others?
 - - How are you going to achieve it? Describe the broad technical details.
