@@ -8,6 +8,7 @@
 - [shalini](https://augmentedrealitypress.wordpress.com/)
 - [angelica](https://wp.nyu.edu/angelicarichardson/)
 - [swee](https://augment.persona.co/)
+- [spencer](https://www.tumblr.com/blog/augmentingthespencer)
 - [smrithi](https://smrithinair.wordpress.com/)
 - [iva](https://ivatomevska.home.blog/)
 - [tony](https://wp.nyu.edu/imny9001s19_tonywu/)
