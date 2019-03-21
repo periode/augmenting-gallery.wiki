@@ -104,7 +104,7 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry? 
+- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
   - **MINIMUM** Place five different texts and five different images.
   - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
 
@@ -208,7 +208,7 @@
 - none
 
 ##### Lecture
-- Make significant progress on your prototype. Come prepared to show and discuss it in class.
+- Meet at least once with your group and come up with a concrete idea. Come prepared to discuss and work on it in class.
 
 ##### Technical
 - Work session
@@ -243,7 +243,7 @@
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
-Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, uuser accounts, interactive maps or plans, etc.).
+Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, user accounts, interactive maps or plans, etc.).
 - - How does it contribute to the museum's mission?
 - - Who is it aimed at?
 - - What did you find interesting?
@@ -282,7 +282,7 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 
 ##### Readings
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
 
 ##### Homework
 - none
