@@ -238,6 +238,42 @@
 
 #### Week 10
 
+
+##### Readings
+- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
+- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
+
+##### Homework
+- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
+
+##### Lecture
+- The educational mission of museums
+- Games for learning
+
+##### Technical
+- ARKit Sessions and multi-users
+
+***
+
+#### Week 11
+
+##### Readings
+- [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
+
+##### Homework
+- none
+
+##### Lecture
+- Visit to Museum4punkt0
+
+##### Technical
+- none
+
+***
+
+### Week 12
+
 ##### Readings
 - [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
@@ -257,41 +293,6 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 ##### Lecture
 - 3D scanning
 - Photogrammetry
-
-***
-
-#### Week 11
-
-##### Readings
-- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
-- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
-
-##### Homework
-- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
-
-##### Lecture
-- The educational mission of museums
-- Games for learning
-
-##### Technical
-- ARKit Sessions and multi-users
-
-***
-
-### Week 12
-
-##### Readings
-- [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
-
-##### Homework
-- none
-
-##### Lecture
-- Visit to Museum4punkt0
-
-##### Technical
-- none
 
 ***
 
