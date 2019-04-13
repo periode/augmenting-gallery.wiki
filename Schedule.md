@@ -231,8 +231,7 @@
 - Project review
 
 ##### Technical
-- Beyond Unity, HTTP and APIs
-- Accessing museums databases through Unity
+- None
 
 ***
 
@@ -244,14 +243,15 @@
 - [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
 
 ##### Homework
-- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
+- Finish your gallery project and submit it on your blog.
 
 ##### Lecture
 - The educational mission of museums
 - Games for learning
 
 ##### Technical
-- ARKit Sessions and multi-users
+- Beyond Unity, HTTP and APIs
+- Accessing museums databases through Unity
 
 ***
 
@@ -304,7 +304,7 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 
 ##### Homework
 - Given your use-case, meet with your group and complete your project proposal. Be ready it discuss it in class for feedback.
-- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Pick one artwork and write a short response on your blog post after having experience.
+- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
 
 ##### Lecture
 - Digital technology as an artwork
@@ -322,7 +322,7 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 - none
 
 ##### Homework
-- none
+- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Pick one artwork and write a short response on your blog post after having experience.
 
 ##### Lecture
 - Work session
