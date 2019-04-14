@@ -239,8 +239,8 @@
 
 
 ##### Readings
-- [*Museum Education*](https://books.google.de/books?hl=en&lr=&id=DTIR--ad4DwC&oi=fnd&pg=PA340&dq=museum+education&ots=ExEfsODeXB&sig=Vypega3KnK57rZtc-fbMn5hYa5g#v=onepage&q=museum%20education&f=false), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
-- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://eric.ed.gov/?id=EJ766924), David Darts, Art Education vol. 59 pp. 6-12, 2006.
+- [*Museum Education*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumEducation.pdf), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
+- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Darts_Art_Education_Change.pdf), David Darts, Art Education vol. 59 pp. 6-12, 2006.
 
 ##### Homework
 - Finish your gallery project and submit it on your blog.
