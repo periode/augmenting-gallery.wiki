@@ -262,7 +262,10 @@
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
 
 ##### Homework
-- none
+- Modify the [API_Example](https://github.com/periode/augmenting-gallery/blob/master/code/API_Example.zip) project and:
+- - replace the search term
+- - display other information instead of/on top of the images
+- - **EXTRA** make the objects that you display interactable.
 
 ##### Lecture
 - Visit to Museum4punkt0
