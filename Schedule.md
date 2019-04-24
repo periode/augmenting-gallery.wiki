@@ -277,6 +277,24 @@
 
 ### Week 12
 
+# NO MEETING - INDIVIDUAL APPOINTMENTS WITH INSTRUCTOR
+
+##### Readings
+- None
+
+##### Homework
+- Make an appointment with your instructor and your group to discuss your project idea and scope
+
+##### Lecture
+- None
+
+##### Lecture
+- None
+
+***
+
+#### Week 13
+
 ##### Readings
 - [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
@@ -293,13 +311,13 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 - Beyond the walls of the museum
 - Internet and museums
 
-##### Lecture
+##### Technical
 - 3D scanning
 - Photogrammetry
 
 ***
 
-#### Week 13
+#### Week 14
 
 ##### Readings
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://books.google.de/books?hl=en&lr=&id=6noWDAAAQBAJ&oi=fnd&pg=PP1&dq=Circulating+Contexts:+Curating+Media/Net/Art&ots=RYZ4W7BzWt&sig=Ytju53OFplw5YyZ4hQaW7uLs1LI&redir_esc=y#v=onepage&q=Circulating%20Contexts%3A%20Curating%20Media%2FNet%2FArt&f=false), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
@@ -316,22 +334,6 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 
 ##### Technical
 - InDesign and Illustrator for documentation
-
-***
-
-#### Week 14
-
-##### Readings
-- none
-
-##### Homework
-- Visit [Net Art Anthology](https://anthology.rhizome.org/), and experience one of the artworks. Pick one artwork and write a short response on your blog post after having experience.
-
-##### Lecture
-- Work session
-
-##### Technical
-- none
 
 ***
 
