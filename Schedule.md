@@ -283,7 +283,9 @@
 - None
 
 ##### Homework
-- Make an appointment with your instructor and your group to discuss your project idea and scope
+- [Make an appointment](https://calendly.com/pierre-depaz/30min) with your instructor and your group to discuss your project idea and scope.
+- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
+- Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
 
 ##### Lecture
 - None
