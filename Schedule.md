@@ -349,7 +349,8 @@ Pick a museum that you like and/or that you've visited. Find out what they use i
 - Prepare a one-page poster as a hand-out.
 
 ##### Lecture
-- Final session
+- Course evaluations
+- Trial presentations in Annette Löseke's class
 - Presentation of projects
 
 ##### Technical
