@@ -9,7 +9,7 @@ The goal of the final pitch is to present the team at Museum4Punkt0 with interes
 - A finished, exhaustive version of your design document over multiple pages
 - Include some background research
 - Include some visuals (photos and/or diagrams)
-- Include a simi
+- Include a similar use case
 
 #### 3 - A handout
 - A *one-page* summary of your complete report
