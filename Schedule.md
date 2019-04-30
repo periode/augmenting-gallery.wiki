@@ -302,11 +302,8 @@
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
-Pick a museum that you like and/or that you've visited. Find out what they use in terms of digital technologies (websites, audio guides, user accounts, interactive maps or plans, etc.).
-- - How does it contribute to the museum's mission?
-- - Who is it aimed at?
-- - What did you find interesting?
-- - What would you improve?
+- Finalize your design document
+- Start working on your technical prototype and come ready to discuss it in class.
 
 ##### Lecture
 - The Virtual Museum
