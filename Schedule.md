@@ -299,7 +299,7 @@
 
 ##### Readings
 - [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
-- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_VirtualMuseumSurvey.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
+- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_SurveyVirtualMuseum.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
 - Finalize your design document
@@ -311,8 +311,7 @@
 - Internet and museums
 
 ##### Technical
-- 3D scanning
-- Photogrammetry
+- InDesign and Illustrator for documentation
 
 ***
 
@@ -332,7 +331,8 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- InDesign and Illustrator for documentation
+- 3D scanning
+- Photogrammetry
 
 ***
 
