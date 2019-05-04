@@ -302,7 +302,7 @@
 - [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_SurveyVirtualMuseum.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
-- Finalize your design document
+- Finalize your design document (due Friday 3/05)
 - Start working on your technical prototype and come ready to discuss it in class.
 
 ##### Lecture
