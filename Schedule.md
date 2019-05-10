@@ -322,8 +322,7 @@
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
 
 ##### Homework
-- Given your use-case, meet with your group and complete your project proposal. Be ready it discuss it in class for feedback.
-- Pick an object that you think would belong to a museum in Berlin in 100 years. Scan it using 3D scanning, and use it as an anchor to reveal informational/education/artistic content about it.
+- Make some progress on your prototype. Come ready to discuss it in class.
 
 ##### Lecture
 - Digital technology as an artwork
