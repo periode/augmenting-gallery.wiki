@@ -318,8 +318,8 @@
 #### Week 14
 
 ##### Readings
-- [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
+- [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 
 ##### Homework
 - Make some progress on your prototype. Come ready to discuss it in class.
