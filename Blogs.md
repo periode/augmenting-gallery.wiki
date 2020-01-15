@@ -1,3 +1,14 @@
+*HOW TO UPDATE THIS PAGE: click on the EDIT PAGE button at the top right, then add your name and the link to your blog with the following format: [your name](your url)*
+
+- [example name](https://example-link.com)
+
+## Spring 2020
+
+
+---
+
+## Spring 2019
+
 - [ivory](https://ivorygallery.wordpress.com/)
 - [sammy](https://sammy-ray.tumblr.com/)
 - [mar](https://augmentingthegallery.tumblr.com/)
