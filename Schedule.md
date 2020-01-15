@@ -12,14 +12,14 @@
 - [6 - Augmenting Objects](#week-6---augmenting-objects) - 11/03
 - [7 - Augmenting Spaces](#week-7---augmenting-spaces) - 18/03
 - Spring Break
-- [8 - Museums and information in physical spaces](#week-8---museums-and-informational-in-physical-spaces) - 01/04
-- [9 - Museums and information in online spaces](#week-9---museums-and-information-in-online-spaces) - 08/04
+- [8 - Offline Museums](#week-8---offline-museums) - 01/04
+- [9 - Online Museums](#week-9---online-museums) - 08/04
 - [10 - Museums and Education](#week-10---museums-and-education) - 15/04
 - [11 - Museum4Punkt0 II](#week-11---museum4punkt0-ii) - 22/04
 - [12 - Art Galleries](#week-12---art-galleries) 29/04
 - [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 06/05
 - [14 - Work Session](#week-14---work-session) - 13/05
-- [15 - Final Presentations](#week-15) - 20/05
+- [15 - Final Presentations](#week-15---final-presentations) - 20/05
 
 ***
 
@@ -37,6 +37,7 @@
 - The state of digital media in the world
 
 ##### Technical
+- Introduction to Unity
 - GameObject / Component / Script model in Unity
 - Introduction to C#
 
@@ -52,7 +53,7 @@
 ##### Homework
 - Create a GitHub account.
 - Setup a blog.
-- Send me your GitHub username; I will add you to the website and you will be able to edit the [Blog section](https://github.com/periode/augmenting-gallery/wiki/Blog) in order to add your blog.
+- Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
 - Build an application that exposes an object's story.
   - [Download the scaffolding](https://github.com/periode/augmenting-gallery/raw/master/code/01_Augmented_Scaffolding_ObjectStory.zip). Unzip it and open it in Unity.
   - When you click play, the webcam turns on, and you can click on the different buttons to bring up different texts and images.
@@ -61,6 +62,7 @@
 
 ##### Lecture
 - Augmented Reality, past, present and future
+- Introduction to ARKit, Unity XR and IDEs
 
 ##### Technical
 - ARKit and ARCore
@@ -85,8 +87,8 @@
 
 ##### Lecture
 - Interaction design and interface design
-- The interface effect
-- Virtual objects and cybernetics
+- User Interfaces (UI) and User Experiences (UX)
+- Technology and Media Studies
 
 ##### Technical
 - UI and Canvas in Unity
@@ -99,7 +101,7 @@
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
-- [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
+- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
@@ -109,9 +111,8 @@
 
 
 ##### Lecture
-- The purpose of the museum
+- The history and purpose of the museum
 - The museum object, the object in the museum
-- Overview of technology use in museums
 
 ##### Technical
 - ARKit visualization and spatialization
@@ -119,7 +120,7 @@
 
 ***
 
-#### Week 5 - Museum4Punk0 I
+#### Week 5 - Museum4Punkt0 I
 
 ##### Readings
 
@@ -201,7 +202,7 @@
 
 ***
 
-#### Week 8 - Museums and information in physical spaces
+#### Week 8 - Offline Museums
 
 ##### Readings
 - [*Tlön, Uqbar, Orbis Tertius*](http://art.yale.edu/file_columns/0000/0066/borges.pdf), José Luis Borges, in Fictions, 1961.
@@ -217,14 +218,14 @@
 
 ***
 
-#### Week 9- Museums and information in online spaces
+#### Week 9 - Online Museums
 
 ##### Project Presentation
 
 **Project due**
 
 ##### Readings
-- none
+- [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 
 ##### Homework
 - Finish, polish and test your project!
@@ -297,7 +298,7 @@
 
 ***
 
-#### Week 13 - Work Session
+#### Week 13 - Exhibiting Digital Artworks
 
 ##### Readings
 - [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
@@ -317,7 +318,7 @@
 
 ***
 
-#### Week 14 - Final Presentations
+#### Week 14 - Work Session
 
 ##### Readings
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
@@ -337,7 +338,7 @@
 
 ***
 
-#### Week 15
+#### Week 15 - Final Presentations
 
 ##### Readings
 - none
