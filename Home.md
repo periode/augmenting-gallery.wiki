@@ -8,10 +8,6 @@
 - [Homework Submissions](https://github.com/periode/augmenting-gallery/wiki/Homework-Submissions)
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources)
 
-## Gallery 3D Scan
-
-https://my.matterport.com/show/?m=enhX9h6W22y
-
 ## Class Apple ID
 
 ID: augmenting.gallery@gmail.com
