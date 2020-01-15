@@ -8,6 +8,7 @@
 **SUBMISSION**
 1. Write a short blog post about what you did, how you did it, and why you did it.
 2. Include at least one static image and one video.
+3. Include a link to a zip file containing your whole Unity project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 
 ---
 
