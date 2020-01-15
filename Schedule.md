@@ -4,26 +4,26 @@
 - Reading responses are due *the day before the class*.
 
 ## Table of contents
-- [1 - 06/02 - Introduction](#week-1)
-- [2 - 13/02 - Unity basics](#week-2)
-- [3 - 20/02 - Interaction Design](#week-3)
-- [4 - 27/02 - Museums and Technology I](#week-4)
-- [5 - 06/03 - Art Galleries & Technology](#week-5)
-- [6 - 13/03 - Gallery Visit](#week-6)
-- [7 - 20/03 - Gallery Opening](#week-7)
+- [1 - Introduction](#week-1---introduction) - 05/02
+- [2 - Unity basics](#week-2---unity-basics) - 12/02
+- [3 - Interaction Design](#week-3---interaction-design) - 19/02
+- [4 - Role of Museums](#week-4---role-of-museums) - 26/02
+- [5 - Museum4Punkt0 I](#week-5---museum4punkt0-i) - 04/03
+- [6 - Augmenting Objects](#week-6---augmenting-objects) - 11/03
+- [7 - Augmenting Spaces](#week-7---augmenting-spaces) - 18/03
 - Spring Break
-- [8 - 03/04 - Work Session](#week-8)
-- [9 - 10/04 - Project presentation and review](#week-9)
-- [10 - 17/04 - Museums and Education ](#week-10)
-- [11 - 24/04 - Museum4punkt0](#week-11)
-- [12 - 03/05 - Project Design & Development](#week-12)
-- [13 - 08/05 - Museums & online technology](#week-13)
-- [14 - 15/05 - Exhibiting digital artworks](#week-14)
-- [15 - 22/05 - Design presentations & conclusion](#week-15)
+- [8 - Museums and information in physical spaces](#week-8---museums-and-informational-in-physical-spaces) - 01/04
+- [9 - Museums and information in online spaces](#week-9---museums-and-information-in-online-spaces) - 08/04
+- [10 - Museums and Education](#week-10---museums-and-education) - 15/04
+- [11 - Museum4Punkt0 II](#week-11---museum4punkt0-ii) - 22/04
+- [12 - Art Galleries](#week-12---art-galleries) 29/04
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 06/05
+- [14 - Work Session](#week-14---work-session) - 13/05
+- [15 - Final Presentations](#week-15) - 20/05
 
 ***
 
-#### 1 - Introduction
+#### Week 1 - Introduction
 
 ##### Readings
 - none
@@ -42,13 +42,12 @@
 
 ***
 
-#### Week 2
+#### Week 2 - Unity Basics
 
 ##### Readings
 - [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
 - [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
 - [*Unity Tutorials - Interface Overview*](https://unity3d.com/learn/tutorials/topics/interface-essentials/interface-overview?playlist=17090), videos 1 - 8.
-- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 
 ##### Homework
 - Create a GitHub account.
@@ -57,7 +56,7 @@
 - Build an application that exposes an object's story.
   - [Download the scaffolding](https://github.com/periode/augmenting-gallery/raw/master/code/01_Augmented_Scaffolding_ObjectStory.zip). Unzip it and open it in Unity.
   - When you click play, the webcam turns on, and you can click on the different buttons to bring up different texts and images.
-  - **MINUMUM** Create a simple narrative in which you display at least 4 images on input and 4 snippets of text in order to provide context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type, then click Apply). Once you have your image selected as a Sprite, you can add it to the *AppManager* GameObject's relevant field.
+  - **MINIMUM** Create a simple narrative in which you display at least 4 images on input and 4 snippets of text in order to provide context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type, then click Apply). Once you have your image selected as a Sprite, you can add it to the *AppManager* GameObject's relevant field.
   - **EXTRA** Integrate audio/video files.
 
 ##### Lecture
@@ -71,7 +70,7 @@
 
 ***
 
-#### Week 3
+#### Week 3 - Interaction Design
 
 ##### Readings
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
@@ -96,7 +95,7 @@
 
 ***
 
-#### Week 4
+#### Week 4 - Role of Museums
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -120,11 +119,14 @@
 
 ***
 
-#### Week 5
+#### Week 5 - Museum4Punk0 I
 
 ##### Readings
+
+
 - [*What Art Is and Where It Belongs*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Chan_WhatArtIs.pdf), Paul Chan, e-flux, 2009.
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 
 ##### Homework
 - Find a partner for the homework next week. Read through [the description of the homework](#week-6) and start developing a concept around it.
@@ -141,7 +143,7 @@
 
 ***
 
-#### Week 6
+#### Week 6 - Augmenting Objects
 
 ##### Readings
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
@@ -167,7 +169,7 @@
 
 ***
 
-#### Week 7
+#### Week 7 - Augmenting Spaces
 
 ##### Readings
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
@@ -199,7 +201,7 @@
 
 ***
 
-#### Week 8
+#### Week 8 - Museums and information in physical spaces
 
 ##### Readings
 - [*Tlön, Uqbar, Orbis Tertius*](http://art.yale.edu/file_columns/0000/0066/borges.pdf), José Luis Borges, in Fictions, 1961.
@@ -215,7 +217,7 @@
 
 ***
 
-#### Week 9
+#### Week 9- Museums and information in online spaces
 
 ##### Project Presentation
 
@@ -235,7 +237,7 @@
 
 ***
 
-#### Week 10
+#### Week 10 - Museums and Education
 
 
 ##### Readings
@@ -255,7 +257,7 @@
 
 ***
 
-#### Week 11
+#### Week 11 - Museum4Punkt0 II
 
 ##### Readings
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
@@ -275,7 +277,7 @@
 
 ***
 
-### Week 12
+### Week 12 - Art Galleries
 
 # NO MEETING - INDIVIDUAL APPOINTMENTS WITH INSTRUCTOR
 
@@ -295,7 +297,7 @@
 
 ***
 
-#### Week 13
+#### Week 13 - Work Session
 
 ##### Readings
 - [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
@@ -315,7 +317,7 @@
 
 ***
 
-#### Week 14
+#### Week 14 - Final Presentations
 
 ##### Readings
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
