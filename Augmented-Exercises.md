@@ -35,4 +35,38 @@ Learn about importing images, using Text fields, and basic C# scripting.
 
 ***
 
-## Exercise 2
+## Exercise 2 - Getting Started With ARKit
+
+#### Prompt
+
+- Develop an AR application which allows your user to position at least 6 different objects around the physical world. Half of those objects should be positioned on user-input, and the other half on
+
+- The most important part of the homework this week is to be able to properly export a project from Unity into your device (iPhone or iPad). It is complicated the first time to set everything up, but if it has worked once, you're good to go for the rest of the semester!
+
+The objects that you choose should tell a broader story through their relationship. Think of the features we discussed in class (when was it made, how was it made, where was it made, etc.), in order to choose an interesting set of relationships between objects. You can find some websites for 3D models in the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) page.
+
+#### Skills
+
+- Importing 3D objects
+- Setting up a development pipeline for mobile export
+
+#### Steps
+
+- Steps to export, etc.
+
+#### Extra
+
+- Implement an input for your user to place objects
+- Use Text Fields to provide feedback and information to your user
+
+***
+
+## Exercise 3 - Augmenting Object
+
+- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
+  - **MINIMUM** Place five different texts and five different images.
+  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
+
+***
+
+## Exercise 4 - Augmenting Space
