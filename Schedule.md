@@ -77,7 +77,7 @@
 ##### Readings
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 - [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
-- [*Computers as Theater*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Laurel_ComputersAsTheater.pdf), Brenda Laurel, Addison-Wesley, 2014, pp.1-16.
+- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
 
 ##### Homework
 - Develop an AR application which allows your user to position at least 8 different objects around the physical world.
@@ -97,22 +97,23 @@
 
 ***
 
-#### Week 4 - Role of Museums
+#### Week 4 - Augmenting Objects
 
 ##### Readings
-- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
-- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
-- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
+
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
+- [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
+- [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, 
 
 ##### Homework
 - Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
   - **MINIMUM** Place five different texts and five different images.
   - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
 
-
 ##### Lecture
-- The history and purpose of the museum
-- The museum object, the object in the museum
+- The object
+- The art-object
+- The display
 
 ##### Technical
 - ARKit visualization and spatialization
@@ -120,73 +121,60 @@
 
 ***
 
-#### Week 5 - Museum4Punkt0 I
+#### Week 5 - Augmenting Spaces
 
 ##### Readings
 
-
-- [*What Art Is and Where It Belongs*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Chan_WhatArtIs.pdf), Paul Chan, e-flux, 2009.
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
-- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
+- [*The Street as A Platform 2050*](https://medium.com/butwhatwasthequestion/the-street-as-platform-2050-98bbb81016f4), Dan Hill, Medium.com,  2016.
+- [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
 
 ##### Homework
-- Find a partner for the homework next week. Read through [the description of the homework](#week-6) and start developing a concept around it.
-- - Post a photo of the image you chose on your blog.
-- - Write a post explaining your thought process: What picture did you choose? What do you think it means? Why is it there? How do you intend to convey its message through augmented reality?
+- tbd.
 
 ##### Lecture
-- Art in space
-- The purpose of the art gallery
+- Augmented Spaces
+- Spatial Computing
+- Smart environments
 
 ##### Technical
-- ARImage Anchor
-- Unity Physics
+- tbd.
 
 ***
 
-#### Week 6 - Augmenting Objects
+#### Week 6 - Museum4Punkt0 I
 
 ##### Readings
-- [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
-- [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
+
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
 ##### Homework
-- Read the [ad/venture press release](https://github.com/periode/augmenting-gallery/blob/master/resources/ad-venture_press_release.pdf).
 
-- Pick one artwork, either displayed in Saint Agnes, or the Academic Center. Develop an application with ARKit which recognizes, and is centered around this image. Populate it with interactable, multimedia content that relate to the image that you've chosen. Think in terms of *user-center*, or *visitor-center*. What is one supposed to learn/feel/retain/do when presented with this image? How can you use image, text, sound and objects to reinforce/redirect or subvert that message?
-  - **MINIMUM** Use one AR Image Anchor.
-  - **EXTRA** Use multiple AR Image Anchor, and weave a narrative thread between them.
-- Write a blog post about your project, centered around these three questions:
-  - **What** did you do? (description)
-  - **Why** did you do it? (reasoning)
-  - **How** did you do it? (design and development decisions)
+- none
 
 ##### Lecture
-- Visit to Zönoteka, meeting with the curator and head of installation
-- The art exhibition
+
+- Visit to the Museum4Punkt0 offices.
 
 ##### Technical
 - none
 
 ***
 
-#### Week 7 - Augmenting Spaces
+#### Week 7 - Role of Museums
 
 ##### Readings
-- [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
-- [*Is a Museum a Factory?*](https://www.e-flux.com/journal/07/61390/is-a-museum-a-factory/), Hito Steyerl, e-flux, 2009.
-- [*Publics and Counterpublics*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Warner_PublicsAndCounterPublics.pdf), Michael Warner, Quarterly Journal of Speech 88, 2002.
+- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
+- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
+- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Come up with a short draft of an idea for your gallery project, along with one or more pictures that you will use as ImageAnchors. Post it on your blog and be ready to talk about it in class.
-- - What aspect of the exhibition do you want to highlight to the public? Which invisible parts do you relate to which visible parts?
-- - Why do you think this aspect is more interesting than others?
-- - How are you going to achieve it? Describe the broad technical details.
+- Select a couple of ideas presented by M4P0. Blog about it.
 
 ##### Lecture
-- The sociology of art
-- User experiences and user stories
-- Group formation
+- The history and role of museums
+- The museum object, the object in the museum
+- The place of technology in museums
 
 ##### Technical
 - Unity Animations
@@ -205,13 +193,16 @@
 #### Week 8 - Offline Museums
 
 ##### Readings
-- [*Tlön, Uqbar, Orbis Tertius*](http://art.yale.edu/file_columns/0000/0066/borges.pdf), José Luis Borges, in Fictions, 1961.
+
+- [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
 ##### Homework
 - none
 
 ##### Lecture
-- Meet at least once with your group and come up with a concrete idea. Come prepared to discuss and work on it in class.
+- The different spaces of a museum
+- Guides in museums
+- Walking and orientations
 
 ##### Technical
 - Work session
@@ -220,37 +211,32 @@
 
 #### Week 9 - Online Museums
 
-##### Project Presentation
-
-**Project due**
-
 ##### Readings
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 
 ##### Homework
-- Finish, polish and test your project!
+- 
 
 ##### Lecture
-- Project review
+- 
 
 ##### Technical
 - None
 
 ***
 
-#### Week 10 - Museums and Education
-
+#### Week 10 - Museums, Publics and Education
 
 ##### Readings
 - [*Museum Education*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumEducation.pdf), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
-- [*Art Education for A Change: Contemporary Issues and the Visual Arts*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Darts_Art_Education_Change.pdf), David Darts, Art Education vol. 59 pp. 6-12, 2006.
+- [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 
 ##### Homework
 - Finish your gallery project and submit it on your blog.
 
 ##### Lecture
 - The educational mission of museums
-- Games for learning
+- The social mission of museums
 
 ##### Technical
 - Beyond Unity, HTTP and APIs
@@ -262,7 +248,6 @@
 
 ##### Readings
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glink, in *ICOM*, vol 70, 2018.
 
 ##### Homework
 - Modify the [API_Example](https://github.com/periode/augmenting-gallery/blob/master/code/API_Example.zip) project and:
@@ -280,18 +265,18 @@
 
 ### Week 12 - Art Galleries
 
-# NO MEETING - INDIVIDUAL APPOINTMENTS WITH INSTRUCTOR
-
 ##### Readings
-- None
+- [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
+- [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 
 ##### Homework
-- [Make an appointment](https://calendly.com/pierre-depaz/30min) with your instructor and your group to discuss your project idea and scope.
+
 - Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
 - Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
 
 ##### Lecture
-- None
+- The history of the art gallery
+- Modern vs. Contemporary
 
 ##### Lecture
 - None
