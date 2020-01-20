@@ -14,7 +14,7 @@
 - Spring Break
 - [8 - Offline Museums](#week-8---offline-museums) - 01/04
 - [9 - Online Museums](#week-9---online-museums) - 08/04
-- [10 - Museums and Education](#week-10---museums-and-education) - 15/04
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 15/04
 - [11 - Museum4Punkt0 II](#week-11---museum4punkt0-ii) - 22/04
 - [12 - Art Galleries](#week-12---art-galleries) 29/04
 - [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 06/05
