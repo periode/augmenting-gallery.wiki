@@ -54,7 +54,7 @@
 - Create a GitHub account.
 - Setup a blog.
 - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
-- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/_new#exercise-1---object-story) - Build an application that exposes an object's story.
+- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story) - Build an application that exposes an object's story.
 
 ##### Lecture
 - Augmented Reality, past, present and future
@@ -77,7 +77,7 @@
 
 ##### Homework
 
-- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
+- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
 
 ##### Lecture
 
@@ -102,7 +102,7 @@
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 ##### Homework
-- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-3---augmenting-object) - Augmenting Object
+- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
 
 ##### Lecture
 - The object
@@ -110,8 +110,8 @@
 - The display
 
 ##### Technical
-- ARKit visualization and spatialization
-- Unity Animation
+- Raycasting
+- ARKit-specific programming (image markers)
 
 ***
 
@@ -132,7 +132,9 @@
 - Smart environments
 
 ##### Technical
-- tbd.
+- ARKit programming 2
+- Plane detection
+
 
 ***
 
@@ -163,7 +165,9 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Select a couple of ideas presented by M4P0. Blog about it.
+- Select at least 2 ideas presented by M4P0.
+- Blog about each, explaining why you're interested in them, and how you could envision augmenting them.
+- Come prepared to discuss them in class.
 
 ##### Lecture
 - The history and role of museums
@@ -197,8 +201,10 @@
 - The different spaces of a museum
 - Guides in museums
 - Walking and orientations
+- Introducing the design proposal
 
 ##### Technical
+- ARKit collaborative sessions.
 - Work session
 
 ***
@@ -209,13 +215,16 @@
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 
 ##### Homework
-- 
+- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
+- Come prepared to present what project you've decided to work on for M4P0.
 
 ##### Lecture
-- 
+- Online information organization
+- Social media
 
 ##### Technical
-- None
+- Beyond Unity, HTTP and APIs
+- Accessing museums databases through Unity
 
 ***
 
@@ -226,15 +235,16 @@
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 
 ##### Homework
-- Finish your gallery project and submit it on your blog.
+- Make progress on your design proposal for M4P0.
+- Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
 
 ##### Lecture
 - The educational mission of museums
 - The social mission of museums
 
 ##### Technical
-- Beyond Unity, HTTP and APIs
-- Accessing museums databases through Unity
+- 3D scanning
+- Work session
 
 ***
 
@@ -244,10 +254,7 @@
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Homework
-- Modify the [API_Example](https://github.com/periode/augmenting-gallery/blob/master/code/API_Example.zip) project and:
-- - replace the search term
-- - display other information instead of/on top of the images
-- - **EXTRA** make the objects that you display interactable.
+- Make progress on your M4P0 project.
 
 ##### Lecture
 - Visit to Museum4punkt0
@@ -266,8 +273,7 @@
 
 ##### Homework
 
-- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
-- Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
+- 
 
 ##### Lecture
 - The history of the art gallery
