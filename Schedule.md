@@ -7,10 +7,10 @@
 - [1 - Introduction](#week-1---introduction) - 05/02
 - [2 - Unity basics](#week-2---unity-basics) - 12/02
 - [3 - Interaction Design](#week-3---interaction-design) - 19/02
-- [4 - Role of Museums](#week-4---role-of-museums) - 26/02
-- [5 - Museum4Punkt0 I](#week-5---museum4punkt0-i) - 04/03
-- [6 - Augmenting Objects](#week-6---augmenting-objects) - 11/03
-- [7 - Augmenting Spaces](#week-7---augmenting-spaces) - 18/03
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 26/02
+- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 04/03
+- [6 - Museum4Punkt0 I](#week-6---museum4punkt0-i) - 11/03
+- [7 - Role of Museums](#week-7---role-of-museums) - 18/03
 - Spring Break
 - [8 - Offline Museums](#week-8---offline-museums) - 01/04
 - [9 - Online Museums](#week-9---online-museums) - 08/04
@@ -54,19 +54,15 @@
 - Create a GitHub account.
 - Setup a blog.
 - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
-- Build an application that exposes an object's story.
-  - [Download the scaffolding](https://github.com/periode/augmenting-gallery/raw/master/code/01_Augmented_Scaffolding_ObjectStory.zip). Unzip it and open it in Unity.
-  - When you click play, the webcam turns on, and you can click on the different buttons to bring up different texts and images.
-  - **MINIMUM** Create a simple narrative in which you display at least 4 images on input and 4 snippets of text in order to provide context to that object. Follow the scaffolding for the code, but use your own assets and descriptions to create your own narrative. You will have to (1) modify the public variables on the *AppManager* GameObject and (2) import images as [sprites](https://docs.unity3d.com/Manual/Sprites.html) (to do that, drag and drop the image you want into Unity, then select it, and in the Inspector Window on the write, select *Sprite* in the dropdown menu for Texture Type, then click Apply). Once you have your image selected as a Sprite, you can add it to the *AppManager* GameObject's relevant field.
-  - **EXTRA** Integrate audio/video files.
+- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/_new#exercise-1---object-story) - Build an application that exposes an object's story.
 
 ##### Lecture
 - Augmented Reality, past, present and future
 - Introduction to ARKit, Unity XR and IDEs
 
 ##### Technical
-- ARKit and ARCore
-- Build systems for iOS and Android
+- Unity XR, ARKit and Vuforia
+- Build systems for iOS
 - Procedural instantiation and modification of GameObjects
 - Importing Assets in Unity
 
@@ -80,17 +76,18 @@
 - [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
 
 ##### Homework
-- Develop an AR application which allows your user to position at least 8 different objects around the physical world.
-  - **MINIMUM** The most important part of the homework this week is to be able to properly export a project from Unity into your device (iPhone or iPad). It is complicated the first time to set everything up, but if it has worked once, you're good to go for the rest of the semester!
-  - **MINIMUM** The objects that you choose should tell a broader story through their relationship. Think of the features we discussed in class (when was it made, how was it made, where was it made, etc.), in order to choose an interesting set of relationships between objects. You can find some websites for 3D models in the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) page.
-  - **EXTRA** Implement an input for your user to place objects, and UI components to provide feedback and information.
+
+- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
 
 ##### Lecture
+
+- Technology and Media Studies
 - Interaction design and interface design
 - User Interfaces (UI) and User Experiences (UX)
-- Technology and Media Studies
+
 
 ##### Technical
+
 - UI and Canvas in Unity
 - Event System and Touch Inputs
 - ARKit Remote
@@ -102,13 +99,10 @@
 ##### Readings
 
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
-- [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
-- [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, 
+- [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 ##### Homework
-- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
-  - **MINIMUM** Place five different texts and five different images.
-  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
+- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-3---augmenting-object) - Augmenting Object
 
 ##### Lecture
 - The object
@@ -130,7 +124,7 @@
 - [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
 
 ##### Homework
-- tbd.
+- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-3---augmenting-object) - Augmenting Object
 
 ##### Lecture
 - Augmented Spaces
@@ -268,6 +262,7 @@
 ##### Readings
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
 - [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
+- [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
 
 ##### Homework
 
@@ -277,6 +272,7 @@
 ##### Lecture
 - The history of the art gallery
 - Modern vs. Contemporary
+- The curator
 
 ##### Lecture
 - None
