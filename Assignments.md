@@ -20,7 +20,7 @@
 
 ### Application Design - 25% - Individual work
 
-**Due March 3rd**
+**Due May 20th**
 
 *You will design a digital project proposal for a large-scale cultural institution in Berlin. This could be a museum, an art gallery, a cultural space or a temporary exhibition within a festival. This will involve your knowledge of both technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 - background research on the institution and the artist/collection exhibited
