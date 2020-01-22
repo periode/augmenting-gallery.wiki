@@ -61,7 +61,7 @@ The objects that you choose should tell a broader story through their relationsh
 
 ***
 
-## Exercise 3 - Augmenting Object
+## Exercise 3 - Augmented Object
 
 - Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
   - **MINIMUM** Place five different texts and five different images.
@@ -69,4 +69,8 @@ The objects that you choose should tell a broader story through their relationsh
 
 ***
 
-## Exercise 4 - Augmenting Space
+## Exercise 4 - Augmented Space
+
+- Develop an application with ARKit using the spatial APIs of Unity (geolocalization, compass, device orientation) in order to reveal something about at least two places in a city: stories of people living there, stories of an architecture, connections between two places, first steps of a treasure hunt, environmental storytelling, etc. Your story can be either real (documentary) or fictional.
+  - **MINIMUM** Set your story in at least two different places and include some sort of interactivity.
+  - **EXTRA** Set your story in at least 4 places, with at least one permanent and one temporary.
