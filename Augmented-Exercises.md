@@ -4,6 +4,8 @@
 
 ## Exercise 1 - Object Story
 
+This exercise should be done individually.
+
 #### Prompt
 
 - Develop a Unity application which tells a story about an object through text and images. Use at least 4 text fields and 4 images.
@@ -37,6 +39,8 @@ Learn about importing images, using Text fields, and basic C# scripting.
 
 ## Exercise 2 - Getting Started With ARKit
 
+This exercise should be done individually.
+
 #### Prompt
 
 - Develop an AR application which allows your user to position at least 6 different objects around the physical world. Half of those objects should be positioned on user-input, and the other half on
@@ -63,14 +67,35 @@ The objects that you choose should tell a broader story through their relationsh
 
 ## Exercise 3 - Augmented Object
 
+This exercise should be done in groups.
+
+#### Prompt
+
 - Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
-  - **MINIMUM** Place five different texts and five different images.
-  - **EXTRA** Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
+
+#### Skills
+  - Place five different texts and five different images.
+
+#### Steps
+
+
+#### Extra
+  - Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
 
 ***
 
 ## Exercise 4 - Augmented Space
 
+This exercise should be done in groups.
+
+#### Prompt
 - Develop an application with ARKit using the spatial APIs of Unity (geolocalization, compass, device orientation) in order to reveal something about at least two places in a city: stories of people living there, stories of an architecture, connections between two places, first steps of a treasure hunt, environmental storytelling, etc. Your story can be either real (documentary) or fictional.
-  - **MINIMUM** Set your story in at least two different places and include some sort of interactivity.
-  - **EXTRA** Set your story in at least 4 places, with at least one permanent and one temporary.
+
+#### Skills
+  - Set your story in at least two different places and include some sort of interactivity.
+
+#### Steps
+
+
+#### Extra
+  - Set your story in at least 4 places, with at least one permanent and one temporary.
