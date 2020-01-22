@@ -12,26 +12,27 @@
 
 ---
 
-### Participation - 20% - Individual work
+### Participation - 20% - Individual/Group work
 
 *Participation will be graded on __(a)__ in-class discussion of readings and discussion of your classmates project presentations, __(b)__ posting your weekly reading responses online and __(c)__ contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.*
 
 ---
 
-### Application Design - 25% - Group work
+### Application Design - 25% - Individual work
 
 **Due March 3rd**
 
-*You will design a digital project proposal for a large-scale institution within the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This will involve your knowledge of both technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
-- background research on the museum and the artist/collection exhibited
+*You will design a digital project proposal for a large-scale cultural institution in Berlin. This could be a museum, an art gallery, a cultural space or a temporary exhibition within a festival. This will involve your knowledge of both technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
+- background research on the institution and the artist/collection exhibited
 - analysis of the curatorial intent
-- practical delivery/installation of the application
-- description of the users and of the user-experience*
+- layout and mock-up of the proposed application
+- description of the users and of the user-experience
+
+The final document should be around 5 pages, *excluding* images and diagrams.
 
 **SUBMISSION**
 1. Put together the proposal as a PDF, and email it to your instructor
-2. Post a short summary to your blog, for archival purposes
-3. Present it on the due date to the M4P0 team.
+2. Post a short summary to your blog, for archival purposes.
 
 ---
 
@@ -39,7 +40,7 @@
 
 **Due April 22nd and May 20th**
 
-*You will complete a longer project which will be developed throughout the semester in collaboration with M4P0. This group project will include:*
+*You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
 - A write-up including the previously submitted application design proposal, and the result of the first round of presentations on **April 22nd** as well as results of user-testing (5-6 pages)
 - A fully-functional application implementing your design
 - A presentation to be shown on **May 20th**
