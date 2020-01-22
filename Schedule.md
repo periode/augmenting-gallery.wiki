@@ -213,18 +213,20 @@
 
 ##### Readings
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
+- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_SurveyVirtualMuseum.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
 
 ##### Homework
 - Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
+- Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
 - Come prepared to present what project you've decided to work on for M4P0.
 
 ##### Lecture
 - Online information organization
-- Social media
+- The virtual museum
+- The museum beyond its walls
 
 ##### Technical
-- Beyond Unity, HTTP and APIs
-- Accessing museums databases through Unity
+- Beyond Unity: HTTP and APIs - part I
 
 ***
 
@@ -235,15 +237,16 @@
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 
 ##### Homework
-- Make progress on your design proposal for M4P0.
-- Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
+- Make progress on your technical prototype and come ready to discuss it in class.
+
 
 ##### Lecture
 - The educational mission of museums
 - The social mission of museums
 
 ##### Technical
-- 3D scanning
+- Beyond Unity: HTTP and APIs - part II
+- Spatial Unity with geolocalization and compass
 - Work session
 
 ***
@@ -272,47 +275,26 @@
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
 
 ##### Homework
-
-- 
+- Write a blog post about the exhibition you've chosen for the [Application Design](https://github.com/periode/augmenting-gallery/wiki/Assignments#application-design---25---individual-work) assignment. Come ready to discuss it briefly in class.
 
 ##### Lecture
 - The history of the art gallery
 - Modern vs. Contemporary
 - The curator
 
-##### Lecture
-- None
+##### Technical
+- tbd.
 
 ***
 
 #### Week 13 - Exhibiting Digital Artworks
 
 ##### Readings
-- [*The “Virtual Museum”: New Perspectives For Museums To Present Object and Information Using the Internet as a Knowledge Base and Communication Systems*](https://saar.infowiss.net/projekte/museum/virtual_museum_isi98/), Werner Schweibenz, Internationalen Symposiums für Informationswissenschaft, 1998.
-- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_SurveyVirtualMuseum.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
-
-##### Homework
-- Finalize your design document (due Friday 3/05)
-- Start working on your technical prototype and come ready to discuss it in class.
-
-##### Lecture
-- The Virtual Museum
-- Beyond the walls of the museum
-- Internet and museums
-
-##### Technical
-- InDesign and Illustrator for documentation
-
-***
-
-#### Week 14 - Work Session
-
-##### Readings
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 
 ##### Homework
-- Make some progress on your prototype. Come ready to discuss it in class.
+- Get started on the [Augmenting Space](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmenting-space)
 
 ##### Lecture
 - Digital technology as an artwork
@@ -320,8 +302,24 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- 3D scanning
-- Photogrammetry
+- Using InDesign and Illustrator for documentation
+
+***
+
+#### Week 14 - Work Session
+
+##### Readings
+- [*The Image of the City*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Lynch_Image_Of_The_City.pdf), Kevin Lynch, MIT Press, 1960, chap. 1.
+
+##### Homework
+- Finish the [Augmenting Space](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmenting-space) exercise.
+
+##### Lecture
+- The urban space
+- Augmentation as mental images
+
+##### Technical
+- none
 
 ***
 
@@ -336,7 +334,6 @@
 
 ##### Lecture
 - Course evaluations
-- Trial presentations in Annette Löseke's class
 - Presentation of projects
 
 ##### Technical
