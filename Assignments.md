@@ -14,7 +14,10 @@
 
 ### Participation - 20% - Individual/Group work
 
-*Participation will be graded on __(a)__ in-class discussion of readings and discussion of your classmates project presentations, __(b)__ posting your weekly reading responses online and __(c)__ contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.*
+Participation will be graded on:
+- in-class discussion of readings and discussion of your classmates project presentations
+- posting your weekly reading responses online
+- contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
 
