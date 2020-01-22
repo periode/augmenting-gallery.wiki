@@ -102,7 +102,7 @@
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 ##### Homework
-- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
+- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
 
 ##### Lecture
 - The object
@@ -294,7 +294,7 @@
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 
 ##### Homework
-- Get started on the [Augmenting Space](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmenting-space)
+- Get started on the [Exercise 4](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmented-space) - Augmented Space
 
 ##### Lecture
 - Digital technology as an artwork
@@ -312,7 +312,7 @@
 - [*The Image of the City*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Lynch_Image_Of_The_City.pdf), Kevin Lynch, MIT Press, 1960, chap. 1.
 
 ##### Homework
-- Finish the [Augmenting Space](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmenting-space) exercise.
+- Finish the [Exercise 4](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmented-space) - Augmented Space
 
 ##### Lecture
 - The urban space
