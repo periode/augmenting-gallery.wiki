@@ -10,9 +10,13 @@ This exercise should be done individually.
 
 - Develop a Unity application which tells a story about an object through text and images. Use at least 4 text fields and 4 images.
 
-- Make your story change over time by writing a timer script which will change the content of at least one image and/or one text field. For example, after 10 seconds, an image could switch from the picture of a water fountain to a water bottle.
+- Import a 3D object in Unity from one of these collections ([British Museum](https://sketchfab.com/britishmuseum), [Rosicrucian Museum](https://sketchfab.com/egyptianmuseum)). You will need a free sketchfab account to download them, and download the `.obj` format. To import the object, see [here](https://docs.unity3d.com/Manual/HOWTO-importObject.html) (don't worry if the textures don't import correctly).
 
-- You can choose to be as explicit as you want about how the information relates to the object (e.g. is it a series of strict descriptions of the object? is it a collage of anecdotes in which the object was involved? is it a group of testimonies from different people about their experience with that object?)
+- Create texts (gameobject -> 3D object -> text mesh pro), and images (gameobject -> 2D object -> sprite).
+
+- Make your story change over time by writing a timer script which will change the content of at least one image and/or one text field. For example, after 10 seconds, an image could switch from the picture of a water fountain to a water bottle. You can find some steps on how to write a timer [here](https://techwithsach.com/how-to-add-a-simple-countdown-timer-in-unity/).
+
+- You can choose to be as explicit or  as you want about how the information relates to the object (e.g. is it a series of strict descriptions of the object? is it a collage of anecdotes in which the object was involved? is it a group of testimonies from different people about their experience with that object?)
 
 #### Skills
 
