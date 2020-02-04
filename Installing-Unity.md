@@ -6,7 +6,7 @@
 
 ![Unity Installation](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_hub_install.png)
 
-3. When prompted which components you should install, *make sure to tick the platform you will develop for* (i.e. Android Build Support and/or iOS Build Support and/or Mac Build Support)
+3. When prompted which components you should install, **make sure to tick iOS Build Support** (and any other platform you would like to develop for, but iOS is important).
 
 ![Unity Components Selection](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_component_installation.png)
 
