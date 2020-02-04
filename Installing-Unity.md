@@ -8,7 +8,7 @@
 
 3. When prompted which components you should install, **make sure to tick iOS Build Support** (and any other platform you would like to develop for, but iOS is important).
 
-![Unity Components Selection](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_component_installation.png)
+![Unity Components Selection](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_components.png)
 
 ---
 
