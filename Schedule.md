@@ -49,7 +49,8 @@
 - [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 - [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
 - [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
-- [*Unity Tutorials - Interface Overview*](https://unity3d.com/learn/tutorials/topics/interface-essentials/interface-overview?playlist=17090), videos 1 - 8.
+- [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#) (5min).
+- [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements) (10min).
 
 ##### Homework
 - Create a GitHub account.
