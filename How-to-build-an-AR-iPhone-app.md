@@ -18,3 +18,7 @@
 - Once you've added your Apple ID, you must select it as a developer profile.
 
 ![Xcode development team](https://github.com/periode/augmenting-gallery/blob/master/resources/img/xcode_development_team.png)
+
+- Connect your iOS device to the computer and select it in the top left corner instead of `Generic iOS Device`.
+
+- Click Play (and make sure that your device trusts the computer; if it isn't the case, on your device, go to `Settings > General > Certificate Trust Settings`)
