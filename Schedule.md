@@ -5,7 +5,7 @@
 
 ## Table of contents
 - [1 - Introduction](#week-1---introduction) - 05/02
-- [2 - Unity basics](#week-2---unity-basics) - 12/02
+- [2 - Augmenting technologies](#week-2---augmenting-technologies) - 12/02
 - [3 - Interaction Design](#week-3---interaction-design) - 19/02
 - [4 - Augmenting Objects](#week-4---augmenting-objects) - 26/02
 - [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 04/03
@@ -43,7 +43,7 @@
 
 ***
 
-#### Week 2 - Unity Basics
+#### Week 2 - Augmenting Technologies
 
 ##### Readings
 - [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
