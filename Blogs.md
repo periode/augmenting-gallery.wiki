@@ -3,6 +3,7 @@
 ## Spring 2020
 
 - [example name](https://example-link.com)
+- [zoe](https://wp.nyu.edu/zoejbw/category/augmenting_the_gallery/)
 
 ---
 
