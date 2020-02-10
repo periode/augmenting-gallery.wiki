@@ -22,3 +22,5 @@
 - Connect your iOS device to the computer and select it in the top left corner instead of `Generic iOS Device`.
 
 - Click Play (and make sure that your device trusts the computer; if it isn't the case, on your device, go to `Settings > General > Certificate Trust Settings`)
+
+- Your app should build, install itself automatically on your device, and start playing. You will be able to see all the Debug.Log() statements inside your XCode window.
