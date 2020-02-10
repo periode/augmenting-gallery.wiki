@@ -70,7 +70,7 @@ The objects that you choose should tell a broader story through their relationsh
 We now have the bare bones of an AR App: we can look around and visualize detected planes. The next step is to set up the system which will allow us to interact with those planes.
 
 - First, on the `AR Session Origin` object, add a `AR Raycast Manager` component. This is what will help us figure out whether we're hitting some part of the space that ARKit has recognized.
-- Second, add an `Interaction Manager` script, also on the `AR Session Origin` object. You can download the script [here]().
+- Second, add an `InteractionManager` script, also on the `AR Session Origin` object. You can download the script [here](https://github.com/periode/augmenting-gallery/blob/master/code/AR%20Foundation%20Basics/Assets/InteractionManager.cs) (if you copy and paste that code, make sure that you indeed name your script *exactly* `InteractionManager`.
 - Third, we actually need an object to create! You can create any object, but a simple one would be `GameObject > 3D Object > Cube`. (**!!!** Since Unity units are equal to meters, a cube of scale 1, 1, 1 will be 1 meter wide! You might want to make it a bit smaller.)
 - Finally, set the cube you've just created as the `Object To Appear` field in the `Interaction Manager` component of the `AR Session Origin`.
 
