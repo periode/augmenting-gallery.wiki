@@ -4,8 +4,7 @@
 
 - [example name](https://example-link.com)
 - [zoe](https://wp.nyu.edu/zoejbw/category/augmenting_the_gallery/)
-
----
+- [cecilia](https://wordpress.com/home/augmentspaces.art.blog/)
 
 ## Spring 2019
 
