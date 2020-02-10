@@ -1,7 +1,7 @@
 ## Important notes
 
 - Homework and readings are due *on the week they are mentioned*.
-- Reading responses are due *the day before the class*.
+- Reading responses are due *the day before the class*. Reading responses should typically feature a couple of paragraphs for each of the readings that week, highlighting what you found most interesting (whether you agree or disagree with it!).
 
 ## Table of contents
 - [1 - Introduction](#week-1---introduction) - 05/02
