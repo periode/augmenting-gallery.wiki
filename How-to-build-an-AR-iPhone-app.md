@@ -4,7 +4,7 @@
 - Make sure iOS platform is selected in the iOS section. If not, click on `iOS` and then click on `Switch Platforms`.
 - Click on `Player Settings` at the bottom left.
 - At the top of the `Player Settings Window`, enter your (company) name, and the name of your App.
-- In `Player > Other Settings > Bundle Identifier`, make sure to choose a unique name, such as `com.YOURNAME.THENAMEOFYOURAPP`.
+- In `Player > Other Settings > Bundle Identifier`, make sure to choose a unique name, such as `com.YOURNAME.THENAMEOFYOURAPP`. (It should be auto-populated by the previous step).
 - In `Camera Description`, enter the message that will be displayed to the user when her approval is asked to use the camera (e.g. "Camera use required for Augmented Reality")
 - `Target Minimum iOS Version: 11.0`
 
