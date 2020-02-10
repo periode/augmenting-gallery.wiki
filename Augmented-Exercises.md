@@ -32,7 +32,7 @@ Learn about importing images, using Text fields, and basic C# scripting.
 4. Create images (GameObject -> 2D object -> sprite). Then drag and drop the images you want to use in your Project panel (the one at the bottom). Once they're imported into Unity, click on the image; inside the Inspector panel, click on `Texture Type > Sprite (2d and UI)`, click `Apply` and drag the image into the scene!
 5. Repeat steps 1-5 until you have enough images and texts.
 7. Create a new script and attach it as a component to *the object whose text you want to change*.
-8. In order to write a timer to change some text, you need a variable to hold the time at which the timer starts, and the time at which the timer should make something happen. You can see an example of it [here](https://github.com/periode/augmenting-gallery/blob/master/code/InClass_Week_1/Assets/MyTimerScript.cs).
+8. In order to write a timer to change some text, you need a variable to hold the time at which the timer starts, and the time at which the timer should make something happen. You can see an example of it [here](https://github.com/periode/augmenting-gallery/blob/master/code/MyTimerScript.cs).
 
 #### Extra
 
