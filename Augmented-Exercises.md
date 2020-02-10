@@ -60,14 +60,28 @@ The objects that you choose should tell a broader story through their relationsh
 
 #### Steps
 
-- Click Build > iOS
-- Import in XCode
-- Build to device.
+- Import the `AR Foundation Package` by clicking on `Window > Package Manager` and search for AR Foundation.
+- Similarly, import the `ARKit XR Foundation` package, this one being specific to iOS.
+- Now that the packages are successfully imported, you can create **XR** GameObjects. Specifically we need to add a `AR Session` object, and a `AR Session Origin`. The first one takes care of starting, updating, and exiting all the AR systems. The second one takes care of adapting the camera orientation to the orientation of your device.
+- Don't forget to delete the `Main Camera` that is automatically created in the default scene.
+- Now, in order to see the planes that are detected by AR Kit, we need to create an object which will appear to represent the recognized planes. To do so, we first add a component to the `AR Session` object: `AR Session > Add Component > AR Plane Manager`.
+- Then, we create `GameObject > XR > Default Plane` and we add the created object to the component we made in the previous step, in the `Plane Prefab` field (click on the little dot next to that field to open the explorer).
+
+We now have the bare bones of an AR App: we can look around and visualize detected planes. The next step is to set up the system which will allow us to interact with those planes.
+
+- First, on the `AR Session Origin` object, add a `AR Raycast Manager` component. This is what will help us figure out whether we're hitting some part of the space that ARKit has recognized.
+- Second, add an `Interaction Manager` script, also on the `AR Session Origin` object. You can download the script [here]().
+- Third, we actually need an object to create! You can create any object, but a simple one would be `GameObject > 3D Object > Cube`. (**!!!** Since Unity units are equal to meters, a cube of scale 1, 1, 1 will be 1 meter wide! You might want to make it a bit smaller.)
+- Finally, set the cube you've just created as the `Object To Appear` field in the `Interaction Manager` component of the `AR Session Origin`.
+
+You're (almost!) all set. Now we just need to export the Unity project, into XCode, and into our device.
+
+You can find all the build steps [here](https://github.com/periode/augmenting-gallery/wiki/How-to-build-an-AR-iPhone-app).
 
 #### Extra
 
-- Implement an input for your user to place objects
-- Use Text Fields to provide feedback and information to your user
+- Implement a way for your users to place different objects.
+- Use Text Fields to provide feedback and information to your user.
 
 ***
 
