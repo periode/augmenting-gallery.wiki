@@ -9,6 +9,7 @@
 - [kyle](https://aquaticas.water.blog/)
 - [gauri](https://wp.nyu.edu/augmentingthegallery/)
 - [maja](https://augmentingthevoid.movie.blog)
+- [prakriti](https://prakritiijoshi.github.io/augmenting_the_gallery)
 
 ## Spring 2019
 
