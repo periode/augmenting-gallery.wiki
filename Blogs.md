@@ -5,6 +5,7 @@
 - [example name](https://example-link.com)
 - [zoe](https://wp.nyu.edu/zoejbw/category/augmenting_the_gallery/)
 - [cecilia](https://wordpress.com/home/augmentspaces.art.blog/)
+- [thomas](https://brave-wescoff-649319.netlify.com)
 
 ## Spring 2019
 
