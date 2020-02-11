@@ -7,7 +7,7 @@
 - [cecilia](https://wordpress.com/home/augmentspaces.art.blog/)
 - [thomas](https://brave-wescoff-649319.netlify.com)
 - [kyle](https://aquaticas.water.blog/)
-- [gauri] (https://wp.nyu.edu/augmentingthegallery/)
+- [gauri](https://wp.nyu.edu/augmentingthegallery/)
 
 ## Spring 2019
 
