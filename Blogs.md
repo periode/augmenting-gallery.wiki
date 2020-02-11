@@ -8,6 +8,7 @@
 - [thomas](https://brave-wescoff-649319.netlify.com)
 - [kyle](https://aquaticas.water.blog/)
 - [gauri](https://wp.nyu.edu/augmentingthegallery/)
+- [maja](https://augmentingthevoid.movie.blog)
 
 ## Spring 2019
 
