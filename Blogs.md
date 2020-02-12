@@ -27,3 +27,4 @@
 - [smrithi](https://smrithinair.wordpress.com/)
 - [iva](https://ivatomevska.home.blog/)
 - [tony](https://wp.nyu.edu/imny9001s19_tonywu/)
+- [claudia] (https://cgn237.wixsite.com/augmented)
