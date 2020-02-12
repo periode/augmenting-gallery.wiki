@@ -12,6 +12,7 @@
 - [tala](https://ta1579.wixsite.com/tala3a)
 - [claudia](https://cgn237.wixsite.com/augmented)
 
+
 ## Spring 2019
 
 - [ivory](https://ivorygallery.wordpress.com/)
@@ -28,3 +29,4 @@
 - [smrithi](https://smrithinair.wordpress.com/)
 - [iva](https://ivatomevska.home.blog/)
 - [tony](https://wp.nyu.edu/imny9001s19_tonywu/)
+- [Chuning](https://wp.nyu.edu/galleryarchuning/)
