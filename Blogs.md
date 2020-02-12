@@ -11,6 +11,7 @@
 - [prakriti](https://prakritiijoshi.github.io/augmenting_the_gallery)
 - [tala](https://ta1579.wixsite.com/tala3a)
 - [claudia](https://cgn237.wixsite.com/augmented)
+- [Chuning](https://wp.nyu.edu/galleryarchuning/)
 
 
 ## Spring 2019
@@ -29,4 +30,3 @@
 - [smrithi](https://smrithinair.wordpress.com/)
 - [iva](https://ivatomevska.home.blog/)
 - [tony](https://wp.nyu.edu/imny9001s19_tonywu/)
-- [Chuning](https://wp.nyu.edu/galleryarchuning/)
