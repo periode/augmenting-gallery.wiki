@@ -73,9 +73,13 @@
 #### Week 3 - Interaction Design
 
 ##### Readings
-- [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
+- [The Rhetoric of Videogames](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
 - [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
 - [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
+
+*OPTIONAL*
+
+- [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 
 ##### Homework
 
