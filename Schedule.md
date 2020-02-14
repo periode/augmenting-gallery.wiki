@@ -92,7 +92,7 @@
 
 - UI and Canvas in Unity
 - Event System and Touch Inputs
-- ARKit Remote
+- Prefabs
 
 ***
 
