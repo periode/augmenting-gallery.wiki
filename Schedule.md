@@ -156,10 +156,12 @@
 
 ##### Lecture
 
-- Visit to the Museum4Punkt0 offices.
+- Presentation from the M4P0 team at 9:15am **sharp**.
+- Group creation
+- Overview of assignment
 
 ##### Technical
-- none
+- Prefabs
 
 ***
 
