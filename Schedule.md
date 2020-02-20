@@ -105,7 +105,7 @@
 ##### Readings
 
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
-- [*Doing Cultural Studies: The Story of the Sony Walkman*](), Paul Du Gay and Stuart Hall, The Open University, 1997.
+- [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 ##### Homework
 - Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
