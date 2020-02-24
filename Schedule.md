@@ -130,7 +130,7 @@
 - [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
 
 ##### Homework
-- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/_edit#exercise-3---augmenting-object) - Augmenting Object
+- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
 
 ##### Lecture
 - Augmented Spaces
