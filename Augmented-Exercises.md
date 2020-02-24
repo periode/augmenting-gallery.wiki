@@ -87,20 +87,21 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 ## Exercise 3 - Augmented Object
 
-This exercise should be done in groups.
+This exercise can be done either alone or in pairs.
 
 #### Prompt
 
-- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to constitute your own virtual museum. Think about what kind of museums exist. Is it about a particular craft? A particular country? A particular art movement? Is it text, images, models, sound? Do they inform the user about something that happened in the past? Do they talk about what might come in the future? Are they different voices? Different styles? Does it border on fiction, documentary or poetry?
+- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of an object of your choosing. Think about why this object, what it does to people, and how it contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
 
 #### Skills
-  - Place five different texts and five different images.
-
-#### Steps
+- Place at least five different texts and five different images.
+- Use a Canvas UI to allow some interaction and some feedback to your audience.
+- Use prefabs to create objects at runtime.
 
 
 #### Extra
-  - Use interactive UI elements (e.g. Button) to further your story once you've placed those objects.
+- Use audio elements to reinforce your statement.
+- Use colliders as triggers to make the space around the object responsive.
 
 ***
 
