@@ -12,7 +12,8 @@
 - [tala](https://ta1579.wixsite.com/tala3a)
 - [claudia](https://cgn237.wixsite.com/augmented)
 - [Chuning](https://wp.nyu.edu/galleryarchuning/)
--[maria](https://augmentingthegallerymariahatz.wordpress.com)
+- [maria](https://augmentingthegallerymariahatz.wordpress.com)
+
 
 
 ## Spring 2019
