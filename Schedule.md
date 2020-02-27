@@ -126,7 +126,7 @@
 ##### Readings
 
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
-- [*The Street as A Platform 2050*](https://medium.com/butwhatwasthequestion/the-street-as-platform-2050-98bbb81016f4), Dan Hill, Medium.com,  2016.
+- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 - [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
 
 ##### Homework
