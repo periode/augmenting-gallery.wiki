@@ -104,6 +104,18 @@ This exercise can be done either alone or in pairs.
 - Use audio elements to reinforce your statement.
 - Use colliders as triggers to make the space around the object responsive.
 
+
+#### Grading Rubric
+
+| Technical soundness | UI Design | Kinds of media (text, images, audio, video, 3D models) | Critical Inquiry ([production, mediation, consumption](https://periode.github.io/augmenting-gallery/augmenting-objects.html#objects)) |
+| ------------------- | --------- | ------------ | ---------------- |
+| Bugs make it impossible to use the app | No UI at all | Two kinds (text/images) | One aspect of the object is investigated
+| Some bugs happen | overshadows/distracts from the rest of the scene | Three kinds | Two aspects are investigated
+| Rare bugs | only noticeable when necessary but is [not diegetic](https://www.ibm.com/design/v1/language/experience/vrar/ux-patterns/non-diegetic/) | Four kinds | Three aspects are investigated
+| No bugs | only noticeable when necessary, and is [diegetic](https://www.ibm.com/design/v1/language/experience/vrar/ux-patterns/diegetic/) | Five kinds | Four aspects or more (including *identity* and *regulation*)
+
+(Further information about diegetic and non-diegetic UIs can be found [here](https://www.coursera.org/lecture/3d-interaction-design-virtual-reality/diegetic-and-non-diegetic-ui-hZxpK) and [here](https://gameuxmasterguide.com/2019-04-24-UI_Representation/))
+
 ***
 
 ## Exercise 4 - Augmented Space
