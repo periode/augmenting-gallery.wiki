@@ -95,7 +95,7 @@ This exercise can be done either alone or in pairs.
 
 #### Skills
 - Place at least ten different objects, with at least some text and some images.
-- Use a Canvas UI to allow some interaction and some feedback to your audience.
+- Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
 - Use prefabs to create objects at runtime.
 - Use Raycasting to interact with some of the objects that you've created.
 
