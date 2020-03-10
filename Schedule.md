@@ -146,6 +146,8 @@
 
 #### Week 6 - Museum4Punkt0 I
 
+## CLASS WILL BE HELD ONLINE
+
 ##### Readings
 
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
@@ -161,11 +163,13 @@
 - Overview of assignment
 
 ##### Technical
-- Prefabs
+- Unity catch-up
 
 ***
 
 #### Week 7 - Role of Museums
+
+## CLASS WILL BE HELD ONLINE
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -173,8 +177,7 @@
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
-- Select at least 2 ideas presented by M4P0.
-- Blog about each, explaining why you're interested in them, and how you could envision augmenting them.
+- Blog about the use-case you are working on, explaining **why** you're interested in them, and giving at least **three** options of how you could envision augmenting them.
 - Come prepared to discuss them in class.
 
 ##### Lecture
@@ -184,7 +187,6 @@
 
 ##### Technical
 - Unity Animations
-- Unity SceneManagement
 
 ***
 
