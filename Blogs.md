@@ -3,7 +3,6 @@
 ## Spring 2020
 
 - [zoe](https://wp.nyu.edu/zoejbw/category/augmenting_the_gallery/)
-- [cecilia](https://wordpress.com/home/augmentspaces.art.blog/)
 - [thomas](https://brave-wescoff-649319.netlify.com)
 - [kyle](https://aquaticas.water.blog/)
 - [gauri](https://wp.nyu.edu/augmentingthegallery/)
