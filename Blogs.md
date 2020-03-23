@@ -8,7 +8,7 @@
 - [gauri](https://wp.nyu.edu/augmentingthegallery/)
 - [maja](https://augmentingthevoid.movie.blog)
 - [prakriti](https://prakritiijoshi.github.io/augmenting_the_gallery)
-- [tala](https://ta1579.wixsite.com/tala3a)
+- [tala](https://ta1579.wixsite.com/augmented)
 - [claudia](https://cgn237.wixsite.com/augmented)
 - [Chuning](https://wp.nyu.edu/galleryarchuning/)
 - [maria](https://augmentingthegallerymariahatz.wordpress.com)
