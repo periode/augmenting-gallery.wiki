@@ -214,7 +214,7 @@
 - Introducing the design proposal
 
 ##### Technical
-- ARKit collaborative sessions.
+- ARKit Images.
 - Work session
 
 ***
