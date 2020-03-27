@@ -273,7 +273,7 @@
 - Visit to Museum4punkt0
 
 ##### Technical
-- none
+- ARKit collaborative sessions.
 
 ***
 
@@ -293,7 +293,7 @@
 - The curator
 
 ##### Technical
-- tbd.
+- ARKit photogrammetry.
 
 ***
 
