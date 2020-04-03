@@ -223,7 +223,7 @@
 
 ##### Readings
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
-- [*Virtual museums, a survey and some issues for consideration*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sylaiou_SurveyVirtualMuseum.pdf), Sylvia Sylaiou et. al., Journal of Cultural Heritage, 2009.
+- [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
 
 ##### Homework
 - Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
