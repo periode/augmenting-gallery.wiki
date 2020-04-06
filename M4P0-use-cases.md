@@ -1,6 +1,6 @@
 ### 1 - Gemäldegalerie
 
-**Contact Person**: [Ceren Topcu](mailto:s.topcu@smb.spk-berlin.de)
+**Contact Person**: [Ceren Topcu](mailto:c.topcu@smb.spk-berlin.de)
 
 **Challenge**: Augment the painting collection of the Galerie to provide meaningful contextual information while not disturbing non-AR users. You can either extend the existing app that has already been developed, or you can build your own. The technological focus will be on image detection and information display.
 
