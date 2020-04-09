@@ -4,9 +4,9 @@ This is just an indicative list of some of the museum databases. Feel free to ad
 
 ## aggregators
 
-- [google arts and culture partners](https://artsandculture.google.com/partner)
-- [europeana](https://www.europeana.eu/en)
-- [museum computer network](http://mcn.edu/a-guide-to-virtual-museum-resources/) (a huuuge resource)
+- [google arts and culture partners](https://artsandculture.google.com/partner) (list of partner museums)
+- [europeana](https://www.europeana.eu/en) (list of direct databases)
+- [museum computer network](http://mcn.edu/a-guide-to-virtual-museum-resources/) (a very thorough resource)
 
 ## individual institutions
 
