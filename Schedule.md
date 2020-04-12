@@ -243,7 +243,7 @@
 #### Week 10 - Museums, Publics and Education
 
 ##### Readings
-- [*Museum Education*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumEducation.pdf), George E. Hein, in A Companion to Museum Studies, 2006, ch. 20, pp. 340-341.
+- [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 
 ##### Homework
