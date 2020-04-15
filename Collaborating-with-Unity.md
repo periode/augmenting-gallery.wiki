@@ -1,6 +1,6 @@
 # Collaborating with Unity
 
-Unity has an integrated a system called **Collab**, which is loosely modeled on [git](), insofar as it has the concepts of:
+Unity has an integrated a system called **Collab**, which is loosely modeled on [git](https://git-scm.com/), insofar as it has the concepts of:
 - *pushing* changes (uploading them to the cloud)
 - *pulling* changes (downloading them from the cloud)
 
