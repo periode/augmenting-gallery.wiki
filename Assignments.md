@@ -45,7 +45,7 @@ The final document should be around 5 pages, *excluding* images and diagrams.
 **Due April 22nd and May 20th**
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
-- A write-up including the previously submitted application design proposal, and the result of the first round of presentations on **April 22nd** as well as results of user-testing (5-6 pages)
+- A write-up including the previously submitted application design proposal, as well as the result of the first round of presentations on **April 22nd** as well as results of user-testing (5-6 pages)
 - A fully-functional application implementing your design
 - A presentation to be shown on **May 20th**
 - A single-page hand-out to be given to audience members on **May 20th**
