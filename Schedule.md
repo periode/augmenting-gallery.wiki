@@ -267,10 +267,11 @@
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Homework
-- Make progress on your M4P0 project.
+- Start making *development* progress on your M4P0 project.
+- Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
 
 ##### Lecture
-- Visit to Museum4punkt0
+- Design and development workflows.
 
 ##### Technical
 - ARKit collaborative sessions.
@@ -285,7 +286,7 @@
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
 
 ##### Homework
-- Write a blog post about the exhibition you've chosen for the [Application Design](https://github.com/periode/augmenting-gallery/wiki/Assignments#application-design---25---individual-work) assignment. Come ready to discuss it briefly in class.
+- Make progress on your M4P0 project.
 
 ##### Lecture
 - The history of the art gallery
@@ -304,7 +305,7 @@
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
 
 ##### Homework
-- Get started on the [Exercise 4](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmented-space) - Augmented Space
+- Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
 
 ##### Lecture
 - Digital technology as an artwork
