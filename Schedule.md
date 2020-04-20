@@ -15,7 +15,7 @@
 - [8 - Offline Museums](#week-8---offline-museums) - 01/04
 - [9 - Online Museums](#week-9---online-museums) - 08/04
 - [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 15/04
-- [11 - Museum4Punkt0 II](#week-11---museum4punkt0-ii) - 22/04
+- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 22/04
 - [12 - Art Galleries](#week-12---art-galleries) 29/04
 - [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 06/05
 - [14 - Work Session](#week-14---work-session) - 13/05
@@ -261,7 +261,7 @@
 
 ***
 
-#### Week 11 - Museum4Punkt0 II
+#### Week 11 - Museums and Utopia
 
 ##### Readings
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
