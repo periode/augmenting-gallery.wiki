@@ -27,9 +27,13 @@ Participation will be graded on:
 
 *You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 - background research on the institution and the collection chosen
+- - what kind of institution is it? rather traditional? rather contemporary? how is the collection relevant today?
 - analysis of the media available
+- - what can you work with? images? texts? 3D models? can you find complimentary material on other sources?
 - proposal for using this collection an AR app
+- - include a short version of the design document: including core features, technologies used, etc.
 - layout and mock-up of the proposed application
+- - including the different interfaces, possibly interactive.
 - description of the user flow and of the user-experience
 
 The final document should be around 5 pages, *excluding* images and diagrams.
