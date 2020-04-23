@@ -286,7 +286,8 @@
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
 
 ##### Homework
-- Make progress on your M4P0 project.
+- Establish a **retroplanning** for your project, breaking down the next four weeks day by day.
+- Make progress on your M4P0 project development and come ready to talk about it in class.
 
 ##### Lecture
 - The history of the art gallery
