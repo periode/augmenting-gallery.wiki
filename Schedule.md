@@ -282,8 +282,11 @@
 
 ##### Readings
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
-- [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
+
+**optional**
+
+- [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 
 ##### Homework
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
