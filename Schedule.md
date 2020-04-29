@@ -298,7 +298,7 @@
 - The curator
 
 ##### Technical
-- ARKit photogrammetry.
+- N/A
 
 ***
 
@@ -317,7 +317,7 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- Using InDesign and Illustrator for documentation
+- ARKit collaborative sessions
 
 ***
 
