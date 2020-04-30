@@ -1,5 +1,28 @@
 # AR Image Anchors
 
+
+=============================
+
+
+Please take a look at the default setup in [ARImageTracker](https://github.com/periode/augmenting-gallery/blob/master/code/ARImageTracker.zip)
+
+=============================
+
+
+=============================
+
+
+BELOW IS THE LEGACY VERSION FOR SPRING 2019
+
+BELOW IS THE LEGACY VERSION FOR SPRING 2019
+
+BELOW IS THE LEGACY VERSION FOR SPRING 2019
+
+=============================
+
+
+
+
 ### Overall structure
 
 The overall structure of the AR Image Anchor detection is as follows:
