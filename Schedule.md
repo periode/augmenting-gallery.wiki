@@ -306,7 +306,7 @@
 
 ##### Readings
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
-- [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016.
+- [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016. **watch the original work [here](https://www.youtube.com/watch?v=qdTVQWpH7Mg)**
 
 ##### Homework
 - Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
