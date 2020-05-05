@@ -317,7 +317,8 @@
 - Archiving and conserving digital artworks
 
 ##### Technical
-- ARKit collaborative sessions
+- Unity Inputs
+- Unity PlayerPrefs
 
 ***
 
