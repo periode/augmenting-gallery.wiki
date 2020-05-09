@@ -325,14 +325,14 @@
 #### Week 14 - Work Session
 
 ##### Readings
-- [*The Image of the City*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Lynch_Image_Of_The_City.pdf), Kevin Lynch, MIT Press, 1960, chap. 1.
+- N/A (catch up on your previous reading responses!)
 
 ##### Homework
-- Finish the [Exercise 4](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-4---augmented-space) - Augmented Space
+- Make progress on your prototype
 
 ##### Lecture
-- The urban space
-- Augmentation as mental images
+- N/A
+- Book at least one [office hours](https://calendar.google.com/calendar/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg) with your group.
 
 ##### Technical
 - none
