@@ -1,5 +1,11 @@
 *HOW TO UPDATE THIS PAGE: click on the EDIT PAGE button at the top right, then add your name and the link to your blog with the following format: [your name](your url)*
 
+## Fall 2020
+
+- [example](https://yourlinkhere.com)
+
+---
+
 ## Spring 2020
 
 - [zoe](https://wp.nyu.edu/zoejbw/category/augmenting_the_gallery/)
@@ -12,8 +18,6 @@
 - [claudia](https://cgn237.wixsite.com/augmented)
 - [Chuning](https://wp.nyu.edu/galleryarchuning/)
 - [maria](https://augmentingthegallerymariahatz.wordpress.com)
-
-
 
 ## Spring 2019
 
