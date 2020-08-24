@@ -56,7 +56,6 @@
 - Create a GitHub account.
 - Setup a blog.
 - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
-- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story) - Build an application that exposes an object's story.
 
 ##### Lecture - 09/09
 - Augmented Reality, past, present and future
@@ -83,7 +82,7 @@
 
 ##### Homework
 
-- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
+- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story) - Build an application that exposes an object's story.
 
 ##### Lecture - 09/14
 
@@ -95,6 +94,7 @@
 ##### Technical - 09/17
 
 - UI and Canvas in Unity
+- **Due** Augmented Exercise 1
 - Event System and Touch Inputs
 - Prefabs
 
@@ -108,7 +108,7 @@
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 ##### Homework
-- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
+- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
 
 ##### Lecture - 09/24
 - The object
@@ -118,6 +118,7 @@
 ##### Technical
 - Raycasting
 - ARKit-specific programming (image markers)
+- **Due** Augmented Exercise 2
 
 ***
 
@@ -130,7 +131,7 @@
 - [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
 
 ##### Homework
-- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
+- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
 
 ##### Lecture - 09/28
 - Augmented Spaces
@@ -151,17 +152,17 @@
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
 ##### Homework
-
-- none
+- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
 
 ##### Lecture - 10/05
 
-- Presentation from the M4P0 team at 9:15am **sharp**.
+- Presentation from the M4P0 team.
 - Group creation
 - Overview of assignment
 
 ##### Technical - 10/08
-- Unity catch-up
+- Unity Collab
+- **Due** Augmented Exercise 3
 
 ***
 
@@ -312,14 +313,13 @@
 #### Week 14 - Work Session
 
 ##### Readings
-- N/A (catch up on your previous reading responses!)
+- N/A
 
 ##### Homework
 - Make progress on your prototype
 
 ##### Lecture - 11/30
 - N/A
-- Book at least one [office hours](https://calendar.google.com/calendar/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg) with your group.
 
 ##### Technical - 12/03
 - none
