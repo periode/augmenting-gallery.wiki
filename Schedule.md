@@ -4,22 +4,22 @@
 - Reading responses are due *the day before the class*. Reading responses should typically feature a couple of paragraphs for each of the readings that week, highlighting what you found most interesting (whether you agree or disagree with it!).
 
 ## Table of contents
-- [1 - Introduction](#week-1---introduction) - 05/02
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 12/02
-- [3 - Interaction Design](#week-3---interaction-design) - 19/02
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 26/02
-- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 04/03
-- [6 - Museum4Punkt0 I](#week-6---museum4punkt0-i) - 11/03
-- [7 - Role of Museums](#week-7---role-of-museums) - 18/03
-- Spring Break
-- [8 - Offline Museums](#week-8---offline-museums) - 01/04
-- [9 - Online Museums](#week-9---online-museums) - 08/04
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 15/04
-- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 22/04
-- [12 - Art Galleries](#week-12---art-galleries) 29/04
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 06/05
-- [14 - Work Session](#week-14---work-session) - 13/05
-- [15 - Final Presentations](#week-15---final-presentations) - 20/05
+- [1 - Introduction](#week-1---introduction) - 09/03
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 09/09 + 09/10
+- [3 - Interaction Design](#week-3---interaction-design) - 09/14 + 09/17
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 09/21 + 09/24
+- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 09/28 + 10/01
+- [6 - Museum4Punkt0 I](#week-6---museum4punkt0-i) - 10/05 + 10/08
+- [7 - Role of Museums](#week-7---role-of-museums) - 10/12 + 10/15
+- Fall Break
+- [8 - Offline Museums](#week-8---offline-museums) - 10/19 + 10/22
+- [9 - Online Museums](#week-9---online-museums) - 10/26 + 10/29
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 11/02 + 11/05
+- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 11/09 + 11/12
+- [12 - Art Galleries](#week-12---art-galleries) 11/16 + 11/19
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 11/23
+- [14 - Work Session](#week-14---work-session) - 11/30 + 12/03
+- [15 - Final Presentations](#week-15---final-presentations) - 11/07 + 11/10
 
 ***
 
