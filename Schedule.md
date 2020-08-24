@@ -31,12 +31,12 @@
 ##### Homework
 - none
 
-##### Lecture
+##### Lecture - 09/03
 - Class Introduction
 - House Keeping
 - The state of digital media in the world
 
-##### Technical
+##### Technical - 09/03
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
 - Introduction to C#
@@ -58,11 +58,11 @@
 - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
 - [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story) - Build an application that exposes an object's story.
 
-##### Lecture
+##### Lecture - 09/09
 - Augmented Reality, past, present and future
 - Introduction to ARKit, Unity XR and IDEs
 
-##### Technical
+##### Technical - 09/10
 - Unity XR, ARKit and Vuforia
 - Build systems for iOS
 - Procedural instantiation and modification of GameObjects
@@ -85,14 +85,14 @@
 
 - [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
 
-##### Lecture
+##### Lecture - 09/14
 
 - Technology and Media Studies
 - Interaction design and interface design
 - User Interfaces (UI) and User Experiences (UX)
 
 
-##### Technical
+##### Technical - 09/17
 
 - UI and Canvas in Unity
 - Event System and Touch Inputs
@@ -102,7 +102,7 @@
 
 #### Week 4 - Augmenting Objects
 
-##### Readings
+##### Readings - 09/21
 
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
@@ -110,7 +110,7 @@
 ##### Homework
 - Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
 
-##### Lecture
+##### Lecture - 09/24
 - The object
 - The art-object
 - The display
@@ -132,12 +132,12 @@
 ##### Homework
 - Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
 
-##### Lecture
+##### Lecture - 09/28
 - Augmented Spaces
 - Spatial Computing
 - Smart environments
 
-##### Technical
+##### Technical - 10/01
 - ARKit programming 2
 - Plane detection
 
@@ -145,8 +145,6 @@
 ***
 
 #### Week 6 - Museum4Punkt0 I
-
-## CLASS WILL BE HELD ONLINE
 
 ##### Readings
 
@@ -156,20 +154,18 @@
 
 - none
 
-##### Lecture
+##### Lecture - 10/05
 
 - Presentation from the M4P0 team at 9:15am **sharp**.
 - Group creation
 - Overview of assignment
 
-##### Technical
+##### Technical - 10/08
 - Unity catch-up
 
 ***
 
 #### Week 7 - Role of Museums
-
-## CLASS WILL BE HELD ONLINE
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -180,21 +176,13 @@
 - Blog about the use-case you are working on, explaining **why** you're interested in them, and giving at least **three** options of how you could envision augmenting them.
 - Come prepared to discuss them in class.
 
-##### Lecture
+##### Lecture - 10/12
 - The history and role of museums
 - The museum object, the object in the museum
 - The place of technology in museums
 
-##### Technical
+##### Technical - 10/15
 - Unity Animations
-
-***
-
-**SPRING BREAK**
-
-**SPRING BREAK**
-
-**SPRING BREAK**
 
 ***
 
@@ -207,14 +195,14 @@
 ##### Homework
 - none
 
-##### Lecture
+##### Lecture - 10/19
 - The different spaces of a museum
 - Guides in museums
 - Walking and orientations
 - Introducing the design proposal
 
-##### Technical
-- ARKit Images.
+##### Technical - 10/22
+- ARKit Images
 - Work session
 
 ***
@@ -230,12 +218,12 @@
 - Get in touch with the contact person at M4P0 regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
 - Come prepared to present what project you've decided to work on for M4P0.
 
-##### Lecture
+##### Lecture - 10/26
 - Online information organization
 - The virtual museum
 - The museum beyond its walls
 
-##### Technical
+##### Technical - 10/29
 - Beyond Unity: HTTP and APIs - part I
 
 ***
@@ -249,12 +237,11 @@
 ##### Homework
 - Make progress on your technical prototype and come ready to discuss it in class.
 
-
-##### Lecture
+##### Lecture - 11/02
 - The educational mission of museums
 - The social mission of museums
 
-##### Technical
+##### Technical - 11/05
 - Beyond Unity: HTTP and APIs - part II
 - Spatial Unity with geolocalization and compass
 - Work session
@@ -270,10 +257,10 @@
 - Start making *development* progress on your M4P0 project.
 - Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
 
-##### Lecture
+##### Lecture - 11/09
 - Design and development workflows.
 
-##### Technical
+##### Technical - 11/12
 - ARKit collaborative sessions.
 
 ***
@@ -292,12 +279,12 @@
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 - Make progress on your M4P0 project development and come ready to talk about it in class.
 
-##### Lecture
+##### Lecture  - 11/16
 - The history of the art gallery
 - Modern vs. Contemporary
 - The curator
 
-##### Technical
+##### Technical - 11/19
 - N/A
 
 ***
@@ -311,12 +298,12 @@
 ##### Homework
 - Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
 
-##### Lecture
+##### Lecture - 11/23
 - Digital technology as an artwork
 - Exhibiting digital artworks
 - Archiving and conserving digital artworks
 
-##### Technical
+##### Technical - 11/26
 - Unity Inputs
 - Unity PlayerPrefs
 
@@ -330,11 +317,11 @@
 ##### Homework
 - Make progress on your prototype
 
-##### Lecture
+##### Lecture - 11/30
 - N/A
 - Book at least one [office hours](https://calendar.google.com/calendar/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg) with your group.
 
-##### Technical
+##### Technical - 12/03
 - none
 
 ***
@@ -348,9 +335,9 @@
 - Prepare your slides for in-person presentation.
 - Prepare a one-page poster as a hand-out.
 
-##### Lecture
+##### Lecture - 12/07
 - Course evaluations
-- Presentation of projects
 
-##### Technical
-- none
+
+##### Technical - 12/10
+- Presentation of projects
