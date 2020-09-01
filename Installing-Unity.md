@@ -2,11 +2,11 @@
 
 1. Download [Unity Hub](https://unity3d.com/get-unity/download?ref=personal). The Unity Hub will help you manage your Unity versions.
 
-2. Once UnityHub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2019.3 at the beginning of the 2020 Spring semester.
+2. Once UnityHub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2020.1.4 (at the beginning of the 2020 Fall semester).
 
 ![Unity Installation](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_hub_install.png)
 
-3. When prompted which components you should install, **make sure to tick iOS Build Support** (and any other platform you would like to develop for, but iOS is important).
+3. When prompted which components you should install, **make sure to tick the Build Support for your phone**. For iPhones, tick `iOS Build Support` and for Android, tick `Android Build Support` (and any other platform you would like to develop for, but the mobile platform is important).
 
 ![Unity Components Selection](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_components.png)
 
@@ -16,23 +16,9 @@
 
 1. Download and install [XCode](https://developer.apple.com/xcode/), which will allow Unity to communicate to your iPhone. Sign in to XCode with your Apple ID, which should be linked to a Personal Developer Account.
 
-2. Done!
+2. Once you build a project with Unity, Unity will generate an XCode project folder. You will then need to open the `.xproj` file, which should automatically open in XCode.
 
-3. Just kidding. Once you build a project with Unity, Unity will generate an XCode project folder. You will then need to open the `.xproj` file, which should automatically open in XCode. In XCode, press the Play button at the top left, with your iPhone tethered and the VR app should launch on the device.
-
-# Test a Project
-
-1. Download the Cardboard SDK from [here](https://github.com/googlevr/gvr-unity-sdk/releases)
-
-2. Open Unity and create a new 3D project.
-
-3. Click on `Assets > Import Package... > Custom Package`.
-
-4. Navigate to the folder where you've downloaded the Google VR SDK from step 1 and open `GoogleVRForUnity_1.xxx.unitypackage`.
-
-5. In the pop-up window, leave everything checked and click `Import`. Now, all of the files should be in a folder called `GoogleVR`. Check the `Console` tab at the bottom panel to check for any errors.
-
-6. Open `GoogleVR > Demos > Scenes > HelloVR.unity`. Click the play button and look around!
+3. Just kidding.  In XCode, press the Play button at the top left, with your iPhone tethered and the AR app should launch on the device.
 
 
 # Build Settings
@@ -41,12 +27,10 @@
 
 2. In the bottom left list, select the platform you want to build for (Android, iOS, Desktop), and click on **Switch Platforms**. The current platform is the one with the Unity Logo next to it. It might take some time to switch from one platform to another, as assets get converted to the appropriate format.
 
-3. Then, click on **Player Settings**. At the very top, change *Company Name* and *Product Name* to something unique (i.e., not *Google* and *Youtube* -you could pick, for example *AltReal2017* and *FirstTest*). This will only be public if you decide to put your VR app on the Play Store or on the App Store.
+3. Then, click on **Player Settings**. At the very top, change *Company Name* and *Product Name* to something unique (i.e., not *Google* and *Youtube* -you could pick, for example *AugmentingGallery* and *FirstTest*). This will only be public if you decide to put your AR app on the Play Store or on the App Store.
 
-4. Click on **Resolution and Presentation** to expand that menu. Under the section **Orientation > Default Orientation**, select **Landscape Left** from the dropdown menu.
+4. In **Other Settings**, change the **Bundle Identifier** so that it matches the Company Name and Product Name that you've chosen at the beginning (which would be, in our case, *com.AltReal2017.FirstTest*).
 
-5. In **Other Settings**, change the **Bundle Identifier** so that it matches the Company Name and Product Name that you've chosen at the beginning (which would be, in our case, *com.AltReal2017.FirstTest*).
+5. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat). For iOS, set **Target Minimum iOS Version** to **11.0**.
 
-6. For Android, set the **Minimum API Level** to **19** (Android 4.4 KitKat). For iOS, set **Target Minimum iOS Version** to **7.0**.
-
-7. Done! Click Build and Run.
+6. Done! Click Build and Run.
