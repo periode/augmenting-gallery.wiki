@@ -45,17 +45,23 @@
 
 #### Week 2 - Augmenting Technologies
 
+What were the visions of early computer pioneers as they developed new technologies, such as the Internet and the computer screen? How did they envision humans and computers cooperating? Did it turn out to be true or not?
+
 ##### Readings
 - [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 - [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
 - [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
+
+#### Videos
+- [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/exploring-the-editor-layout) (10min).
 - [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#) (5min).
 - [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements) (10min).
 
 ##### Homework
 - Create a GitHub account.
-- Setup a blog.
-- Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
+- - Setup a blog. This is where you will post your weekly reading responses (including this very week).
+- - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
+- [Install Unity](https://github.com/periode/augmenting-gallery/wiki/Installing-Unity)
 
 ##### Lecture - 09/09
 - Augmented Reality, past, present and future
