@@ -2,7 +2,9 @@
 
 1. Download [Unity Hub](https://unity3d.com/get-unity/download?ref=personal). The Unity Hub will help you manage your Unity versions.
 
-2. Once UnityHub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2020.1.4 (at the beginning of the 2020 Fall semester).
+2. Once UnityHub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2020.1.4 (at the beginning of the 2020 Fall semester). **If you are presented with the Manage License screen, just exit it on the top left corner of the screen and you will be able to select Installs**
+
+2b. At some point, you will be required to [create a free Unity account](https://id.unity.com/account/new), and log in to Unity with it, so might as well do it while Unity will be downloading/installing.
 
 ![Unity Installation](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_hub_install.png)
 
