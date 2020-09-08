@@ -10,7 +10,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 
 - [example](https://yourlinkhere.com)
 - [steven](https://stevenaugmentinggallery.tumblr.com/)
-- [Vince](https://https://invinceble.hosting.nyu.edu/augmenting-the-gallery/)
+- [vince](https://invinceble.hosting.nyu.edu/augmenting-the-gallery/)
 
 ---
 ---
