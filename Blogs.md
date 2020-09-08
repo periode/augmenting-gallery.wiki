@@ -1,10 +1,10 @@
 ## How To Update This Page
 
-Click on the EDIT PAGE button at the top right, then add your name and the link to your blog with the following format:
+Click on the green `Edit` button at the top right, then add your name and the link to your blog with the following format:
 
 `[your name](your url)`.
 
-If you don't see the Edit button, this could either mean that (1) you haven't sent Pierre your GitHub username or (2), you have sent it, but haven't clicked on the confirmation link sent by GitHub.
+If you don't see the button, this could either mean that (1) you haven't sent Pierre your GitHub username or (2), you have sent it, but haven't clicked on the confirmation link sent by GitHub.
 
 ## Fall 2020
 
