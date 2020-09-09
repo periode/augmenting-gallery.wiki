@@ -68,9 +68,9 @@ What were the visions of early computer pioneers as they developed new technolog
 - Introduction to ARKit, Unity XR and IDEs
 
 ##### Technical - 09/10
-- Unity XR, ARKit and Vuforia
-- Build systems for iOS
-- Procedural instantiation and modification of GameObjects
+- Introduction to Unity
+- GameObject / Component / Script model in Unity
+- Introduction to C#
 - Importing Assets in Unity
 
 ***
@@ -100,7 +100,6 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Technical - 09/17
 
 - UI and Canvas in Unity
-- **Due** Augmented Exercise 1
 - Event System and Touch Inputs
 - Prefabs
 
@@ -123,12 +122,13 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Technical
 - Raycasting
-- ARKit-specific programming (image markers)
-- **Due** Augmented Exercise 2
+- AR Foundation
 
 ***
 
 #### Week 5 - Augmenting Spaces
+
+**DUE: AUGMENTED EXERCISE 1**
 
 ##### Readings
 
@@ -145,7 +145,8 @@ What were the visions of early computer pioneers as they developed new technolog
 - Smart environments
 
 ##### Technical - 10/01
-- ARKit programming 2
+- ARKit programming
+- Image markers
 - Plane detection
 
 
@@ -168,11 +169,12 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Technical - 10/08
 - Unity Collab
-- **Due** Augmented Exercise 3
 
 ***
 
 #### Week 7 - Role of Museums
+
+**DUE: AUGMENTED EXERCISE 2**
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -237,6 +239,8 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Week 10 - Museums, Publics and Education
 
+**DUE: AUGMENTED EXERCISE 3**
+
 ##### Readings
 - [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
@@ -273,6 +277,8 @@ What were the visions of early computer pioneers as they developed new technolog
 ***
 
 ### Week 12 - Art Galleries
+
+**DUE: AUGMENTED EXERCISE 4**
 
 ##### Readings
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
