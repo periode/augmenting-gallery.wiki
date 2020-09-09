@@ -4,22 +4,23 @@
 
 ## Exercise 1 - Object Story
 
+### Due - 10/01 - Week 5
+
 This exercise should be done individually.
 
 #### Prompt
 
-- Develop a Unity application which tells a story about an object (a 3D model) through text and images. Use at least 4 text fields and 4 images.
+- Develop a Unity application which tells a story about an object (a 3D model) through text, images and/or sounds. Use at least 4 text fields and 4 images.
 
-- Make your story change over time by writing a timer script which will change the content of at least one image and/or one text field. For example, after 10 seconds, an image could switch from the picture of a water fountain to a water bottle.
+- Make your story interactive writing a script which will change the content of at least one image and/or one text field. It is up to you to decide where the user should tap to access that content.
 
 - You can choose to be as explicit or  as you want about how the information relates to the object (e.g. is it a series of strict descriptions of the object? is it a collage of anecdotes in which the object was involved? is it a group of testimonies from different people about their experience with that object?)
 
 #### Skills
 
-Learn about importing images, using Text fields, and basic C# scripting.
+Learn about importing images, using Text fields, basic C# scripting, and user input.
 
-#### Steps
-
+#### Troubleshooting
 
 1. Import a 3D object in Unity from one of these collections ([British Museum](https://sketchfab.com/britishmuseum), [Rosicrucian Museum](https://sketchfab.com/egyptianmuseum)). You will need a free sketchfab account to download them, and download the `.obj` format. To import the object, see [here](https://docs.unity3d.com/Manual/HOWTO-importObject.html). 
 
@@ -43,6 +44,8 @@ Learn about importing images, using Text fields, and basic C# scripting.
 
 ## Exercise 2 - Getting Started With ARKit
 
+### Due - 10/15 - Week 7
+
 This exercise should be done individually.
 
 #### Prompt
@@ -56,6 +59,7 @@ The objects that you choose should tell a broader story through their relationsh
 #### Skills
 
 - Practicing user inputs
+- Practicing ARKit
 - Setting up a development pipeline for mobile export
 
 #### Steps
@@ -86,6 +90,8 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 ***
 
 ## Exercise 3 - Augmented Object
+
+### Due - 11/05 - Week 10
 
 This exercise can be done either alone or in pairs.
 
@@ -119,6 +125,8 @@ This exercise can be done either alone or in pairs.
 ***
 
 ## Exercise 4 - Augmented Space
+
+### Due - 10/23 - Week 13
 
 This exercise should be done in groups.
 
