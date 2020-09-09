@@ -12,7 +12,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [steven](https://stevenaugmentinggallery.tumblr.com/)
 - [vince](https://invinceble.hosting.nyu.edu/augmenting-the-gallery/)
 - [phoebe](https://yx1935.wixsite.com/website)
-- [safeya] (https://sea398.tumblr.com)
+- [safeya](https://sea398.tumblr.com)
 ---
 ---
 ---
