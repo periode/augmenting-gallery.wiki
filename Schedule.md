@@ -86,6 +86,10 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 
+##### Homework
+
+- Complete the exercise started in lab last week: make an object change color by clicking on the screen. You can refer to the class recording for how to do so.
+
 ##### Lecture - 09/14
 
 - Technology and Media Studies
