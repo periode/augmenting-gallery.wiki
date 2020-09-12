@@ -86,10 +86,6 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 
-##### Homework
-
-- [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story) - Build an application that exposes an object's story.
-
 ##### Lecture - 09/14
 
 - Technology and Media Studies
@@ -112,9 +108,6 @@ What were the visions of early computer pioneers as they developed new technolog
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
-##### Homework
-- [Augmented Exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit) -  Getting started with ARKit.
-
 ##### Lecture - 09/24
 - The object
 - The art-object
@@ -128,7 +121,9 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Week 5 - Augmenting Spaces
 
-**DUE: AUGMENTED EXERCISE 1**
+**DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
+
+##### Homework
 
 ##### Readings
 
@@ -158,9 +153,6 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
-##### Homework
-- Finish [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmenting Object
-
 ##### Lecture - 10/05
 
 - Presentation from the M4P0 team.
@@ -174,7 +166,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Week 7 - Role of Museums
 
-**DUE: AUGMENTED EXERCISE 2**
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
