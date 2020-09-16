@@ -15,6 +15,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [anna](https://paninibrot.tumblr.com/)
 - [sasha](https://wp.nyu.edu/augmentingthegallery_sasha/)
 - [susanne](https://medium.com/@susniemann)
+- [Amalia](https://augmentingthegalleryblogfall2020aces.wordpress.com/)
 
 ---
 ---
