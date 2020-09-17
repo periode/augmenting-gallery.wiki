@@ -118,6 +118,16 @@ What were the visions of early computer pioneers as they developed new technolog
 - The art-object
 - The display
 
+#### Homework
+
+- Finish the exercise we started in Unity last week
+- Create a canvas with two buttons
+- Import two images into Unity
+- One button should make one image appear
+- The other button should make the other image appear
+
+(For the purposes of this exercise, you can treat "appear" as "change the scale from 0 to 1". If you want to do it the "proper" way, you can look into [GameObject.SetActive()](https://docs.unity3d.com/ScriptReference/GameObject.SetActive.html))
+
 ##### Technical
 - Raycasting
 - AR Foundation
