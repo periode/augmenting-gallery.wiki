@@ -2,7 +2,7 @@
 
 Click on the green `Edit` button at the top right, then add your name and the link to your blog with the following format:
 
-`[Arina](https://www.arinasblog.com)`.
+`[name](url)`.
 
 If you don't see the button, this could either mean that (1) you haven't sent Pierre your GitHub username or (2), you have sent it, but haven't clicked on the confirmation link sent by GitHub.
 
@@ -16,6 +16,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [sasha](https://wp.nyu.edu/augmentingthegallery_sasha/)
 - [susanne](https://medium.com/@susniemann)
 - [Amalia](https://augmentingthegalleryblogfall2020aces.wordpress.com/)
+- [Arina](https://www.arinasblog.com)
 
 ---
 ---
