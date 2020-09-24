@@ -24,22 +24,21 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 #### Troubleshooting
 
-1. Import a 3D object in Unity from one of these collections ([British Museum](https://sketchfab.com/britishmuseum), [Rosicrucian Museum](https://sketchfab.com/egyptianmuseum)). You will need a free sketchfab account to download them, and download the `.obj` format. To import the object, see [here](https://docs.unity3d.com/Manual/HOWTO-importObject.html). 
+1. Import a 3D object in Unity from one of these collections ([British Museum](https://sketchfab.com/britishmuseum), [Rosicrucian Museum](https://sketchfab.com/egyptianmuseum)), or any other you find online. You will need a free sketchfab account to download them, and download the `.obj` format, or any other format mentioned on the [Unity Supported 3D formats](https://docs.unity3d.com/Manual/3D-formats.html) page. To import the object, see [here](https://docs.unity3d.com/Manual/HOWTO-importObject.html). 
 
 2. You might need to unzip the file multiple times. In case the texture doesn't import properly (i.e. the object is all grey):
 - Create a new **Material** (`Assets > Create > Material`)
 - Click on the Material. In the Inspector window, drag and drop your **Texture** (i.e. the image file that came in the zip file), inside the little square next to `Albedo`, towards the top of the window.
 - Then, click on the 3D object on which you want to put the texture. You might need to click on the arrow next to it in order to get the object which actually has the **Mesh Renderer** component. Inside that component, go to `Materials > Element 0` and drag your newly created Material into that field.
 
-3. Create texts (GameObject -> 3D object -> text mesh pro), and click `Import TMS`. You can change the content of the Text in the Inspector Panel.
+3. Create texts (GameObject -> 3D object -> text mesh pro or GameObject -> UI -> Text).
 4. Create images (GameObject -> 2D object -> sprite). Then drag and drop the images you want to use in your Project panel (the one at the bottom). Once they're imported into Unity, click on the image; inside the Inspector panel, click on `Texture Type > Sprite (2d and UI)`, click `Apply` and drag the image into the scene!
 5. Repeat steps 1-5 until you have enough images and texts.
-7. Create a new script and attach it as a component to *the object whose text you want to change*.
-8. In order to write a timer to change some text, you need a variable to hold the time at which the timer starts, and the time at which the timer should make something happen. You can see an example of it [here](https://github.com/periode/augmenting-gallery/blob/master/code/MyTimerScript.cs).
+6. Write scripts to change the display of the Texts or Sprites.
 
 #### Extra
 
-- Make multiple images and text change at different rates.
+- Make multiple images and text change on different interactions.
 - Integrate audio and/or video files.
 
 ***
