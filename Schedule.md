@@ -138,26 +138,21 @@ What were the visions of early computer pioneers as they developed new technolog
 
 **DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
-##### Homework
-
 ##### Readings
 
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
-- [*Situated Computing*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Gero_Situated_Computing.pdf), John S. Gero, University of Sidney, 2006.
-
-##### Homework
-- Start [Exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmenting-object) - Augmented Object
 
 ##### Lecture - 09/28
+
 - Augmented Spaces
 - Spatial Computing
 - Smart environments
 
 ##### Technical - 10/01
+
 - ARKit programming
-- Image markers
-- Plane detection
+- Exercise 1 presentation
 
 
 ***
