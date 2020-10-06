@@ -18,7 +18,7 @@
 **Resources**
 - Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/2_HouseOfAbelam.pdf)
 - Code: [github](https://github.com/museum4punkt0/StorytellAR)
-- Videos: [owncloud](https://owncloud.gwdg.de/index.php/s/xySjz4leSoH5qjS)
+- Videos: [owncloud](https://owncloud.gwdg.de/index.php/s/kXBOl58RxgEfFaQ/download)
 
 ### 3 - Humboldt Foyer
 
