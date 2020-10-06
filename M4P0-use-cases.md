@@ -28,12 +28,3 @@
 
 **Resources**
 - Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/3_HumboldtForumFoyer.pdf)
-
-### 4 - Object Talk
-
-**Contact person**: [Conrad Mücke](mailto:conrad.muecke@humboldtforum.org)
-
-**Challenge**: Augment the conversation that can be had around a particular object of the SMB collection. How can augmenting a physical artifact best support a live exchange around it? This will involve communication between devices, interaction design and archival techniques.
-
-**Resources**
-- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/4_ObjectTalk.pdf)
