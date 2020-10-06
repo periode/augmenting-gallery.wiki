@@ -169,8 +169,13 @@ What were the visions of early computer pioneers as they developed new technolog
 - Group creation
 - Overview of assignment
 
+##### Homework
+
+Write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. We will discuss those further in class. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
+
 ##### Technical - 10/08
-- Unity Collab
+- Group formation
+- ARFoundation
 
 ***
 
