@@ -51,7 +51,7 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop an AR application which allows your user to position at least 6 different objects around the physical world. Half of those objects should be positioned on user-input, and the other half on
+- Develop an AR application which allows your user to position at least 3 different objects around the physical world.
 
 - The most important part of the homework this week is to be able to properly export a project from Unity into your device (iPhone or iPad). It is complicated the first time to set everything up, but if it has worked once, you're good to go for the rest of the semester!
 
@@ -85,7 +85,6 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 #### Extra
 
-- Implement a way for your users to place different objects.
 - Use Text Fields to provide feedback and information to your user.
 
 ***
