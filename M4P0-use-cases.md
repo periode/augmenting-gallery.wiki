@@ -7,7 +7,7 @@
 **Resources**
 - Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/1_Gemaeldegalerie.pdf)
 - Screenshots: [link](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/1_Gemaeldegalerie_Screenshots.zip)
-- Videos: [reconstruct the artwork](https://vimeo.com/396893721) | gi[layers of the painting](https://vimeo.com/396893526) | [Case Study Video of the Project](https://vimeo.com/311211225) (the password for all videos is `smb`)
+- Videos: [reconstruct the artwork](https://vimeo.com/396893721) | [layers of the painting](https://vimeo.com/396893526) (the password for all videos is `smb`)
 
 ### 2 - House of Abelam
 
