@@ -181,8 +181,6 @@ Write a short blog post about **two** projects that you would be interested in w
 
 #### Week 7 - Role of Museums
 
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
 ##### Readings
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
@@ -203,6 +201,8 @@ Write a short blog post about **two** projects that you would be interested in w
 ***
 
 #### Week 8 - Offline Museums
+
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 
