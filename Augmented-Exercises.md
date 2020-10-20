@@ -45,7 +45,7 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 10/15 - Week 7
+### Due - 10/22 - Week 7
 
 This exercise should be done individually.
 
