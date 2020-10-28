@@ -92,7 +92,7 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 ## Exercise 3 - Augmented Object
 
-### Due - 11/05 - Week 10
+### Due - 11/12 - Week 11
 
 This exercise can be done either alone or in pairs.
 
@@ -127,9 +127,9 @@ This exercise can be done either alone or in pairs.
 
 ## Exercise 4 - Augmented Space
 
-### Due - 10/23 - Week 13
+### No Due Date -- Additional
 
-This exercise should be done in groups.
+This exercise can be done in groups.
 
 #### Prompt
 - Develop an application with ARKit using the spatial APIs of Unity (geolocalization, compass, device orientation) in order to reveal something about at least two places in a city: stories of people living there, stories of an architecture, connections between two places, first steps of a treasure hunt, environmental storytelling, etc. Your story can be either real (documentary) or fictional.
