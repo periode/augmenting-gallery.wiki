@@ -264,7 +264,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ***
 
-#### Week 11 - Museums and Utopia
+### Week 11 - Museums and Utopia
 
 **DUE: AUGMENTED EXERCISE 3**
 
@@ -273,7 +273,6 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 - Start making *development* progress on your M4P0 project.
-- Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
 
 ##### Lecture - 11/09
 - Design and development workflows.
@@ -296,6 +295,7 @@ Write a short blog post about **two** projects that you would be interested in w
 ##### Homework
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 - Make progress on your M4P0 project development and come ready to talk about it in class.
+- Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
 
 ##### Lecture  - 11/16
 - The history of the art gallery
