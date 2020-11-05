@@ -101,7 +101,7 @@ This exercise can be done either alone or in pairs.
 - Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of an object of your choosing. Think about why this object, what it does to people, and how it contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
 
 #### Skills
-- Place at least ten different objects, with at least some text and some images.
+- Place at least ten different GameObjects, with at least some text and some images.
 - Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
 - Use prefabs to create objects at runtime.
 - Use Raycasting to interact with some of the objects that you've created.
