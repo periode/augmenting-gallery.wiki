@@ -272,13 +272,16 @@ Write a short blog post about **two** projects that you would be interested in w
 - [*The Museum: A Refuge for Utopian Thought*](https://www.nyu.edu/classes/bkg/web/museutopia.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Homework
+- Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 - Start making *development* progress on your M4P0 project.
 
 ##### Lecture - 11/09
 - Design and development workflows.
 
 ##### Technical - 11/12
-- ARKit collaborative sessions.
+- Present your augmented exercise
+- Unity Collab
+- Compass and Gyroscope
 
 ***
 
@@ -293,7 +296,7 @@ Write a short blog post about **two** projects that you would be interested in w
 - [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 
 ##### Homework
-- Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
+
 - Make progress on your M4P0 project development and come ready to talk about it in class.
 - Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
 
