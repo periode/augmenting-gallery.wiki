@@ -273,9 +273,10 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
-- Start making *development* progress on your M4P0 project.
+- Finalize the design on your M4P0 project.
 
 ##### Lecture - 11/09
+- The role of utopias and imagination
 - Design and development workflows.
 
 ##### Technical - 11/12
