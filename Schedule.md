@@ -326,8 +326,7 @@ Write a short blog post about **two** projects that you would be interested in w
 - Archiving and conserving digital artworks
 
 ##### Technical - 11/26
-- Unity Inputs
-- Unity PlayerPrefs
+- Thanksgiving - **No Class**
 
 ***
 
