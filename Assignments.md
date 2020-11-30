@@ -49,10 +49,10 @@ The final document should be around 5 pages, *excluding* images and diagrams.
 **Due December 10th**
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
-- A write-up including the previously submitted application design proposal, as well as the result of the first round of presentations on **April 22nd** as well as results of user-testing (5-6 pages)
+- A write-up including the previously submitted application design proposal, starting from your design document, including revisions (what changed), process (how did that change happen), implementation (how it was made) and testing (how it worked out) (5-6 pages).
 - A fully-functional application implementing your design
-- A presentation to be shown on **May 20th**
-- A single-page hand-out to be given to audience members on **May 20th**
+- A presentation to be shown on **December 10th**
+- A single-page hand-out to be given to audience members on **December 10th**
 
 **SUBMISSION**
 1. Send an email to your instructor with a zip file including the full Unity project, the write-up, the hand-out, a documentation video and at least 3 representative screenshots.
