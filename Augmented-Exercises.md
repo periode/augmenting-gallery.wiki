@@ -4,7 +4,7 @@
 
 ## Exercise 1 - Object Story
 
-### Due - 10/01 - Week 5
+### Due - 02/16 - Week 4
 
 This exercise should be done individually.
 
@@ -45,7 +45,7 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 10/22 - Week 7
+### Due - 03/04 - Week 6
 
 This exercise should be done individually.
 
@@ -92,9 +92,9 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 ## Exercise 3 - Augmented Object
 
-### Due - 11/12 - Week 11
+### Due - 03/16 - Week 8
 
-This exercise can be done either alone or in pairs.
+This exercise should be done individually.
 
 #### Prompt
 

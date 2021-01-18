@@ -23,7 +23,7 @@ Participation will be graded on:
 
 ### Collection exploration - 25% - Individual work
 
-**Due December 17th**
+**Due March 15th**
 
 *You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 - background research on the institution and the collection chosen
@@ -46,7 +46,7 @@ The final document should be around 5 pages, *excluding* images and diagrams.
 
 ### Final project - 30% - Group work
 
-**Due December 10th**
+**Due May 13th**
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
 - A write-up including the previously submitted application design proposal, starting from your design document, including revisions (what changed), process (how did that change happen), implementation (how it was made) and testing (how it worked out) (5-6 pages).
