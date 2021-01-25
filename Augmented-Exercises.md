@@ -14,7 +14,7 @@ This exercise should be done individually.
 
 - Make your story interactive writing a script which will change the content of at least one image and/or one text field. It is up to you to decide where the user should tap to access that content.
 
-- Highlight the cultural significance of an object through its **production**, **communication** and **consumption**.
+- Highlight the cultural significance of an object through its **production**, **communication** and **consumption** (Refer to the [Du Gay and Hall reading](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf) for that week).
 
 - You can choose to be as explicit or  as you want about how the information relates to the object (e.g. is it a series of strict descriptions of the object? is it a collage of anecdotes in which the object was involved? is it a group of testimonies from different people about their experience with that object?)
 
