@@ -66,10 +66,8 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- [Create a GitHub account](https://github.com/join).
-- - Setup a blog. This is where you will post your weekly reading responses (*including this very week*).
-- - Send me your GitHub username; I will add you to the website and you will be able to edit the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page in order to add your blog.
-- [Install Unity](https://github.com/periode/augmenting-gallery/wiki/Installing-Unity)
+- Setup a blog. This is where you will post your weekly reading responses (*including this very week*) and homework documentation.
+- Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
 ##### Lecture - 02/02
 
