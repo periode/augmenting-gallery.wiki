@@ -239,7 +239,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 #### Week 9 - Online Museums
 
-**DUE: COLLECTION EXPLORATION**
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
