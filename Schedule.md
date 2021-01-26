@@ -5,22 +5,21 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 09/03
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 09/09 + 09/10
-- [3 - Interaction Design](#week-3---interaction-design) - 09/14 + 09/17
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 09/21 + 09/24
-- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 09/28 + 10/01
-- [6 - Museum Partners Presentation](#week-6---museum4punkt0-i) - 10/05 + 10/08
-- [7 - Role of Museums](#week-7---role-of-museums) - 10/12 + 10/15
-- Fall Break
-- [8 - Offline Museums](#week-8---offline-museums) - 10/19 + 10/22
-- [9 - Online Museums](#week-9---online-museums) - 10/26 + 10/29
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 11/02 + 11/05
-- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 11/09 + 11/12
-- [12 - Art Galleries](#week-12---art-galleries) 11/16 + 11/19
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 11/23
-- [14 - Work Session](#week-14---work-session) - 11/30 + 12/03
-- [15 - Final Presentations](#week-15---final-presentations) - 11/07 + 11/10
+- [1 - Introduction](#week-1---introduction) - 28/01
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 02/02 + 04/02
+- [3 - Interaction Design](#week-3---interaction-design) - 09/02 + 11/02
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
+- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 23/02 + 25/02
+- [6 - Museum Partners Presentation](#week-6---museum4punkt0-i) - 02/03 + 04/03
+- [7 - Role of Museums](#week-7---role-of-museums) - 09/03 + 11/03
+- [8 - Offline Museums](#week-8---offline-museums) - 16/03 + 18/03
+- [9 - Online Museums](#week-9---online-museums) - 23/03 + 25/03
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03 + 01/04
+- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 06/04 + 08/04
+- [12 - Art Galleries](#week-12---art-galleries) 13/04 + 15/04
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 20/04 + 22/04
+- [14 - Work Session](#week-14---work-session) - 27/04 + 29/04
+- [15 - Final Presentations](#week-15---final-presentations) - 04/05 + 06/05
 
 ***
 

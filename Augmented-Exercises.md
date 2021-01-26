@@ -10,7 +10,7 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop a Unity application which tells a story about an object (a 3D model) through text, images and/or sounds. Use at least 4 text fields and 4 images.
+- Develop a Unity application which tells a story about an object (a 3D model) through text, images and/or sounds. Use at least 4 text fields and 4 images. The story should be related to the *social/economical/cultural/... context* that the object is embedded in.
 
 - Make your story interactive writing a script which will change the content of at least one image and/or one text field. It is up to you to decide where the user should tap to access that content.
 
@@ -36,6 +36,14 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 5. Repeat steps 1-5 until you have enough images and texts.
 6. Write scripts to change the display of the Texts or Sprites.
 
+#### Grading Rubric
+
+| Technical soundness | UI Design | Kinds of media (text, images, audio, video, 3D models) | Critical Inquiry ([production, mediation, consumption](https://periode.github.io/augmenting-gallery/augmenting-objects.html#objects)) |
+| ------------------- | --------- | ------------ | ---------------- |
+| Bugs make it impossible to use the app | One UI button to trigger the next information | One kind (text) | One aspect of the object is investigated
+| Slight bugs | Two UI buttons to trigger different informations | Two kinds (text/image) | Two aspects of the object is investigated
+| No bugs at all | Three UI buttons to trigger informations | Three kinds (text/image/sound) | Three aspects of the object is investigated
+
 #### Extra
 
 - Make multiple images and text change on different interactions.
@@ -51,17 +59,19 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop an AR application which allows your user to position at least 1 object around the physical world.
+- Starting from your object in your previous exercise, develop an AR application which allows your user to position a series of objects around the physical world.
 
-- The most important part of the homework this week is to be able to properly export a project from Unity into your device (iPhone or iPad). It is complicated the first time to set everything up, but if it has worked once, you're good to go for the rest of the semester!
+- There are two important parts in the homework this week:
+- - Learning how to properly export a project from Unity into your device (iPhone, iPad or Android).
+- - Learning how to use prefabs, raycasting and instantiations to make objects appear.
 
 The objects that you choose should tell a broader story through their relationship. Think of the features we discussed in class (when was it made, how was it made, where was it made, etc.), in order to choose an interesting set of relationships between objects. You can find some websites for 3D models in the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) page.
 
 #### Skills
 
 - Practicing user inputs
-- Practicing ARKit
-- Setting up a development pipeline for mobile export
+- Practicing the ARKit build process
+- Practicing prefab instantiation
 
 #### Steps
 
@@ -83,10 +93,19 @@ You're (almost!) all set. Now we just need to export the Unity project, into XCo
 
 You can find all the build steps [here](https://github.com/periode/augmenting-gallery/wiki/How-to-build-an-AR-iPhone-app).
 
+#### Grading rubric
+
+| Technical soundness             | UI Design                                                                  | Number of Objects | Collective meaning |
+| -------------------             | ---------                                                                  | ------------ | ---------------- |
+| The app is not built on mobile  | No UI                                                                      | 3-4 objects  | The objects placed as a collection have one meaning
+| The app is built on mobile      | UI communicating the state of the object (e.g. which object to place next) | 5-7 objects  | The objects placed as a collection have multiple meanings
+|                                 | Interactable UI (e.g. button)                                              | 8-10 objects | The objects placed each have relevant information accompanying them (e.g. name, description, etc.)
+
 #### Extra
 
-- Allow the user to place different objects.
-- Use Text Fields to provide feedback and information to your user.
+- Display information related to each object.
+- Only allow the user to position an object once, and make it change position when the user taps a surface again.
+- Customize the AR Planes
 
 ***
 
@@ -101,16 +120,16 @@ This exercise should be done individually.
 - Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of an object of your choosing. Think about why this object, what it does to people, and how it contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
 
 #### Skills
+
 - Place at least ten different GameObjects, with at least some text and some images.
 - Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
 - Use prefabs to create objects at runtime.
 - Use Raycasting to interact with some of the objects that you've created.
 
-
 #### Extra
+
 - Use audio elements to reinforce your statement.
 - Use colliders as triggers to make the space around the object responsive.
-
 
 #### Grading Rubric
 
@@ -132,13 +151,12 @@ This exercise should be done individually.
 This exercise can be done in groups.
 
 #### Prompt
+
 - Develop an application with ARKit using the spatial APIs of Unity (geolocalization, compass, device orientation) in order to reveal something about at least two places in a city: stories of people living there, stories of an architecture, connections between two places, first steps of a treasure hunt, environmental storytelling, etc. Your story can be either real (documentary) or fictional.
 
 #### Skills
+
   - Set your story in at least two different places and include some sort of interactivity.
-
-#### Steps
-
 
 #### Extra
   - Set your story in at least 4 places, with at least one permanent and one temporary.
