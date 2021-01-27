@@ -59,9 +59,11 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Videos
 
-- [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/exploring-the-editor-layout) (10min).
-- [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#) (5min).
-- [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements) (10min).
+- [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1)
+- [2 - importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
+- [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/exploring-the-editor-layout).
+- [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#).
+- [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements).
 
 ##### Homework
 
@@ -94,6 +96,10 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 
+##### Videos
+
+- [3 - user interfaces and canvas](https://www.youtube.com/watch?v=uloEkWFSaqc&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=5)
+
 ##### Homework
 
 - Complete the exercise started in lab last week: make an object change color by clicking on the screen. You can refer to the class recording for how to do so.
@@ -108,7 +114,6 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - UI and Canvas in Unity
 - Event System and Touch Inputs
-- Prefabs
 
 ***
 
@@ -145,6 +150,10 @@ What were the visions of early computer pioneers as they developed new technolog
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
+##### Videos
+
+- [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
+
 ##### Lecture - 02/23
 
 - Augmented Spaces
@@ -154,6 +163,7 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Technical - 02/25
 
 - Raycasting
+- Prefabs
 - ARKit building process
 
 ***
