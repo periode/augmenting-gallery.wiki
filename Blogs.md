@@ -9,6 +9,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 ## Spring 2021
 
 - [shahad](https://shahad-hamwi.tumblr.com/)
+- [victor](https://wp.nyu.edu/abudhabi-victorquinonez/)
 
 
 ## Fall 2020
