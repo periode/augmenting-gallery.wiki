@@ -6,6 +6,11 @@ Click on the green `Edit` button at the top right, then add your name and the li
 
 If you don't see the button, this could either mean that (1) you haven't sent Pierre your GitHub username or (2), you have sent it, but haven't clicked on the confirmation link sent by GitHub.
 
+## Spring 2021
+
+- [shahad](https://shahad-hamwi.tumblr.com/)
+
+
 ## Fall 2020
 
 - [steven](https://stevenaugmentinggallery.tumblr.com/)
