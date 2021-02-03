@@ -4,6 +4,8 @@
 
 *Short exercises allowing you to explore both technical practices in Unity and AR development as well as theoretical concepts mentioned in class.*
 
+Details and walkthroughs on the [Augmented Exercises page](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises).
+
 ### Submission
 
 1. Write a short blog post about what you did, how you did it, and why you did it.
