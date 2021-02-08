@@ -11,6 +11,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [shahad](https://shahad-hamwi.tumblr.com/)
 - [victor](https://wp.nyu.edu/abudhabi-victorquinonez/)
 - [matthew](https://infairvar.medium.com/)
+- [elizabeth](https://elizabethcoc.tumblr.com/)
 - [shreya](https://wp.nyu.edu/artsampscience-shreyagoel/)
 
 
