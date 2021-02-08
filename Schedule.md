@@ -95,6 +95,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 *OPTIONAL*
 
+- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 
 ##### Videos
