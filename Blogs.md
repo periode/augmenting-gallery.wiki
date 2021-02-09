@@ -12,7 +12,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [victor](https://wp.nyu.edu/abudhabi-victorquinonez/)
 - [matthew](https://infairvar.medium.com/)
 - [elizabeth](https://elizabethcoc.tumblr.com/)
-- [shreya](https://wp.nyu.edu/artsampscience-shreyagoel/)
+- [ruyang](https://zhruang.github.io/AugTheGallery/)
 
 
 ## Fall 2020
@@ -41,6 +41,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [tala](https://ta1579.wixsite.com/augmented)
 - [claudia](https://cgn237.wixsite.com/augmented)
 - [Chuning](https://wp.nyu.edu/galleryarchuning/)
+- [shreya](https://wp.nyu.edu/artsampscience-shreyagoel/)
 - [maria](https://augmentingthegallerymariahatz.wordpress.com)
 
 ## Spring 2019
