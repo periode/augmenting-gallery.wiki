@@ -14,6 +14,7 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [elizabeth](https://elizabethcoc.tumblr.com/)
 - [ruyang](https://zhruang.github.io/AugTheGallery/)
 - [omar](https://omarouldali.wordpress.com/category/spring-2021-augmenting-the-gallery/)
+- [daniel](https://denobleu.medium.com/)
 
 
 ## Fall 2020
