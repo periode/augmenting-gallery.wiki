@@ -10,8 +10,8 @@
 - [3 - Interaction Design](#week-3---interaction-design) - 09/02 + 11/02
 - [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
 - [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 23/02 + 25/02
-- [6 - Museum Partners Presentation](#week-6---museum4punkt0-i) - 02/03 + 04/03
-- [7 - Role of Museums](#week-7---role-of-museums) - 09/03 + 11/03
+- [6 - Role of Museums](#week-6---role-of-museums) - 02/03 + 04/03
+- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 09/03 + 11/03
 - [8 - Offline Museums](#week-8---offline-museums) - 16/03 + 18/03
 - [9 - Online Museums](#week-9---online-museums) - 23/03 + 25/03
 - [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03 + 01/04
@@ -174,9 +174,35 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ***
 
-#### Week 6 - Museum Partners Presentation
+#### Week 6 - Role of Museums
 
 **DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
+
+##### Readings
+
+- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
+- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
+- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
+
+##### Homework
+
+- Finish your Augmented Exercise #2.
+
+##### Lecture - 03/09
+
+- The history and role of museums
+- The museum object, the object in the museum
+- The place of technology in museums
+
+##### Technical - 03/04
+
+- Group formation
+- ARFoundation examples
+- Presenting the exercise 2
+
+***
+
+#### Week 7 - Museum Partners Presentation
 
 ##### Readings
 
@@ -191,33 +217,6 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Homework
 
 Write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. We will discuss those further in class. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
-
-##### Technical - 03/04
-
-- Group formation
-- ARFoundation examples
-- Presenting the exercise 2
-
-***
-
-#### Week 7 - Role of Museums
-
-##### Readings
-
-- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
-- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
-- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
-
-##### Homework
-
-- Blog about the use-case you are working on, explaining **why** you're interested in them, and giving at least **three** options of how you could envision augmenting them.
-- Come prepared to discuss them in class.
-
-##### Lecture - 03/09
-
-- The history and role of museums
-- The museum object, the object in the museum
-- The place of technology in museums
 
 ##### Technical - 03/11
 
