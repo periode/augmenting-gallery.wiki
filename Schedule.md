@@ -104,7 +104,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Complete the exercise started in lab last week: make an object change color by clicking on the screen. You can refer to the class recording for how to do so.
+- Complete the exercise started in lab last week: import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
 
 ##### Lecture - 02/09
 
