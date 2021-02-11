@@ -4,7 +4,7 @@
 
 ## Exercise 1 - Object Story
 
-### Due - 02/16 - Week 4
+### Due - 02/18 - Week 4
 
 This exercise should be done individually.
 
