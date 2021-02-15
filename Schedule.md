@@ -153,18 +153,28 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Readings
 
-- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006.
+- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
 ##### Videos
 
 - [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
+- [5 - build process]() (upcoming)
 
 ##### Lecture - 02/23
 
 - Augmented Spaces
 - Spatial Computing
 - Smart environments
+
+##### Homework
+
+- Visit [The Met Unframed](https://themetunframed.com/) on your mobile phone. Go through the experience and write a blog post documenting your thoughts:
+- - What did you think of the experience?
+- - - In terms of interface design? In terms of museum visit?
+- - - How do you understand the relationship between this website and the museum?
+- - Describe one positive and one negative aspect (technical or curatorial) that really stood out to you.
+- What are some additional features you would propose?
 
 ##### Technical - 02/25
 
