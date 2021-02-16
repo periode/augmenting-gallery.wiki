@@ -1,6 +1,11 @@
-*Here are the general steps you will have to follow in order to fulfill each exercise. These are meant to guide you in the overall direction.*
+*Here are the general descriptions of the augmented exercises, along with the steps you will have to follow in order to fulfill each exercise. These are meant to guide you in the overall direction.*
 
-**All homework submissions must include a google drive and a screen recording of your app working**
+## Submission
+
+All homework submissions will exist as **a post on your blog** with:
+- a google drive link to your zipped Unity project
+- a screen recording (video) of your project working
+- a short description of the project
 
 ## Exercise 1 - Object Story
 
