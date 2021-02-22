@@ -198,7 +198,7 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 - Finish your Augmented Exercise #2.
 
-##### Lecture - 03/09
+##### Lecture - 03/02
 
 - The history and role of museums
 - The museum object, the object in the museum
@@ -206,8 +206,8 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 ##### Technical - 03/04
 
-- Group formation
 - ARFoundation examples
+- Arrays and Raycasting
 
 ***
 
@@ -221,9 +221,8 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 ##### Lecture - 03/09
 
-- Presentation from the museums team.
-- Group creation
-- Overview of assignment
+- Unity Animations
+- Presentation of Augmented Exercise 2
 
 ##### Homework
 
@@ -231,14 +230,13 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 03/11
 
-- Unity Animations
-- Presentation of Augmented Exercise 2
+- Presentation from the museums team.
+- Group creation
+- Overview of assignment
 
 ***
 
 #### Week 8 - Offline Museums
-
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -259,12 +257,12 @@ Write a short blog post about **two** projects that you would be interested in w
 ##### Technical - 03/18
 
 - ARKit Images
-- Presenting your collection exploration
-- Presenting Augmented Exercise 3
 
 ***
 
 #### Week 9 - Online Museums
+
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -273,7 +271,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 
-- Finish your augmented exercise.
+- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
 ##### Lecture - 03/23
 
@@ -289,8 +287,6 @@ Write a short blog post about **two** projects that you would be interested in w
 ***
 
 #### Week 10 - Museums, Publics and Education
-
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
 
 ##### Readings
 
@@ -308,14 +304,14 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 04/01
 
-- Present your Augmented Exercise 3
 - Spatial Unity with geolocalization and compass
+- Present your design documents
 
 ***
 
 ### Week 11 - Museums and Utopia
 
-**DUE: DESIGN DOCUMENTS**
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
 
 ##### Readings
 
@@ -323,7 +319,6 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 
-- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md).
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 
 ##### Lecture - 04/06
@@ -333,9 +328,8 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 04/08
 
-- Present your design documents
+- Present your Augmented Exercise 3
 - Unity Collab
-- Compass and Gyroscope
 
 ***
 

@@ -58,7 +58,7 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 03/04 - Week 6
+### Due - 03/09 - Week 7
 
 This exercise should be done individually.
 
@@ -116,7 +116,7 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 ## Exercise 3 - Augmented Object
 
-### Due - 03/16 - Week 8
+### Due - 04/08 - Week 11
 
 This exercise should be done individually.
 
