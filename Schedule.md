@@ -188,8 +188,6 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 #### Week 6 - Role of Museums
 
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
 ##### Readings
 
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -210,17 +208,18 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 - Group formation
 - ARFoundation examples
-- Presenting the exercise 2
 
 ***
 
 #### Week 7 - Museum Partners Presentation
 
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
+
 ##### Readings
 
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
-##### Lecture - 03/02
+##### Lecture - 03/09
 
 - Presentation from the museums team.
 - Group creation
@@ -233,12 +232,13 @@ Write a short blog post about **two** projects that you would be interested in w
 ##### Technical - 03/11
 
 - Unity Animations
+- Presentation of Augmented Exercise 2
 
 ***
 
 #### Week 8 - Offline Museums
 
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -259,13 +259,12 @@ Write a short blog post about **two** projects that you would be interested in w
 ##### Technical - 03/18
 
 - ARKit Images
+- Presenting your collection exploration
 - Presenting Augmented Exercise 3
 
 ***
 
 #### Week 9 - Online Museums
-
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -274,7 +273,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 
-- Finish your collection exploration.
+- Finish your augmented exercise.
 
 ##### Lecture - 03/23
 
@@ -290,6 +289,8 @@ Write a short blog post about **two** projects that you would be interested in w
 ***
 
 #### Week 10 - Museums, Publics and Education
+
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
 
 ##### Readings
 
@@ -307,9 +308,8 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 04/01
 
-- Beyond Unity: HTTP and APIs - part II
+- Present your Augmented Exercise 3
 - Spatial Unity with geolocalization and compass
-- Work session
 
 ***
 
