@@ -169,12 +169,14 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Visit [The Met Unframed](https://themetunframed.com/) on your mobile phone. Go through the experience and write a blog post documenting your thoughts:
-- - What did you think of the experience?
-- - - In terms of interface design? In terms of museum visit?
-- - - How do you understand the relationship between this website and the museum?
-- - Describe one positive and one negative aspect (technical or curatorial) that really stood out to you.
-- What are some additional features you would propose?
+- ~~Visit [The Met Unframed](https://themetunframed.com/) on your mobile phone. Go through the experience and write a blog post documenting your thoughts:~~
+- - ~~What did you think of the experience?~~
+- - - ~~In terms of interface design? In terms of museum visit?~~
+- - - ~~How do you understand the relationship between this website and the museum?~~
+- - ~~Describe one positive and one negative aspect (technical or curatorial) that really stood out to you.~~
+- ~~What are some additional features you would propose?~~
+
+The Met Unframed has been taken offline, so the homework. Find the documentation [here](https://www.unit9.com/project/the-met-unframed/).
 
 ##### Technical - 02/25
 
