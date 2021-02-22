@@ -159,7 +159,7 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Videos
 
 - [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
-- [5 - build process]() (upcoming)
+- [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
 ##### Lecture - 02/23
 
