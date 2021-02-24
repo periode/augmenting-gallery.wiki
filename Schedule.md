@@ -158,7 +158,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Videos
 
-- [3 - prefabs](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
+- [3 - prefabs & animation](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
 - [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
 - [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
