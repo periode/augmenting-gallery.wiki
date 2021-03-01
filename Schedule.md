@@ -205,6 +205,10 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 - The museum object, the object in the museum
 - The place of technology in museums
 
+##### Videos
+
+- [10 - Arrays and inputs](https://www.youtube.com/watch?v=LO4n5pOEk_c&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=10)
+
 ##### Technical - 03/04
 
 - ARFoundation examples
