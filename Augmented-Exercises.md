@@ -84,7 +84,7 @@ The objects that you choose should tell a broader story through their relationsh
 - Similarly, import the `ARKit XR Foundation` package, this one being specific to iOS.
 - Now that the packages are successfully imported, you can create **XR** GameObjects. Specifically we need to add a `AR Session` object, and a `AR Session Origin`. The first one takes care of starting, updating, and exiting all the AR systems. The second one takes care of adapting the camera orientation to the orientation of your device.
 - Don't forget to delete the `Main Camera` that is automatically created in the default scene.
-- Now, in order to see the planes that are detected by AR Kit, we need to create an object which will appear to represent the recognized planes. To do so, we first add a component to the `AR Session` object: `AR Session > Add Component > AR Plane Manager`.
+- Now, in order to see the planes that are detected by AR Kit, we need to create an object which will appear to represent the recognized planes. To do so, we first add a component to the `AR Session Origin` object: `AR Session Origin > Add Component > AR Plane Manager`.
 - Then, we create `GameObject > XR > Default Plane` and we add the created object to the component we made in the previous step, in the `Plane Prefab` field (click on the little dot next to that field to open the explorer).
 
 We now have the bare bones of an AR App: we can look around and visualize detected planes. The next step is to set up the system which will allow us to interact with those planes.
