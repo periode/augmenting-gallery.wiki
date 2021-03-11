@@ -245,6 +245,10 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Readings
 
+- N/A
+
+###### Optional
+
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
 ##### Homework
@@ -261,6 +265,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 03/18
 
+- [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
 - ARKit Images
 
 ***
