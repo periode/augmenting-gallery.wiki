@@ -1,30 +1,17 @@
-### 1 - Gemäldegalerie
+### 1 - Museum Für Kommunikation
 
-**Contact Person**: [Ceren Topcu](mailto:c.topcu@smb.spk-berlin.de)
+**Contact Person**: [Ceren Topcu](mailto:ceren.topcu@gmail.com)
 
-**Challenge**: Augment the painting collection of the Galerie to provide meaningful contextual information while not disturbing non-AR users. You can either extend the existing app that has already been developed, or you can build your own. The technological focus will be on image detection and information display.
+**Challenge**: Imagine what would be the postcard of the 21st century, one that would be communicated through the medium of AR. What do people use postcards for? What are they used for? To whom do they send it? In general, this project involves research on the object of postcards, and thinking about how *[remediation](http://mastersofmedia.hum.uva.nl/blog/2010/09/04/remediation-will-new-media-eat-older-media-alive/)* happens between AR and postcards.
 
 **Resources**
-- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/1_Gemaeldegalerie.pdf)
-- Screenshots: [link](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/1_Gemaeldegalerie_Screenshots.zip)
-- Videos: [reconstruct the artwork](https://vimeo.com/396893721) | [layers of the painting](https://vimeo.com/396893526) (the password for all videos is `smb`)
+- Full presentation: to be uploaded
 
-### 2 - House of Abelam
+### 2 - Voices of the museum
 
 **Contact person**: [Cristina Navarro](mailto:c.navarro@smb.spk-berlin.de)
 
-**Challenge**: Augment the guided tour experience by developing an app which is used by both the guide and the visitors during their tour of the House of Abelam in the Humboldt Forum. The focus will be on designing a digital mediation through which the guide can control what the visitors see, but which doesn't stand in the way of human-to-human interaction.
+**Challenge**: Design an AR app which will focus on highlighted objects from the Jacobsen collection. Highlighting these objects will need to include voices from (1) the collector himself, Jacobsen, (2) the communities from which those masks were taken and (3) the museum which is now exhibiting those objects. The first and second voices will need some research work; the third will have some more creative freedom.
 
 **Resources**
-- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/2_HouseOfAbelam.pdf)
-- Code: [github](https://github.com/museum4punkt0/StorytellAR)
-- Videos: [owncloud](https://owncloud.gwdg.de/index.php/s/kXBOl58RxgEfFaQ/download)
-
-### 3 - Humboldt Foyer
-
-**Contact person**: [Alan Prohm](mailto:alan.prohm@humboldtforum.org)
-
-**Challenge**: Augment the foyer of the Humboldt Forum by displaying in digital space the Highlights of the Humboldt Forum, in anticipation of the official opening. The focus would be on the spatial layout of the objects across the space of the foyer and indicate their provenance and destination to the public.
-
-**Resources**
-- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/3_HumboldtForumFoyer.pdf)
+- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/2_VoicesOfMuseum.pdf)
