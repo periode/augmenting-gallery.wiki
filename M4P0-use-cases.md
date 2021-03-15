@@ -14,4 +14,4 @@
 **Challenge**: Design an AR app which will focus on highlighted objects from the Jacobsen collection. Highlighting these objects will need to include voices from (1) the collector himself, Jacobsen, (2) the communities from which those masks were taken and (3) the museum which is now exhibiting those objects. The first and second voices will need some research work; the third will have some more creative freedom.
 
 **Resources**
-- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/2_VoicesOfMuseum.pdf)
+- Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/2_VoicesOfMuseum.pdf)
