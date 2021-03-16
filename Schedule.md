@@ -253,8 +253,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 
-- Get in touch with the contact person at the museum regarding your project. Discuss your idea with them and see how they can help (assets, examples, code, reports, visitor studies, etc.).
-- Come prepared to present what project you've decided to work on for the museum.
+- Start thinking about which collection you would like to augment for the next assignment.
 
 ##### Lecture - 03/16
 
@@ -281,7 +280,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Homework
 
-- Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
+- Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
 ##### Lecture - 03/23
 
