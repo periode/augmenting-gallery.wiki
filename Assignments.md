@@ -38,11 +38,11 @@ March 25th
 - - what can you work with? images? texts? 3D models? can you find complimentary material on other sources?
 - proposal for using this collection an AR app
 - - include a short version of the design document: including core features, technologies used, etc.
-- layout and mock-up of the proposed application
+- layout and mock-up of the proposed application, made with Adobe XD, Figma, or another wireframing tool of your choice.
 - - including the different interfaces, possibly interactive.
 - description of the user flow and of the user-experience
 
-The final document should be around 4 pages, *excluding* images and diagrams.
+The final document should be around 2 pages, *excluding* images and diagrams.
 
 ### Submission
 
