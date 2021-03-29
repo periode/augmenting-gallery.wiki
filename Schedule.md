@@ -320,8 +320,6 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ### Week 11 - Museums and Utopia
 
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
-
 ##### Readings
 
 - [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
@@ -343,6 +341,8 @@ Write a short blog post about **two** projects that you would be interested in w
 ***
 
 ### Week 12 - Art Galleries
+
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
 
 ##### Readings
 
