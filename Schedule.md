@@ -313,7 +313,8 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 04/01
 
-- Spatial Unity with geolocalization and compass
+- ARKit image detection
+- Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and [Compass]()
 - Present your design documents
 
 ***
