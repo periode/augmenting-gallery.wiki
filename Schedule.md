@@ -357,7 +357,7 @@ Write a short blog post about **two** projects that you would be interested in w
 ##### Homework
 
 - Make progress on your museum project development and come ready to talk about it in class.
-- Choose a database of cultural heritage of your choosing (indicative list [here](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) to activate in your [Collection Activation assignment](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work). Write a blog post as to why you're interested in this database and list some of the possibilities you intend to develop.
+- Finish your Augmented Exercise 3
 
 ##### Lecture  - 04/13
 
