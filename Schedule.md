@@ -390,7 +390,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Technical - 04/22
 
-- Thanksgiving - **No Class**
+- Project work
 
 ***
 
