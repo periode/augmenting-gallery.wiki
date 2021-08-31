@@ -9,13 +9,13 @@
 - [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 13/09 + 15/09
 - [3 - Interaction Design](#week-3---interaction-design) - 20/09 + 22/09
 - [4 - Augmenting Objects](#week-4---augmenting-objects) - 27/09 + 29/09
-- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 04/10 + 06/10
+- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 04/10 + 06/10
 - [6 - Role of Museums](#week-6---role-of-museums) - 12/10 + 13/10
 - [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 18/10 + 20/10
 - [8 - Offline Museums](#week-8---offline-museums) - 25/10 + 27/10
 - [9 - Online Museums](#week-9---online-museums) - 01/11 + 03/11
 - [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 08/11 + 10/11
-- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 15/11 + 17/11
+- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 15/11 + 17/11
 - [12 - Art Galleries](#week-12---art-galleries) 22/11 + 24/11
 - [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 29/11 + 01/12
 - [14 - Work Session](#week-14---work-session) - 06/12 + 08/12
@@ -191,6 +191,9 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
+
+**Optional**
+
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 
 ##### Homework
@@ -224,16 +227,16 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Lecture - 18/10
 
-- Unity Animations
-- Presentation of Augmented Exercise 2
+- Presentation from the museums team.
 
 ##### Homework
 
-Write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. We will discuss those further in class. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
+After the museum partners' presentation, write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
 
 ##### Technical - 20/10
 
-- Presentation from the museums team.
+- Unity Animations
+- Presentation of Augmented Exercise 2
 - Group creation
 - Overview of assignment
 
@@ -245,7 +248,7 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - N/A
 
-###### Optional
+**Optional**
 
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
