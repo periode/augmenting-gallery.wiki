@@ -5,21 +5,21 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 28/01
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 02/02 + 04/02
-- [3 - Interaction Design](#week-3---interaction-design) - 09/02 + 11/02
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
-- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 23/02 + 25/02
-- [6 - Role of Museums](#week-6---role-of-museums) - 02/03 + 04/03
-- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 09/03 + 11/03
-- [8 - Offline Museums](#week-8---offline-museums) - 16/03 + 18/03
-- [9 - Online Museums](#week-9---online-museums) - 23/03 + 25/03
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03 + 01/04
-- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 06/04 + 08/04
-- [12 - Art Galleries](#week-12---art-galleries) 13/04 + 15/04
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 20/04 + 22/04
-- [14 - Work Session](#week-14---work-session) - 27/04 + 29/04
-- [15 - Final Presentations](#week-15---final-presentations) - 04/05 + 06/05
+- [1 - Introduction](#week-1---introduction) - 08/09
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 13/09 + 15/09
+- [3 - Interaction Design](#week-3---interaction-design) - 20/09 + 22/09
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 27/09 + 29/09
+- [5 - Augmenting Spaces](#week-5---augmenting-spaces) - 04/10 + 06/10
+- [6 - Role of Museums](#week-6---role-of-museums) - 12/10 + 13/10
+- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 18/10 + 20/10
+- [8 - Offline Museums](#week-8---offline-museums) - 25/10 + 27/10
+- [9 - Online Museums](#week-9---online-museums) - 01/11 + 03/11
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 08/11 + 10/11
+- [11 - Museums and Utopia](#week-11---museums-and-utopia) - 15/11 + 17/11
+- [12 - Art Galleries](#week-12---art-galleries) 22/11 + 24/11
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 29/11 + 01/12
+- [14 - Work Session](#week-14---work-session) - 06/12 + 08/12
+- [15 - Final Presentations](#week-15---final-presentations) - 13/12
 
 ***
 
@@ -33,13 +33,13 @@
 
 - none
 
-##### Lecture - 09/03
+##### Lecture - 09/08
 
 - Class Introduction
 - House Keeping
 - The state of digital media in the world
 
-##### Technical - 01/28
+##### Technical - 09/08
 
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
@@ -71,12 +71,12 @@ What were the visions of early computer pioneers as they developed new technolog
 - - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), [Svbtle](https://svbtle.com/), etc.
 - Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
-##### Lecture - 02/02
+##### Lecture - 09/13
 
 - Augmented Reality, past, present and future
 - Introduction to ARKit, Unity XR and IDEs
 
-##### Technical - 02/04
+##### Technical - 09/15
 
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
@@ -106,13 +106,13 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - Complete the exercise started in lab last week: import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
 
-##### Lecture - 02/09
+##### Lecture - 09/20
 
 - Technology and Media Studies
 - Interaction design and interface design
 - User Interfaces (UI) and User Experiences (UX)
 
-##### Technical - 02/11
+##### Technical - 09/22
 
 - UI and Canvas in Unity
 - Event System and Touch Inputs
@@ -132,7 +132,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
 
-##### Lecture - 02/16
+##### Lecture - 09/27
 
 - The object
 - The art-object
@@ -143,7 +143,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - N/A
 
-##### Technical - 02/18
+##### Technical - 09/29
 
 **MAKE UP DAY FOR MONDAY CLASSES**
 
@@ -162,7 +162,7 @@ What were the visions of early computer pioneers as they developed new technolog
 - [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
 - [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
-##### Lecture - 02/23
+##### Lecture - 04/10
 
 - Augmented Spaces
 - Spatial Computing
@@ -179,7 +179,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 The Met Unframed has been taken offline, so the homework. Find the documentation [here](https://www.unit9.com/project/the-met-unframed/).
 
-##### Technical - 02/25
+##### Technical - 06/10
 
 - Raycasting
 - Prefabs
@@ -199,7 +199,7 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 - Finish your Augmented Exercise #2.
 
-##### Lecture - 03/02
+##### Lecture - 12/10
 
 - The history and role of museums
 - The museum object, the object in the museum
@@ -209,7 +209,7 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 - [10 - Arrays and inputs](https://www.youtube.com/watch?v=LO4n5pOEk_c&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=10)
 
-##### Technical - 03/04
+##### Technical - 13/10
 
 - ARFoundation examples
 - Arrays and Raycasting
@@ -224,7 +224,7 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 - [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
-##### Lecture - 03/09
+##### Lecture - 18/10
 
 - Unity Animations
 - Presentation of Augmented Exercise 2
@@ -233,7 +233,7 @@ The Met Unframed has been taken offline, so the homework. Find the documentation
 
 Write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. We will discuss those further in class. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
 
-##### Technical - 03/11
+##### Technical - 20/10
 
 - Presentation from the museums team.
 - Group creation
@@ -255,14 +255,14 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Start thinking about which collection you would like to augment for the next assignment.
 
-##### Lecture - 03/16
+##### Lecture - 25/10
 
 - The different spaces of a museum
 - Guides in museums
 - Walking and orientations
 - Introducing the design proposal
 
-##### Technical - 03/18
+##### Technical - 27/10
 
 - [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
 - ARKit Images
@@ -282,13 +282,13 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
-##### Lecture - 03/23
+##### Lecture - 01/11
 
 - Online information organization
 - The virtual museum
 - The museum beyond its walls
 
-##### Technical - 03/25
+##### Technical - 03/11
 
 - Beyond Unity: HTTP and APIs - part I
 - Present the collection activations
@@ -306,12 +306,12 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Make progress on your design document and come ready to discuss it in class.
 
-##### Lecture - 03/30
+##### Lecture - 08/11
 
 - The educational mission of museums
 - The social mission of museums
 
-##### Technical - 04/01
+##### Technical - 10/11
 
 - ARKit image detection
 - Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and [Compass]()
@@ -329,12 +329,12 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 
-##### Lecture - 04/06
+##### Lecture - 15/11
 
 - The role of utopias and imagination
 - Design and development workflows.
 
-##### Technical - 04/08
+##### Technical - 17/11
 
 - Present your Augmented Exercise 3
 - Unity Collab
@@ -359,13 +359,13 @@ Write a short blog post about **two** projects that you would be interested in w
 - Make progress on your museum project development and come ready to talk about it in class.
 - Finish your Augmented Exercise 3
 
-##### Lecture  - 04/13
+##### Lecture  - 22/11
 
 - The history of the art gallery
 - Modern vs. Contemporary
 - The curator
 
-##### Technical - 04/15
+##### Technical - 24/11
 
 - N/A
 
@@ -382,13 +382,13 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
 
-##### Lecture - 04/20
+##### Lecture - 29/11
 
 - Digital technology as an artwork
 - Exhibiting digital artworks
 - Archiving and conserving digital artworks
 
-##### Technical - 04/22
+##### Technical - 01/12
 
 - Project work
 
@@ -404,11 +404,11 @@ Write a short blog post about **two** projects that you would be interested in w
 
 - Make progress on your prototype
 
-##### Lecture - 04/27
+##### Lecture - 06/12
 
 - N/A
 
-##### Technical - 04/29
+##### Technical - 08/12
 
 - none
 
@@ -425,10 +425,6 @@ Write a short blog post about **two** projects that you would be interested in w
 - Prepare your slides for in-person presentation.
 - Prepare a one-page poster as a hand-out.
 
-##### Lecture - 05/04
+##### Lecture - 13/12
 
 - Course evaluations
-
-##### Technical - 05/06
-
-- Presentation of projects
