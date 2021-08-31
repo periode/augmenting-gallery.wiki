@@ -143,7 +143,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Homework
 
-- N/A
+- Finish your Augmented Exercise 1
 
 ##### Technical - 09/29
 
@@ -167,7 +167,10 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Make progress on your exercise #2. Come ready to present it in class.
+- Write a short (300-500w) response on your blog about the reading, addressing some of those points:
+- - How can a museum be a place for utopia?
+- - Have you personally had such an experience when visiting a museum? Why? Why not?
+- - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
 
 ##### Lecture - 15/11
 
