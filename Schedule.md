@@ -53,9 +53,12 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Readings
 
-- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 - [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
 - [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
+
+**Optional**
+
+- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 
 #### Videos
 
@@ -68,7 +71,7 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Homework
 
 - Setup a blog. This is where you will post your weekly reading responses (*including this very week*) and homework documentation.
-- - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), [Svbtle](https://svbtle.com/), etc.
+- - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
 - Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
 ##### Lecture - 09/13
@@ -90,13 +93,13 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Readings
 
 - [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
-- [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
 - [*The Rhetoric of Videogames*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
 
-*OPTIONAL*
+**Optional**
 
 - [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
+- [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
 
 ##### Videos
 
@@ -128,7 +131,7 @@ What were the visions of early computer pioneers as they developed new technolog
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
-*OPTIONAL*
+*Optional*
 
 - [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
 
@@ -137,7 +140,6 @@ What were the visions of early computer pioneers as they developed new technolog
 - The object
 - The art-object
 - The display
-- Exercise 1 presentation
 
 #### Homework
 
@@ -145,16 +147,17 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Technical - 09/29
 
-**MAKE UP DAY FOR MONDAY CLASSES**
+- Exercise 1 presentation
+- Physics in Unity
+- Scene Management
 
 ***
 
-#### Week 5 - Augmenting Spaces
+#### Week 5 - Museums and Utopia
 
 ##### Readings
 
-- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
-- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
+- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 ##### Videos
 
@@ -162,22 +165,14 @@ What were the visions of early computer pioneers as they developed new technolog
 - [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
 - [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
-##### Lecture - 04/10
-
-- Augmented Spaces
-- Spatial Computing
-- Smart environments
-
 ##### Homework
 
-- ~~Visit [The Met Unframed](https://themetunframed.com/) on your mobile phone. Go through the experience and write a blog post documenting your thoughts:~~
-- - ~~What did you think of the experience?~~
-- - - ~~In terms of interface design? In terms of museum visit?~~
-- - - ~~How do you understand the relationship between this website and the museum?~~
-- - ~~Describe one positive and one negative aspect (technical or curatorial) that really stood out to you.~~
-- ~~What are some additional features you would propose?~~
+- Make progress on your exercise #2. Come ready to present it in class.
 
-The Met Unframed has been taken offline, so the homework. Find the documentation [here](https://www.unit9.com/project/the-met-unframed/).
+##### Lecture - 15/11
+
+- The role of utopias and imagination
+- Design and development workflows.
 
 ##### Technical - 06/10
 
@@ -319,11 +314,12 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ***
 
-### Week 11 - Museums and Utopia
+### Week 11 - Augmenting Spaces
 
 ##### Readings
 
-- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
+- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
 ##### Homework
 
@@ -331,8 +327,9 @@ Write a short blog post about **two** projects that you would be interested in w
 
 ##### Lecture - 15/11
 
-- The role of utopias and imagination
-- Design and development workflows.
+- Augmented Spaces
+- Spatial Computing
+- Smart environments
 
 ##### Technical - 17/11
 
