@@ -55,6 +55,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
 - [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
+- [HYPER-REALITY](https://www.youtube.com/watch?v=YJg02ivYzSs), Keiichi Matsuda, 2016.
 
 **Optional**
 
