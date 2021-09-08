@@ -72,7 +72,7 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Homework
 
 - Setup a blog. This is where you will post your weekly reading responses (*including this very week*) and homework documentation.
-- - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
+- - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [Notion](https://www.notion.so/), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
 - Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
 ##### Lecture - 09/13
