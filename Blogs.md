@@ -11,6 +11,8 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [tiffany](https://wp.nyu.edu/tiffanylin/category/augmenting-gallery/)
 - [carly](https://medium.com/@ckw283)
 - [iris](https://heady-atmosphere-507.notion.site/Augmenting-the-Gallery-e4b668d0bb9c4d8a9101c31e8fb9dbef)
+- [leo](https://augmentingthevoid.wordpress.com/)
+- [lisa](https://augment-lisco.tumblr.com/)
 
 ## Spring 2021
 
