@@ -11,6 +11,8 @@
 - [shama](https://augmentingthegallerybyshama.tumblr.com/)
 - [mingyue](https://mingyuechen.com/augmenting-the-gallery/)
 - [sarah](https://quilt-barberry-e9d.notion.site/513ffd871ff4446ab35fa44dfad5d3cd?v=b4733b3c6deb47e78aae16fd691951ef)
+- [calli](https://medium.com/@csn266)
+- [mingren](https://mfnyuag.wordpress.com/)
 
 ## Spring 2021
 
