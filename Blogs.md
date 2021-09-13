@@ -1,10 +1,4 @@
-## How To Update This Page
-
-Click on the green `Edit` button at the top right, then add your name and the link to your blog with the following format:
-
-`[name](url)`.
-
-If you don't see the button, this could either mean that (1) you haven't sent Pierre your GitHub username or (2), you have sent it, but haven't clicked on the confirmation link sent by GitHub.
+# Blogs
 
 ## Fall 2021
 
@@ -13,6 +7,9 @@ If you don't see the button, this could either mean that (1) you haven't sent Pi
 - [iris](https://heady-atmosphere-507.notion.site/Augmenting-the-Gallery-e4b668d0bb9c4d8a9101c31e8fb9dbef)
 - [leo](https://augmentingthevoid.wordpress.com/)
 - [lisa](https://augment-lisco.tumblr.com/)
+- [mella](https://augmentingdagallery.tumblr.com/)
+- [shama](https://augmentingthegallerybyshama.tumblr.com/)
+- [mingyue](https://mingyuechen.com/augmenting-the-gallery/)
 
 ## Spring 2021
 
