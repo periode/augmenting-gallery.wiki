@@ -109,6 +109,8 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Homework
 
 - Complete the exercise started in lab last week: import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
+- - Find 3D models websites on the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources#3d-models) page.
+- - Find more info on importing 3D models on the [Unity Manual](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
 
 ##### Lecture - 09/20
 
