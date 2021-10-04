@@ -14,6 +14,7 @@
 - [calli](https://medium.com/@csn266)
 - [mingren](https://mfnyuag.wordpress.com/)
 - [yichen](https://medium.com/@yl6692)
+- [joshua](https://joshualee0619.tumblr.com/)
 
 ## Spring 2021
 
