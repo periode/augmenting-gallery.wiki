@@ -97,9 +97,8 @@ You're (almost!) all set. If you're on Android, connect your device in debug mod
 
 #### Extra
 
-- Display information related to each object.
-- Only allow the user to position an object once, and make it change position when the user taps a surface again.
-- Customize the AR Planes
+- Allow the user to place an object
+- Display multiple objects related to the main object
 
 ***
 
