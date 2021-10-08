@@ -66,7 +66,7 @@ This exercise should be done individually.
 
 - Starting from your object in your previous exercise, develop an AR application which which positions your object and the accompanying information around the physical world.
 
-- There are two important parts in the homework this week:
+- There are two important parts in the assignment:
 - - Learning how to properly export a project from Unity into your device (iPhone, iPad or Android).
 - - Learning how ARFoundation positions objects relative to the camera, and how buttons work in world space in AR.
 
@@ -89,11 +89,11 @@ You're (almost!) all set. If you're on Android, connect your device in debug mod
 
 #### Grading rubric
 
-| Technical soundness             | UI Design                                                                  | Number of Objects | Collective meaning |
+| Technical soundness             | UI Design                                                                  | Number of information | Object meaning |
 | -------------------             | ---------                                                                  | ------------ | ---------------- |
-| The app is not built on mobile  | No UI                                                                      | 3-4 objects  | The objects placed as a collection have one meaning
-| The app is built on mobile      | UI communicating the state of the object (e.g. which object to place next) | 5-7 objects  | The objects placed as a collection have multiple meanings
-|                                 | Interactable UI (e.g. button)                                              | 8-10 objects | The objects placed each have relevant information accompanying them (e.g. name, description, etc.)
+| The app is not built on mobile  | No UI                                                                      | 1-2 UI elements | One of the aspects (production/mediation/consumption) of the object is addressed
+| The app is built on mobile      | static, screen space UI | 3-5 UI elements | 3 aspects of the object are addressed
+|                                 | Interactable UI (e.g. button)                                              | 6+ UI elements | Additional ways in which the object helps us understand the world at large are explored.
 
 #### Extra
 
