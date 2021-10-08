@@ -58,17 +58,17 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 03/11 - Week 7
+### Due - 13/10 - Week 7
 
 This exercise should be done individually.
 
 #### Prompt
 
-- Starting from your object in your previous exercise, develop an AR application which allows your user to position a series of objects around the physical world.
+- Starting from your object in your previous exercise, develop an AR application which which positions your object and the accompanying information around the physical world.
 
 - There are two important parts in the homework this week:
 - - Learning how to properly export a project from Unity into your device (iPhone, iPad or Android).
-- - Learning how to use prefabs, raycasting and instantiations to make objects appear.
+- - Learning how ARFoundation positions objects relative to the camera, and how buttons work in world space in AR.
 
 The objects that you choose should tell a broader story through their relationship. Think of the features we discussed in class (when was it made, how was it made, where was it made, etc.), in order to choose an interesting set of relationships between objects. You can find some websites for 3D models in the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) page.
 
@@ -84,19 +84,8 @@ The objects that you choose should tell a broader story through their relationsh
 - Similarly, import the `ARKit XR Foundation` package, this one being specific to iOS.
 - Now that the packages are successfully imported, you can create **XR** GameObjects. Specifically we need to add a `AR Session` object, and a `AR Session Origin`. The first one takes care of starting, updating, and exiting all the AR systems. The second one takes care of adapting the camera orientation to the orientation of your device.
 - Don't forget to delete the `Main Camera` that is automatically created in the default scene.
-- Now, in order to see the planes that are detected by AR Kit, we need to create an object which will appear to represent the recognized planes. To do so, we first add a component to the `AR Session Origin` object: `AR Session Origin > Add Component > AR Plane Manager`.
-- Then, we create `GameObject > XR > Default Plane` and we add the created object to the component we made in the previous step, in the `Plane Prefab` field (click on the little dot next to that field to open the explorer).
 
-We now have the bare bones of an AR App: we can look around and visualize detected planes. The next step is to set up the system which will allow us to interact with those planes.
-
-- First, on the `AR Session Origin` object, add a `AR Raycast Manager` component. This is what will help us figure out whether we're hitting some part of the space that ARKit has recognized.
-- Second, add an `InteractionManager` script, also on the `AR Session Origin` object. You can download the script [here](https://github.com/periode/augmenting-gallery/blob/master/code/AR%20Foundation%20Basics/Assets/InteractionManager.cs) (if you copy and paste that code, make sure that you indeed name your script *exactly* `InteractionManager`.
-- Third, we actually need an object to create! You can create any object, but a simple one would be `GameObject > 3D Object > Cube`. (**!!!** Since Unity units are equal to meters, a cube of scale 1, 1, 1 will be 1 meter wide! You might want to make it a bit smaller.)
-- Finally, set the cube you've just created as the `Object To Appear` field in the `Interaction Manager` component of the `AR Session Origin`.
-
-You're (almost!) all set. Now we just need to export the Unity project, into XCode, and into our device.
-
-You can find all the build steps [here](https://github.com/periode/augmenting-gallery/wiki/How-to-build-an-AR-iPhone-app).
+You're (almost!) all set. If you're on Android, connect your device in debug mode and click `Build and Run`. If you're on iPhone, you just need to export the Unity project, into XCode, and into your device. You can find all the build steps [here](https://github.com/periode/augmenting-gallery/wiki/How-to-build-an-AR-iPhone-app).
 
 #### Grading rubric
 
@@ -116,7 +105,7 @@ You can find all the build steps [here](https://github.com/periode/augmenting-ga
 
 ## Exercise 3 - Augmented Object
 
-### Due - 04/08 - Week 11
+### Due - 14/11 - Week 11
 
 This exercise should be done individually.
 
