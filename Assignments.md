@@ -28,7 +28,7 @@ Participation will be graded on:
 
 ### Due Date
 
-March 25th
+October 27th
 
 *You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 
