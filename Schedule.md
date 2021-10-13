@@ -190,6 +190,8 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Week 6 - Role of Museums
 
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
+
 ##### Readings
 
 - [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
@@ -222,8 +224,6 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Week 7 - Offline Museums
 
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
 ##### Readings
 
 
@@ -236,22 +236,23 @@ What were the visions of early computer pioneers as they developed new technolog
 ##### Lecture - 18/10
 
 - The different spaces of a museum
-- Guides in museums
 - Walking and orientations
 - Introducing the design proposal
 
 ##### Homework
 
-- Start thinking about which collection you would like to augment for the next assignment.
+- Start thinking about which collection you would like to augment for the next assignment. Write a short post on your blog, and come ready to talk about it on Wednesday.
 
 ##### Technical - 20/10
 
 - [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
-- ARKit Images
+- ARKit Raycast Manager
 
 ***
 
 #### Week 8 - Museum Partners Presentation
+
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -267,16 +268,14 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Technical - 27/10
 
-- Unity Animations
-- Presentation of Augmented Exercise 2
+- ARKit Images
+- Presentation of Collection explorations
 - Group creation
 - Overview of assignment
 
 ***
 
 #### Week 9 - Online Museums
-
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
@@ -302,6 +301,8 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 #### Week 10 - Museums, Publics and Education
 
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
+
 ##### Readings
 
 - [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
@@ -318,8 +319,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Technical - 10/11
 
-- ARKit image detection
-- Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and [Compass]()
+- Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and Compass.
 - Present your design documents
 
 ***
@@ -349,8 +349,6 @@ After the museum partners' presentation, write a short blog post about **two** p
 ***
 
 ### Week 12 - Art Galleries
-
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
 
 ##### Readings
 
