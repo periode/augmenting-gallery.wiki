@@ -80,8 +80,10 @@ The objects that you choose should tell a broader story through their relationsh
 
 #### Steps
 
+See the [full video tutorial here](https://www.youtube.com/watch?v=TNBJyZcoxQs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=10).
+
 - Import the `AR Foundation Package` by clicking on `Window > Package Manager` and search for AR Foundation.
-- Similarly, import the `ARKit XR Foundation` package, this one being specific to iOS.
+- Similarly, import the `ARKit XR Foundation` package, this one being specific to iOS; `ARCore XR Foundation` for Android.
 - Now that the packages are successfully imported, you can create **XR** GameObjects. Specifically we need to add a `AR Session` object, and a `AR Session Origin`. The first one takes care of starting, updating, and exiting all the AR systems. The second one takes care of adapting the camera orientation to the orientation of your device.
 - Don't forget to delete the `Main Camera` that is automatically created in the default scene.
 
