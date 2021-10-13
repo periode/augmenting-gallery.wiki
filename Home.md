@@ -6,7 +6,7 @@
 - [Assignments](https://github.com/periode/augmenting-gallery/wiki/Assignments) - description of all the assessment components of the class, including how to submit each assignment.
 - [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blogs) - links to all student blogs.
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) - miscellaneous links focusing on AR and mobile application development.
-- [Zoom Recordings](https://github.com/periode/augmenting-gallery/wiki/Zoom-recordings) - class recordings
+- Zoom recordings can be found on Brightspace.
 
 ## Class Apple ID
 
