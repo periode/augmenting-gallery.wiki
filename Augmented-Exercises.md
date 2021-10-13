@@ -106,7 +106,7 @@ You're (almost!) all set. If you're on Android, connect your device in debug mod
 
 ## Exercise 3 - Augmented Object
 
-### Due - 14/11 - Week 11
+### Due - 10/11 - Week 11
 
 This exercise should be done individually.
 
