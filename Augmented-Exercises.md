@@ -112,7 +112,7 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of an object of your choosing. Think about why this object, what it does to people, and how it contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
+- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of a collection of objects of your choosing. Think about why these objects, what they mean together, what they do to people, and how they contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
 
 #### Skills
 
