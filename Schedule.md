@@ -282,10 +282,6 @@ After the museum partners' presentation, write a short blog post about **two** p
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
 
-##### Homework
-
-- Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
-
 ##### Lecture - 01/11
 
 - Online information organization
@@ -294,8 +290,8 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Technical - 03/11
 
-- Beyond Unity: HTTP and APIs - part I
-- Present the collection activations
+- ARKit Images
+- Design document brainstorm
 
 ***
 
@@ -310,7 +306,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
-- Make progress on your design document and come ready to discuss it in class.
+- Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
 ##### Lecture - 08/11
 
@@ -320,7 +316,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 ##### Technical - 10/11
 
 - Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and Compass.
-- Present your design documents
+- Unity Collab
 
 ***
 
@@ -343,8 +339,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Technical - 17/11
 
-- Present your Augmented Exercise 3
-- Unity Collab
+- Work session
 
 ***
 
