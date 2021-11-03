@@ -15,6 +15,7 @@
 - [mingren](https://mfnyuag.wordpress.com/)
 - [yichen](https://medium.com/@yl6692)
 - [joshua](https://joshualee0619.tumblr.com/)
+- [francisco](https://wp.nyu.edu/atg_f21_fb/)
 
 ## Spring 2021
 
