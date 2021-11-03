@@ -14,10 +14,10 @@
 
 ## Programming
 
-- [The Coding Train](https://www.youtube.com/watch?v=2VLaIr5Ckbs&list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi) - A language similar to C#, taught by Dan Shiffman. Check out the [variables](https://www.youtube.com/watch?v=B-ycSR3ntik&list=PLRqwX-V7Uu6aFNOgoIMSbSYOkKNTo89uf), [conditionals](https://www.youtube.com/watch?v=wsI6N9hfW7E&list=PLRqwX-V7Uu6YqykuLs00261JCqnL_NNZ_) and [functions](https://www.youtube.com/watch?v=XCu7JSkgl04&list=PLRqwX-V7Uu6ajGB2OI3hl5DZsD1Fw1WzR].
+- [The Coding Train](https://www.youtube.com/watch?v=2VLaIr5Ckbs&list=PLRqwX-V7Uu6ZYJC7L-r6rX6utt6wwJCyi) - A language similar to C#, taught by Dan Shiffman. Check out the [variables](https://www.youtube.com/watch?v=B-ycSR3ntik&list=PLRqwX-V7Uu6aFNOgoIMSbSYOkKNTo89uf), [conditionals](https://www.youtube.com/watch?v=wsI6N9hfW7E&list=PLRqwX-V7Uu6YqykuLs00261JCqnL_NNZ_) and [functions](https://www.youtube.com/watch?v=XCu7JSkgl04&list=PLRqwX-V7Uu6ajGB2OI3hl5DZsD1Fw1WzR).
 - [More Processing tutorials](https://processing.org/tutorials). The syntax is similar to C#!
 - [C# tutorials](https://www.youtube.com/watch?v=gfkTfcpWqAY), addresses specifically the C# language that we use in Unity.
-
+- [C# tutorials for Beginners, from Unity](https://unity.com/how-to/learning-c-sharp-unity-beginners)
 
 ## 3D Models
 
