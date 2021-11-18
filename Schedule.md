@@ -356,8 +356,8 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
-- Make progress on your museum project development and come ready to talk about it in class.
-- Finish your Augmented Exercise 3
+- Finish a retroplanning and come ready to talk about it in class.
+- Finish a first pass on your wireframe for your museum project
 
 ##### Lecture  - 22/11
 
