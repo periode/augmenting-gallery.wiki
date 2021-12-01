@@ -403,6 +403,8 @@ After the museum partners' presentation, write a short blog post about **two** p
 ##### Homework
 
 - Make progress on your prototype
+- Prepare your slides for in-person presentation.
+- Prepare a one-page poster as a hand-out.
 
 ##### Lecture - 06/12
 
@@ -410,11 +412,11 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Technical - 08/12
 
-- none
+- Presentations to the museum partners
 
 ***
 
-#### Week 15 - Final Presentations
+#### Week 15 - Course wrap
 
 ##### Readings
 
@@ -422,8 +424,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
-- Prepare your slides for in-person presentation.
-- Prepare a one-page poster as a hand-out.
+- Fill in the course evaluations
 
 ##### Lecture - 13/12
 
