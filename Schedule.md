@@ -5,21 +5,21 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 08/09
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 13/09 + 15/09
-- [3 - Interaction Design](#week-3---interaction-design) - 20/09 + 22/09
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 27/09 + 29/09
-- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 04/10 + 06/10
-- [6 - Role of Museums](#week-6---role-of-museums) - 12/10 + 13/10
-- [7 - Offline Museums](#week-7---offline-museums) - 18/10 + 20/10
-- [8 - Museum Partners Presentation](#week-8---museum-partners-presentation) - 25/10 + 27/10
-- [9 - Online Museums](#week-9---online-museums) - 01/11 + 03/11
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 08/11 + 10/11
-- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 15/11 + 17/11
-- [12 - Art Galleries](#week-12---art-galleries) 22/11 + 24/11
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 29/11 + 01/12
-- [14 - Work Session](#week-14---work-session) - 06/12 + 08/12
-- [15 - Final Presentations](#week-15---final-presentations) - 13/12
+- [1 - Introduction](#week-1---introduction) - 26/01
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 02/02
+- [3 - Interaction Design](#week-3---interaction-design) - 09/02
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
+- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 23/02
+- [6 - Role of Museums](#week-6---role-of-museums) - 02/03
+- [7 - Offline Museums](#week-7---offline-museums) - 09/03
+- [8 - Museum Partners Presentation](#week-8---museum-partners-presentation) - 16/03
+- [9 - Online Museums](#week-9---online-museums) - 23/03
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03
+- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 06/04
+- [12 - Art Galleries](#week-12---art-galleries) 13/04
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 20/04
+- [14 - Work Session](#week-14---work-session) - 27/04
+- [15 - Final Presentations](#week-15---final-presentations) - 04/05
 
 ***
 
@@ -33,13 +33,13 @@
 
 - none
 
-##### Lecture - 09/08
+##### Lecture
 
 - Class Introduction
 - House Keeping
 - The state of digital media in the world
 
-##### Technical - 09/08
+##### Technical
 
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
@@ -75,12 +75,12 @@ What were the visions of early computer pioneers as they developed new technolog
 - - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [Notion](https://www.notion.so/), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
 - Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
-##### Lecture - 09/13
+##### Lecture
 
 - Augmented Reality, past, present and future
 - Introduction to ARKit, Unity XR and IDEs
 
-##### Technical - 09/15
+##### Technical
 
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
@@ -112,13 +112,13 @@ What were the visions of early computer pioneers as they developed new technolog
 - - Find 3D models websites on the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources#3d-models) page.
 - - Find more info on importing 3D models on the [Unity Manual](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
 
-##### Lecture - 09/20
+##### Lecture
 
 - Technology and Media Studies
 - Interaction design and interface design
 - User Interfaces (UI) and User Experiences (UX)
 
-##### Technical - 09/22
+##### Technical
 
 - UI and Canvas in Unity
 - Event System and Touch Inputs
@@ -138,7 +138,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
 
-##### Lecture - 09/27
+##### Lecture
 
 - The object
 - The art-object
@@ -148,7 +148,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - Finish your Augmented Exercise 1
 
-##### Technical - 09/29
+##### Technical
 
 - Exercise 1 presentation
 - Physics in Unity
@@ -175,12 +175,12 @@ What were the visions of early computer pioneers as they developed new technolog
 - - Have you personally had such an experience when visiting a museum? Why? Why not?
 - - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
 
-##### Lecture - 15/11
+##### Lecture
 
 - The role of utopias and imagination
 - Design and development workflows.
 
-##### Technical - 06/10
+##### Technical
 
 - Raycasting
 - Prefabs
@@ -205,7 +205,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - Finish your Augmented Exercise #2.
 
-##### Lecture - 12/10
+##### Lecture
 
 - The history and role of museums
 - The museum object, the object in the museum
@@ -215,7 +215,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [10 - Arrays and inputs](https://www.youtube.com/watch?v=LO4n5pOEk_c&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=10)
 
-##### Technical - 13/10
+##### Technical
 
 - ARFoundation examples
 - Arrays and Raycasting
@@ -233,7 +233,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
-##### Lecture - 18/10
+##### Lecture
 
 - The different spaces of a museum
 - Walking and orientations
@@ -243,7 +243,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - Start thinking about which collection you would like to augment for the next assignment. Write a short post on your blog, and come ready to talk about it on Wednesday.
 
-##### Technical - 20/10
+##### Technical
 
 - [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
 - ARKit Raycast Manager
@@ -262,11 +262,11 @@ What were the visions of early computer pioneers as they developed new technolog
 
 After the museum partners' presentation, write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
 
-##### Lecture - 25/10
+##### Lecture
 
 - Presentation from the museums team.
 
-##### Technical - 27/10
+##### Technical
 
 - ARKit Images
 - Presentation of Collection explorations
@@ -282,13 +282,13 @@ After the museum partners' presentation, write a short blog post about **two** p
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
 
-##### Lecture - 01/11
+##### Lecture
 
 - Online information organization
 - The virtual museum
 - The museum beyond its walls
 
-##### Technical - 03/11
+##### Technical
 
 - ARKit Images
 - Design document brainstorm
@@ -308,12 +308,12 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 - Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
-##### Lecture - 08/11
+##### Lecture
 
 - The educational mission of museums
 - The social mission of museums
 
-##### Technical - 10/11
+##### Technical
 
 - Unity [GPS](https://docs.unity3d.com/ScriptReference/LocationService.Start.html) and Compass.
 - Unity Collab
@@ -331,13 +331,13 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 
-##### Lecture - 15/11
+##### Lecture
 
 - Augmented Spaces
 - Spatial Computing
 - Smart environments
 
-##### Technical - 17/11
+##### Technical
 
 - Work session
 
@@ -359,13 +359,13 @@ After the museum partners' presentation, write a short blog post about **two** p
 - Finish a retroplanning and come ready to talk about it in class.
 - Finish a first pass on your wireframe for your museum project
 
-##### Lecture  - 22/11
+##### Lecture
 
 - The history of the art gallery
 - Modern vs. Contemporary
 - The curator
 
-##### Technical - 24/11
+##### Technical
 
 - N/A
 
@@ -382,13 +382,13 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 - Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
 
-##### Lecture - 29/11
+##### Lecture
 
 - Digital technology as an artwork
 - Exhibiting digital artworks
 - Archiving and conserving digital artworks
 
-##### Technical - 01/12
+##### Technical
 
 - Project work
 
@@ -406,13 +406,9 @@ After the museum partners' presentation, write a short blog post about **two** p
 - Prepare your slides for in-person presentation.
 - Prepare a one-page poster as a hand-out.
 
-##### Lecture - 06/12
+##### Lecture
 
 - N/A
-
-##### Technical - 08/12
-
-- Presentations to the museum partners
 
 ***
 
@@ -426,6 +422,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 - Fill in the course evaluations
 
-##### Lecture - 13/12
+##### Lecture
 
+- Presentations to the museum partners
 - Course evaluations
