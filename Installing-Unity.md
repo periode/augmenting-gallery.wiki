@@ -2,9 +2,9 @@
 
 1. Download [Unity Hub](https://unity3d.com/get-unity/download?ref=personal). The Unity Hub will help you manage your Unity versions.
 
-2. Once Unity Hub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2020.3.17 (at the beginning of the 2021 Fall semester). **If you are presented with the Manage License screen, just exit it on the top left corner of the screen and you will be able to select Installs**
+2. Once Unity Hub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2021.2.8 (at the beginning of the 2022 Spring semester). **If you are presented with the Manage License screen, just exit it on the top left corner of the screen and you will be able to select Installs**
 
-2b. At some point, you will be required to [create a free Unity account](https://id.unity.com/account/new), and log in to Unity with it, so might as well do it while Unity will be downloading/installing.
+2b. At some point, you will be required to [create a free Unity account](https://id.unity.com/account/new), and log in to Unity with it, so might as well do it while Unity will be downloading/installing. The Individual or Student plans are fine.
 
 ![Unity Installation](https://github.com/periode/augmenting-gallery/blob/master/resources/img/unity_hub_install.png)
 
