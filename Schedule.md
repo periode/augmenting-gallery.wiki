@@ -71,7 +71,8 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Setup a blog. This is where you will post your weekly reading responses (*including this very week*) and homework documentation.
+- Read the texts/watch the videos above. Write a short response for _each_ of them on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Setup a blog. This is where you will post your project documentation.
 - - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [Notion](https://www.notion.so/), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
 - Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
 
@@ -108,6 +109,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
+- Write a short response for this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Complete the exercise started in lab last week: import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
 - - Find 3D models websites on the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources#3d-models) page.
 - - Find more info on importing 3D models on the [Unity Manual](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
@@ -146,6 +148,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Homework
 
+- Write a short response for this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Finish your Augmented Exercise 1
 
 ##### Technical
@@ -170,7 +173,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Write a short (300-500w) response on your blog about the reading, addressing some of those points:
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing) addressing those points:
 - - How can a museum be a place for utopia?
 - - Have you personally had such an experience when visiting a museum? Why? Why not?
 - - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
@@ -203,6 +206,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
+- Write a short response for _each_ of this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Finish your Augmented Exercise #2.
 
 ##### Lecture
@@ -241,7 +245,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-- Start thinking about which collection you would like to augment for the next assignment. Write a short post on your blog, and come ready to talk about it on Wednesday.
+- Start thinking about which collection you would like to augment for the next assignment. Come ready to talk about it in class.
 
 ##### Technical
 
@@ -260,7 +264,8 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Homework
 
-After the museum partners' presentation, write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
+- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- After the museum partners' presentation, write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
 
 ##### Lecture
 
@@ -306,6 +311,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
+- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Get in touch with your museum contact person. Complete a first version of your [design document](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md), taking into account the discussion you've had with your contact person.
 
 ##### Lecture
@@ -329,6 +335,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
+- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 
 ##### Lecture
@@ -356,7 +363,7 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
-- Finish a retroplanning and come ready to talk about it in class.
+- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Finish a first pass on your wireframe for your museum project
 
 ##### Lecture
@@ -380,7 +387,8 @@ After the museum partners' presentation, write a short blog post about **two** p
 
 ##### Homework
 
-- Write an update regarding your Collection Activation assignment (what further research have you done, what wireframes have you made, etc.)
+- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Make progress on your final project.
 
 ##### Lecture
 
