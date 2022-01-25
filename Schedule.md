@@ -63,12 +63,16 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Videos
 
-- [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1)
-- [2 - importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
+
+- [importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
 - [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/explore-the-unity-editor-1)
 - [*Unity Tutorials - Editor navigation](https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#)
 - [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#)
 - [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements)
+
+**Optional**
+
+- [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1)
 
 ##### Homework
 
