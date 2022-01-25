@@ -63,16 +63,17 @@ What were the visions of early computer pioneers as they developed new technolog
 
 #### Videos
 
+Some of the content might overlap with what we've already covered in class. It is recommended to watch them in their totality nonetheless to get a better grasp of the fundamentals.
 
-- [importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2)
-- [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/explore-the-unity-editor-1)
-- [*Unity Tutorials - Editor navigation](https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#)
-- [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#)
-- [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements)
+- [importing assets](https://www.youtube.com/watch?v=cU90JW3Naqs&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=2) (20min)
+- [*Unity Tutorials - Editor overview*](https://learn.unity.com/tutorial/explore-the-unity-editor-1) (10min)
+- [*Unity Tutorials - Editor navigation*](https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#) (10min)
+- [*Unity Tutorials - Variables and Functions*](https://learn.unity.com/tutorial/variables-and-functions#) (10min)
+- [*Unity Tutorials - IF Statements*](https://learn.unity.com/tutorial/if-statements) (5min)
 
 **Optional**
 
-- [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1)
+- [1 - intro to unity](https://www.youtube.com/watch?v=9R-osoLH2Qk&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=1) (15min)
 
 ##### Homework
 
