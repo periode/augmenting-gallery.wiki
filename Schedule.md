@@ -78,9 +78,14 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Read the texts/watch the videos above. Write a short response for _each_ of them on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Setup a blog. This is where you will post your project documentation.
-- - You can use platforms such as [Tumblr](http://tumblr.com), [Medium](https://medium.com), [Notion](https://www.notion.so/), [NYU Wordpress](https://www.nyu.edu/life/information-technology/websites-storage-and-sharing/web-publishing.html), etc.
-- Send me your blog URL; I will add it to the [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blog) page.
+
+- Finish the following exercise:
+- - create at least 3 different `Plane` game objects
+- - scale them, rotate them and position them to create floors and walls
+- - import at least 5 images and position them across the wall, as if they were hanging
+- - import 1 sound file and add it to the scene
+- - (bonus) write a script which plays the sound when the user presses the space bar
+- Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post. You might need to create an account on GitHub if you don't have one already.
 
 ##### Lecture
 
