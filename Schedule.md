@@ -121,7 +121,9 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Complete the exercise started in lab last week: import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
+- Complete the exercise started in lab last week:
+- - Make at least 2 GameObjects appear and disappear through scripts (using `gameObject.SetActive()`).
+- - Thinking of [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story), import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
 - - Find 3D models websites on the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources#3d-models) page.
 - - Find more info on importing 3D models on the [Unity Manual](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
 
