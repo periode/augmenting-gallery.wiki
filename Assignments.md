@@ -11,6 +11,9 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 1. Write a short blog post about what you did, how you did it, and why you did it.
 2. Include at least one static image and one video.
 3. Include a link to a zip file containing your whole Unity project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
+4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
+
+__Late submission will ensure a grade deduction of 5% per day after the submission deadline__. If you need an extension, reach out to your instructor!
 
 ---
 
@@ -19,7 +22,7 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 Participation will be graded on:
 
 - in-class discussion of readings and discussion of your classmates project presentations
-- posting your weekly reading responses online
+- posting your weekly reading responses online and completing homework assignments
 - contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
@@ -28,7 +31,7 @@ Participation will be graded on:
 
 ### Due Date
 
-October 27th
+March 23rd
 
 *You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 
@@ -63,7 +66,7 @@ The final document should be around 2 pages, *excluding* images and diagrams.
 
 ### Due Date
 
-May 13th
+May 3rd
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
 
