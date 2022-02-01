@@ -9,7 +9,7 @@ All homework submissions will exist as **a post on your blog** with:
 
 ## Exercise 1 - Object Story
 
-### Due - 09/29 - Week 4
+### Due - 02/09 - Week 4
 
 This exercise should be done individually.
 
