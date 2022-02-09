@@ -58,7 +58,7 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 02/03 - Week 7
+### Due - 09/03 - Week 7
 
 This exercise should be done individually.
 
@@ -106,7 +106,7 @@ You're (almost!) all set. If you're on Android, connect your device in debug mod
 
 ## Exercise 3 - Augmented Object
 
-### Due - 10/11 - Week 11
+### Due - 30/03 - Week 10
 
 This exercise should be done individually.
 
