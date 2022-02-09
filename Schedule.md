@@ -143,8 +143,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Week 4 - Augmenting Objects
 
-**DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
-
 ##### Readings
 
 - [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
@@ -167,13 +165,15 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- Exercise 1 presentation
+- Work Session
 - Physics in Unity
 - Scene Management
 
 ***
 
 #### Week 5 - Museums and Utopia
+
+**DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
 ##### Readings
 
@@ -199,6 +199,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
+- Exercise 1 presentation
 - Raycasting
 - Prefabs
 - ARKit building process
@@ -206,8 +207,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ***
 
 #### Week 6 - Role of Museums
-
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 
@@ -242,8 +241,9 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Week 7 - Offline Museums
 
-##### Readings
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
+##### Readings
 
 - N/A
 
