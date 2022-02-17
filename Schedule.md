@@ -186,7 +186,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Videos
 
 - [3 - prefabs & animation](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
-- [4 - raycasting](https://www.youtube.com/watch?v=ZCrXWAPCMuU&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=6)
 - [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
 ##### Homework
@@ -195,6 +194,7 @@ Some of the content might overlap with what we've already covered in class. It i
 - - How can a museum be a place for utopia?
 - - Have you personally had such an experience when visiting a museum? Why? Why not?
 - - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
+- Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
 
 ##### Lecture
 
