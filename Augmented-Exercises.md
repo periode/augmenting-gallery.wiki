@@ -2,7 +2,7 @@
 
 ## Submission
 
-All homework submissions will exist as **a post on your blog** with:
+All homework submissions will exist as **a post on the relevant discussions topic** with:
 - a google drive link to your zipped Unity project
 - a screen recording (video) of your project working
 - a short description of the project
