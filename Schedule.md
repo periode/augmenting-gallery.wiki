@@ -225,7 +225,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for _each_ of this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Finish your Augmented Exercise #2.
+- Build a very simple AR app following the [resource guides](https://github.com/periode/augmenting-gallery/wiki/Resources#building-your-first-app). Reach out to Pierre if you're running into any issues!
 
 ##### Lecture
 
@@ -235,6 +235,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Videos
 
+- [Prefabs and Animations](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
 - [10 - Arrays and inputs](https://www.youtube.com/watch?v=LO4n5pOEk_c&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=10)
 
 ##### Technical
