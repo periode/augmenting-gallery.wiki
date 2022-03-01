@@ -219,6 +219,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 **Optional**
 
+- [A Tank on a Pedestal: Museums in the age of Planetary Civil War](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 - [*BBC Series on the contemporary challenges of museums*](https://www.bbc.co.uk/programmes/m000d8xm/episodes/player)
 
