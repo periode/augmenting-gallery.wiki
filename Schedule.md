@@ -11,8 +11,8 @@
 - [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
 - [5 - Museums and Utopias](#week-5---museums-and-utopia) - 23/02
 - [6 - Role of Museums](#week-6---role-of-museums) - 02/03
-- [7 - Offline Museums](#week-7---offline-museums) - 09/03
-- [8 - Museum Partners Presentation](#week-8---museum-partners-presentation) - 16/03
+- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 09/03
+- [8 - Offline Museums](#week-8---offline-museums) - 16/03
 - [9 - Online Museums](#week-9---online-museums) - 23/03
 - [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03
 - [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 06/04
@@ -245,7 +245,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 7 - Offline Museums
+#### Week 7 - Museum Partners Presentation
 
 **DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
@@ -255,41 +255,41 @@ Some of the content might overlap with what we've already covered in class. It i
 
 **Optional**
 
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
+
+##### Lecture
+
+- Presentation from the museums team.
+- Intro to Figma/Adobe XD
+- Work session
+
+##### Homework
+
+- After the museum partners' presentation, write a short post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
+
+##### Technical
+
+- [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
+
+***
+
+#### Week 8 - Offline Museums
+
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
+
+##### Readings
+
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
+
+##### Homework
+
+- N/A
 
 ##### Lecture
 
 - The different spaces of a museum
 - Walking and orientations
 - Introducing the design proposal
-
-##### Homework
-
-- Start thinking about which collection you would like to augment for the next assignment. Come ready to talk about it in class.
-
-##### Technical
-
-- [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
-- ARKit Raycast Manager
-
-***
-
-#### Week 8 - Museum Partners Presentation
-
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
-
-##### Readings
-
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
-
-##### Homework
-
-- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- After the museum partners' presentation, write a short blog post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
-
-##### Lecture
-
-- Presentation from the museums team.
 
 ##### Technical
 
