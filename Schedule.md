@@ -308,6 +308,8 @@ __SPRING BREAK__
 
 #### Week 9 - Online Museums
 
+__DESIGN DOCUMENT DUE__
+
 ##### Readings
 
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
