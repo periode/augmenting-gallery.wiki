@@ -267,7 +267,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
-- Read through the [Collection Activation[(https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work) assignment.
+- Read through the [Collection Activation](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work) assignment.
 - Pick a museum website and look through their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases) or pick any other museum website).
 - Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
