@@ -47,6 +47,7 @@
 - In `Architecture`, select `ARM64`.
 - In `Camera Description`, enter the message that will be displayed to the user when her approval is asked to use the camera (e.g. "Camera use required for Augmented Reality")
 - `Target Minimum iOS Version: 11.0`. The minimum version for Android is `API Level 24`
+- On the left column, go to `XR Plugin Management`, tick `ARKit required` if you're on iOS, or `ARCore required`, if you're on Android.
 
 ![Unity Build Other Settings](https://github.com/periode/augmenting-gallery/blob/master/resources/img/player_settings_other_notes.png)
 
