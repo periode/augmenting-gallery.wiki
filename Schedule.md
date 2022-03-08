@@ -266,11 +266,18 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- After the museum partners' presentation, write a short post about **two** projects that you would be interested in working on, explaining briefly why and what are some directions that could be interesting to explore. You can find the PDFs of the presentations [here](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases).
+- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
+- Read through the [Collection Activation[(https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work) assignment.
+- Pick a museum website and look through their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases) or pick any other museum website).
+- Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
 ##### Technical
 
 - [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
+
+***
+
+__SPRING BREAK__
 
 ***
 
@@ -296,8 +303,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - ARKit Images
 - Presentation of Collection explorations
-- Group creation
-- Overview of assignment
 
 ***
 
