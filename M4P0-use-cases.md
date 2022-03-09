@@ -17,20 +17,20 @@
 - Full presentation: [pdf](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/211025_SoMe-M19_Briefing_cn.pdf)
 - Additional assets: [drive](https://drive.google.com/drive/folders/1NMr85NBAvxLPvR4e-mU8avaZBSI1rtnJ)
 
-### 3 - Humboldt Forum - Statues
+### 3 - Humboldt Forum - Adventure Game
 
-**Contact person**: [Norman Mähler](mailto:norman.maehler@humboldtforum.org)
+**Contact person**: [Julia Kuhnert](mailto:julia.kuhnert@humboldtforum.org)
 
-**Challenge**: Design an app which can operate in public space in order to reveal information to the passersby about the statues standing on top of the Humboldt Forum. How can AR enable reveal meaningful stories and bring them closer to the public?
+**Challenge**: Design an app which uses the Humboldt Forum Highlight objects to propose an adventure game to visitors from 10-18 years old. The app should be only usable on-site.
 
 **Resources**
-- Upcoming
+- [Presentation](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/HF_Games.pdf)
 
-### 4 - Humboldt Forum - Basement
+### 4 - Humboldt Forum - Building Game
 
-**Contact person**: [Norman Mähler](mailto:norman.maehler@humboldtforum.org)
+**Contact person**: [Julia Kuhnert](mailto:julia.kuhnert@humboldtforum.org)
 
-**Challenge**: How does one show how the basements of the Humboldt Forum used to bustle with activities, life and movement? Starting from engravings and historical document, reconstitute slices of life through historical layers.
+**Challenge**: Design an app which enables the visitor to recombine the Humboldt Forum elements to create one's own structure
 
 **Resources:**
-- Upcoming
+- [Presentation](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/HF_Games.pdf)
