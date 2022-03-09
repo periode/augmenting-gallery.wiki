@@ -49,8 +49,8 @@ The final document should be around 2 pages, *excluding* images and diagrams.
 
 ### Submission
 
-1. Put together the proposal as a PDF, and email it to your instructor
-2. Post a short summary to your blog, for archival purposes.
+
+1. Post a short summary to the discussions page, along with a link to the URL.
 
 ### Grading rubric
 
