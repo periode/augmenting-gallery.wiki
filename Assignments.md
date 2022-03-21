@@ -45,7 +45,6 @@ March 23rd
 - - including the different interfaces, possibly interactive.
 - description of the user flow and of the user-experience
 
-The final document should be around 2 pages, *excluding* images and diagrams.
 
 ### Submission
 
