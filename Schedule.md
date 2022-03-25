@@ -308,7 +308,7 @@ __SPRING BREAK__
 
 #### Week 9 - Online Museums
 
-__DESIGN DOCUMENT DUE__
+__[DESIGN DOCUMENT](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md)__: Finish a first draft of your design document. It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 
 ##### Readings
 
