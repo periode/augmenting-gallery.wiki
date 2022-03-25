@@ -25,6 +25,7 @@
 
 **Resources**
 - [Presentation](https://github.com/periode/augmenting-gallery/blob/master/resources/m4p0/HF_Games.pdf)
+- [Online Collection of the HF Highlights](https://sammlungenonline.humboldtforum.org/de)
 
 ### 4 - Humboldt Forum - Building Game
 
