@@ -337,8 +337,6 @@ _pick one of the two readings_
 
 #### Week 10 - Museums, Publics and Education
 
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---augmented-object)**
-
 ##### Readings
 
 - [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
@@ -362,6 +360,8 @@ _pick one of the two readings_
 ***
 
 ### Week 11 - Augmenting Spaces
+
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
 
 ##### Readings
 
