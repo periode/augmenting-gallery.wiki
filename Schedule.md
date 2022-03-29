@@ -312,6 +312,8 @@ __[DESIGN DOCUMENT](https://github.com/periode/augmenting-gallery/blob/master/de
 
 ##### Readings
 
+_pick one of the two readings_
+
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
 
@@ -325,6 +327,11 @@ __[DESIGN DOCUMENT](https://github.com/periode/augmenting-gallery/blob/master/de
 
 - ARKit Images
 - Design document brainstorm
+
+##### Homework
+
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11).
+- Pick _one_ reading and post your response on the [reading responses](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit)
 
 ***
 
