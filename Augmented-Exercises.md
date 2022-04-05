@@ -118,13 +118,13 @@ This exercise should be done individually.
 
 - Place at least ten different GameObjects, with at least some text and some images.
 - Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
-- Use prefabs to create objects at runtime.
-- Use Raycasting to interact with some of the objects that you've created.
+- Use audio elements to reinforce your statement.
 
 #### Extra
 
-- Use audio elements to reinforce your statement.
+- Use a raycaster to interact with some of the objects that you've created.
 - Use colliders as triggers to make the space around the object responsive.
+- Use prefabs to create objects at runtime.
 
 #### Grading Rubric
 
