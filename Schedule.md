@@ -365,12 +365,12 @@ _pick one of the two readings_
 
 ##### Readings
 
-- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
 ##### Homework
 
-- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance).
 
 ##### Lecture
