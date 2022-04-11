@@ -112,11 +112,11 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop an application with ARKit using Canvas UI to place text and images around the physical space in order to reveal the hidden life of a collection of objects of your choosing. Think about why these objects, what they mean together, what they do to people, and how they contributes to the world. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
+- Develop an application with ARKit positioning a group of objects around the physical space in order to communicate around a certain theme/idea/concept of a collection. Think about why these objects, what they mean together, what they do to people, and how they contributes to the world. Add text, images, videos, audio in order to enrich your communication, along with some basic interactivity. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
 
 #### Skills
 
-- Place at least ten different GameObjects, with at least some text and some images.
+- Place at least 6 different GameObjects.
 - Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
 - Use audio elements to reinforce your statement.
 
