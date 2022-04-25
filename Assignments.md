@@ -65,14 +65,14 @@ March 23rd
 
 ### Due Date
 
-May 3rd
+May 11th
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
 
-- A write-up including the previously submitted application design proposal, starting from your design document, including revisions (what changed), process (how did that change happen), implementation (how it was made) and testing (how it worked out) (5-6 pages).
-- A functional application implementing your design **or** two different designs realized on the wireframing tool of your choice.
-- A presentation to be shown on **the day of the presentation**
-- A single-page hand-out to be given to audience members on **the day of the presentation**
+- A write-up including the previously submitted application design proposal, starting from your design document, including revisions (what changed), process (how did that change happen) and implementation (how it was made) (5-6 pages). (30%)
+- A functional application implementing your design **or** two different designs realized on the wireframing tool of your choice. (30%)
+- A presentation to be shown on **the day of the presentation** (15%)
+- A single-page hand-out to be given to audience members on **the day of the presentation** (15%)
 
 ### Submission
 
