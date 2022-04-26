@@ -422,11 +422,14 @@ _pick one of the two readings_
 ##### Readings
 
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
+
+**optional**
+
 - [*Collecting Experience: The Multiple Incarnations of Very Nervous System*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Muller_VeryNervousSystem.pdf), Lizzie Mueller, in *New Collecting: Exhibiting and Audiences after New Media Art*, Routledge, 2016. **watch the original work [here](https://www.youtube.com/watch?v=qdTVQWpH7Mg)**
 
 ##### Homework
 
-- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Make progress on your final project.
 
 ##### Lecture
