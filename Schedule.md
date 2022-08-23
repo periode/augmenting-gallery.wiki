@@ -76,7 +76,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Read the texts/watch the videos above. Write a short response for _each_ of them on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Read the text above. Write a short response for _each_ of them on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 - Finish the following exercise:
 - - create at least 3 different `Plane` game objects
@@ -119,7 +119,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Write a short response for this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Complete the exercise started in lab last week:
 - - Make at least 2 GameObjects appear and disappear through scripts (using `gameObject.SetActive()`).
 - - Thinking of [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story), import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
@@ -159,7 +159,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Homework
 
-- Write a short response for this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Complete the interface Unity homework:
 - - Create a button in Screen Space to make an object appear or disappear
 - - Create a Text in World space that is related to the 3D object you've chosen
@@ -224,7 +224,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Write a short response for _each_ of this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for _each_ of this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Build a very simple AR app following the [resource guides](https://github.com/periode/augmenting-gallery/wiki/Resources#building-your-first-app). Reach out to Pierre if you're running into any issues!
 
 ##### Lecture
@@ -345,7 +345,7 @@ _pick one of the two readings_
 
 ##### Homework
 
-- Write a short response for _each_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for _each_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Get in touch with your museum contact person, inquiring about any assets they might have, and possibly sharing the first ideas of your design with them.
 
 ##### Lecture
@@ -402,7 +402,7 @@ _pick one of the two readings_
 
 ##### Homework
 
-- Write a short response for _one_ of today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance). Post it on the [same discussion topic](https://github.com/periode/augmenting-gallery/discussions/13).
 
@@ -430,7 +430,7 @@ _pick one of the two readings_
 
 ##### Homework
 
-- Write a short response for today's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Make progress on your final project.
 
 ##### Lecture
