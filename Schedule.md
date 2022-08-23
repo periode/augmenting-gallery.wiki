@@ -5,21 +5,21 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 26/01
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 02/02
-- [3 - Interaction Design](#week-3---interaction-design) - 09/02
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 16/02
-- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 23/02
-- [6 - Role of Museums](#week-6---role-of-museums) - 02/03
-- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 09/03
-- [8 - Offline Museums](#week-8---offline-museums) - 16/03
-- [9 - Online Museums](#week-9---online-museums) - 23/03
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 30/03
-- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 06/04
-- [12 - Art Galleries](#week-12---art-galleries) 13/04
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 20/04
-- [14 - Work Session](#week-14---work-session) - 27/04
-- [15 - Final Presentations](#week-15---final-presentations) - 04/05
+- [1 - Introduction](#week-1---introduction) - 07/09
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 14/09
+- [3 - Interaction Design](#week-3---interaction-design) - 21/09
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 28/09
+- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 30/09
+- [6 - Role of Museums](#week-6---role-of-museums) - 05/10
+- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 12/10
+- [8 - Offline Museums](#week-8---offline-museums) - 19/10
+- [9 - Online Museums](#week-9---online-museums) - 26/10
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 02/11
+- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 09/11
+- [12 - Art Galleries](#week-12---art-galleries) 16/11
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 23/11
+- [14 - Work Session](#week-14---work-session) - 30/11
+- [15 - Final Presentations](#week-15---final-presentations) - 07/12
 
 ***
 
@@ -53,13 +53,12 @@ What were the visions of early computer pioneers as they developed new technolog
 
 ##### Readings
 
-- [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
-- [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
-- [HYPER-REALITY](https://www.youtube.com/watch?v=YJg02ivYzSs), Keiichi Matsuda, 2016.
+- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 
 **Optional**
 
-- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
+- [*The Ultimate Display*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sutherland_TheUltimateDisplay.pdf), Ivan Sutherland, Proceedings of IFIP congress, 1965.
+- [*A Survey of Augmented Reality*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Krevelen_SurveyOfAugmentedReality.pdf), Rick van Krevelen and Ronald Poelman, Delft University, 2010.
 
 #### Videos
 
@@ -105,12 +104,12 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
-- [*The Rhetoric of Videogames*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 
 **Optional**
 
-- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
+- [*The Rhetoric of Videogames*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
 - [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
 - [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
 
@@ -145,11 +144,11 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
 *Optional*
 
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
 - [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
 
 ##### Lecture
@@ -214,12 +213,12 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
+- [A Tank on a Pedestal: Museums in the age of Planetary Civil War](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
 
 **Optional**
 
-- [A Tank on a Pedestal: Museums in the age of Planetary Civil War](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
+- [*Key Concepts of Museology*](https://icom.museum/wp-content/uploads/2018/07/Museologie_Anglais_BD.pdf), ed. André Desvallées and François Mairesse, Armand Colin, 2010, articles *Collection* pp. 26-28, *Exhibition* pp. 34-38, *Mediation* pp. 46-48, *Museum* pp.56-60, *Object* pp.61-64.
 - [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
 - [*BBC Series on the contemporary challenges of museums*](https://www.bbc.co.uk/programmes/m000d8xm/episodes/player)
 
@@ -316,6 +315,8 @@ _pick one of the two readings_
 
 - [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
+- https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1
+- http://www.digitalhumanities.org/dhq/vol/12/2/000390/000390.html
 
 ##### Lecture
 
@@ -392,10 +393,10 @@ _pick one of the two readings_
 
 ##### Readings
 
-- [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
-
 **optional**
 
+
+- [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
 - [*What is an Exhibition?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Filipovic_WhatIsAnExhibition.pdf), Elena Filipovic in *Ten Fundamental Questions of Curating*, ed. Jens Hoffman, Mousse Publishing, 2008.
 
