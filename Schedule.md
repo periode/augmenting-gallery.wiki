@@ -393,8 +393,9 @@ _pick one of the two readings_
 
 ##### Readings
 
-**optional**
+Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
 
+**optional**
 
 - [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
 - [*Show and Tell*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Storr_ShowAndTell.pdf), Robert Storr in *What Makes a Great Exhibition?*, Paul Marincola, Reaktion Books, 2007.
