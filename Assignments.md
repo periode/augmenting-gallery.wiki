@@ -1,6 +1,6 @@
 # Assignments guidelines
 
-## Augmented Exercises (25%)
+## Augmented Exercises (20%)
 
 *Short exercises allowing you to explore both technical practices in Unity and AR development as well as theoretical concepts mentioned in class.*
 
@@ -8,7 +8,7 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 
 ### Submission
 
-1. Write a short blog post about what you did, how you did it, and why you did it.
+1. Write a short blog post about what you did, how you did it, and why you did it (max. 1 paragrapgh).
 2. Include at least one static image and one video.
 3. Include a link to a zip file containing your whole Unity project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
@@ -17,21 +17,19 @@ __Late submission will ensure a grade deduction of 5% per day after the submissi
 
 ---
 
-## Participation - 20% - Individual/Group work
+## Participation - 25%
 
-Participation will be graded on:
+Participation will be graded on two parts:
 
-- in-class discussion of readings and discussion of your classmates project presentations
-- posting your weekly reading responses online and completing homework assignments
-- contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
+1. Posting your weekly reading responses online.
+2. Giving a presentation of the weeks required and optional readings
+3. (EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
 
 ## Collection exploration - 25% - Individual work
 
-### Due Date
-
-March 23rd
+### Due Date - October 19
 
 *You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
 
@@ -63,9 +61,7 @@ March 23rd
 
 ## Final project - 30% - Group work
 
-### Due Date
-
-May 11th
+### Due Date - December 12th
 
 *You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
 
