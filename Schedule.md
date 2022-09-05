@@ -76,7 +76,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Read the text above. Write a short response for _each_ of them on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Sign up for the [Readings Discussion](https://github.com/periode/augmenting-gallery/discussions/14)
+- Read the text above. Write a short response on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 - Finish the following exercise:
 - - create at least 3 different `Plane` game objects
@@ -202,7 +203,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- Exercise 1 presentation
 - Raycasting
 - Prefabs
 - ARKit building process
@@ -296,7 +296,6 @@ __SPRING BREAK__
 
 - The different spaces of a museum
 - Walking and orientations
-- Introducing the design proposal
 
 ##### Technical
 
@@ -306,8 +305,6 @@ __SPRING BREAK__
 ***
 
 #### Week 9 - Online Museums
-
-__[DESIGN DOCUMENT](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md)__: Finish a first draft of your design document. It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 
 ##### Readings
 
@@ -331,7 +328,7 @@ _pick one of the two readings_
 
 ##### Homework
 
-- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11).
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a temaplte [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 - Pick _one_ reading and post your response on the [reading responses](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit)
 
 ***
