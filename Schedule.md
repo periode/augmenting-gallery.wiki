@@ -43,7 +43,7 @@
 
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
-- Introduction to C#
+- Importing Assets in Unity
 
 ***
 
@@ -76,8 +76,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Sign up for the [Readings Discussion](https://github.com/periode/augmenting-gallery/discussions/14)
-- Read the text above. Write a short response on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response to the reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 - Finish the following exercise:
 - - create at least 3 different `Plane` game objects
@@ -85,7 +84,7 @@ Some of the content might overlap with what we've already covered in class. It i
 - - import at least 5 images and position them across the wall, as if they were hanging
 - - import 1 sound file and add it to the scene
 - - (bonus) write a script which plays the sound when the user presses the space bar
-- Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post. You might need to create an account on GitHub if you don't have one already.
+- Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post, with a short desc. You might need to create an account on GitHub if you don't have one already.
 
 ##### Lecture
 
@@ -97,7 +96,6 @@ Some of the content might overlap with what we've already covered in class. It i
 - Introduction to Unity
 - GameObject / Component / Script model in Unity
 - Introduction to C#
-- Importing Assets in Unity
 
 ***
 
