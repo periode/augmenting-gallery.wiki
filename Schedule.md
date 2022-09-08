@@ -181,6 +181,10 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
+**Optional**
+
+- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
+
 ##### Videos
 
 - [3 - prefabs & animation](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
@@ -212,7 +216,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Readings
 
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
-- [A Tank on a Pedestal: Museums in the age of Planetary Civil War](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
 
 **Optional**
 
@@ -283,6 +286,10 @@ __SPRING BREAK__
 **DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
+
+- [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
+
+**Optional**
 
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
