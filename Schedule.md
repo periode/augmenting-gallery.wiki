@@ -313,12 +313,13 @@ __SPRING BREAK__
 
 ##### Readings
 
-_pick one of the two readings_
+- [*André Malraux and Modern Interfaces to Art History*](https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1), Martin Irvine, 2016.
 
-- [*From Malraux's Imaginary Museum to the Virtual Museum*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Battro_VirtualMuseum.pdf), Antonia Battro in Museums in the Digital Age, ed. Ross Perry, Routledge, 2010, pp.136-147.
+**optional**
+
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
-- https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1
-- http://www.digitalhumanities.org/dhq/vol/12/2/000390/000390.html
+- [*Le Musée Imaginaire (The Museum without Walls)*](https://monoskop.org/images/0/0a/Malraux_Andre_1947_1974_Museum_Without_Walls.pdf), André Malraux, 1947.
+
 
 ##### Lecture
 
