@@ -261,6 +261,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Lecture
 
 - Presentation from the museums team.
+- Presentation from Laura Hirvi, managing director of [VRBB](https://virtualrealitybb.org/), Virtual Reality Berlin-Brandenburg.
 - Intro to Figma/Adobe XD
 - Work session
 
