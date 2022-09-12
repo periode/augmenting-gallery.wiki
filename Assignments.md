@@ -22,7 +22,14 @@ __Late submission will ensure a grade deduction of 5% per day after the submissi
 Participation will be graded on two parts:
 
 1. Posting your weekly reading responses online.
-2. Giving a presentation of the weeks required and optional readings
+2. Giving a presentation of the weeks required and optional readings. For a successful presentation, you should:
+- read the readings, and provide a summary of each individual readings and how they articulate together.
+- highlight out some of the most interesting points, in your opinion, and whether or not you agree with them.
+- bring in some examples to illustrate the points being made in the readings.
+- prepare at least two questions to open up for a class discussion
+
+
+
 3. (EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
