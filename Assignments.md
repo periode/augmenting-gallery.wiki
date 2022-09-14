@@ -13,7 +13,7 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 3. Include a link to a zip file containing your whole Unity project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
 
-__Late submission will ensure a grade deduction of 5% per day after the submission deadline__. If you need an extension, reach out to your instructor!
+__Late submission will ensure a grade deduction of 5% per week after the submission deadline__. If you need an extension, reach out to your instructor!
 
 ---
 
