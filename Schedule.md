@@ -375,6 +375,7 @@ __SPRING BREAK__
 *optional*
 
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
+[*Always In*](https://reallifemag.com/always-in/), Drew Austin, Real Life, 2019.
 
 ##### Homework
 
