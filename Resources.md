@@ -20,6 +20,8 @@
 
 ### 3D Models
 
+On these websites you can find free and paid 3D models (most of them require an account). When there is a choice, always try to download the `.fbx` file format for a given model.
+
 - [SketchFab](https://sketchfab.com/features/download)
 - [Clara.io](https://clara.io/library)
 - [TurboSquid](https://www.turbosquid.com)
