@@ -9,17 +9,17 @@
 - [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 14/09
 - [3 - Interaction Design](#week-3---interaction-design) - 21/09
 - [4 - Augmenting Objects](#week-4---augmenting-objects) - 28/09
-- [5 - Museums and Utopias](#week-5---museums-and-utopia) - 30/09
-- [6 - Role of Museums](#week-6---role-of-museums) - 05/10
-- [7 - Museum Partners Presentation](#week-7---museum-partners-presentation) - 12/10
-- [8 - Offline Museums](#week-8---offline-museums) - 19/10
-- [9 - Online Museums](#week-9---online-museums) - 26/10
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 02/11
-- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 09/11
-- [12 - Art Galleries](#week-12---art-galleries) 16/11
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 23/11
-- [14 - Work Session](#week-14---work-session) - 30/11
-- [15 - Final Presentations](#week-15---final-presentations) - 07/12
+- [5 - Museums Partners Presentations](#week-5---museum-partners-presentation) - 05/10
+- [6 - Role of Museums](#week-6---role-of-museums) - 12/10
+- [7 - Museums and Utopia](#week-7---museums-and-utopia) - 19/10
+- [8 - Offline Museums](#week-8---offline-museums) - 26/10
+- [9 - Online Museums](#week-9---online-museums) - 02/11
+- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 09/11
+- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 16/11
+- [12 - Art Galleries](#week-12---art-galleries) 23/11
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 30/11
+- [14 - Work Session](#week-14---work-session) - 07/11
+- [15 - Final Presentations](#week-15---final-presentations) - 14/12
 
 ***
 
@@ -168,46 +168,33 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Technical
 
 - Work Session
-- Physics in Unity
-- Scene Management
 
 ***
 
-#### Week 5 - Museums and Utopia
+#### Week 5 - Museum Partners Presentation
 
 **DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
 ##### Readings
 
-- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
+- N/A
 
 **Optional**
 
-- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
-
-##### Videos
-
-- [3 - prefabs & animation](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
-- [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
-
-##### Homework
-
-- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing) addressing those points:
-- - How can a museum be a place for utopia?
-- - Have you personally had such an experience when visiting a museum? Why? Why not?
-- - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
-- Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
+- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
 
 ##### Lecture
 
-- The role of utopias and imagination
-- Design and development workflows.
+- Intro to Figma
+- Presentation of augmented exercise 1
+- Techniques of AR
+- Presentation of museum project
+- Presentation from the museums team.
 
-##### Technical
+##### Homework
 
-- Raycasting
-- Prefabs
-- ARKit building process
+- Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
+
 
 ***
 
@@ -233,6 +220,7 @@ Some of the content might overlap with what we've already covered in class. It i
 - The history and role of museums
 - The museum object, the object in the museum
 - The place of technology in museums
+- Guest lecture of Laura Hirvi - Virtual Reality Berlin Brandenburg
 
 ##### Videos
 
@@ -241,40 +229,50 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- ARFoundation examples
-- Arrays and Raycasting
+- Building for ARKit
 
 ***
 
-#### Week 7 - Museum Partners Presentation
+#### Week 7 - Museums and Utopia
 
 **DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 
-- N/A
+- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 **Optional**
 
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
+- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
+
+
+##### Videos
+
+- [3 - prefabs & animation](https://www.youtube.com/watch?v=YRsqg_5HRgg&list=PLyQtZRmg0ogd2EDmaPrW6o7XmvTKCis5Q&index=3)
+- [5 - building an AR app](https://www.youtube.com/watch?v=TNBJyZcoxQs)
 
 ##### Lecture
 
-- Presentation from the museums team.
-- Presentation from Laura Hirvi, managing director of [VRBB](https://virtualrealitybb.org/), Virtual Reality Berlin-Brandenburg.
-- Intro to Figma/Adobe XD
-- Work session
+- The role of utopias and imagination
+- Design and development workflows.
+
+##### Technical
+
+- Raycasting
+- Prefabs
+
 
 ##### Homework
 
 - Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing) addressing those points:
+- - How can a museum be a place for utopia?
+- - Have you personally had such an experience when visiting a museum? Why? Why not?
+- - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
 - Read through the [Collection Activation](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work) assignment.
 - Pick a museum website and look through their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases) or pick any other museum website).
 - Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
-##### Technical
-
-- [Adobe XD](https://www.youtube.com/watch?v=ocPdSaCSrBk&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV)
 
 ***
 
