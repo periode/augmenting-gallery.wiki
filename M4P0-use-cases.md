@@ -18,7 +18,7 @@
 - [Online Collection of the HF Highlights](https://sammlungenonline.humboldtforum.org/de)
 - [Additional Materials](https://drive.google.com/file/d/1Q4Q1UbFT5pUkO0WyCSoWjle3otb8V2EZ/view?usp=sharing)
 
-### 4 - Humboldt Forum - Building Game
+### 3 - Humboldt Forum - Building Game
 
 **Contact person**: [Julia Kuhnert](mailto:julia.kuhnert@humboldtforum.org)
 
