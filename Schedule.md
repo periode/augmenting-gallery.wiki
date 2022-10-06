@@ -212,8 +212,9 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Write a short response for _each_ of this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Build a very simple AR app following the [resource guides](https://github.com/periode/augmenting-gallery/wiki/Resources#building-your-first-app). Reach out to Pierre if you're running into any issues!
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Download [XCode](https://developer.apple.com/xcode/resources/).
+- Take a look at the [museum partners presentations](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases) and come ready to discuss which use-case you would like to work on.
 
 ##### Lecture
 
