@@ -236,8 +236,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Week 7 - Museums and Utopia
 
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
 ##### Readings
 
 - [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
@@ -275,15 +273,9 @@ Some of the content might overlap with what we've already covered in class. It i
 - Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
 
-***
-
-__SPRING BREAK__
-
-***
-
 #### Week 8 - Offline Museums
 
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 
@@ -310,6 +302,8 @@ __SPRING BREAK__
 ***
 
 #### Week 9 - Online Museums
+
+**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
 
 ##### Readings
 
