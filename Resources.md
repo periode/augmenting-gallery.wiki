@@ -40,6 +40,7 @@ On these websites you can find free and paid 3D models (most of them require an 
 
 ### Setup in Unity
 
+- From the package manager, download the `ARFoundation` and `ARKit XR Plugin`, both at versions `5.0.2` if you're on iPhone (as of October 2022).
 - Open the **Build Preferences** in `File > Build Settings`. Add all the scenes you want in your app by ticking the list in the `Scenes in Build` section. If you don't see your scene, you can click `Add Open Scenes` to, well, add the scene that you have currently open in the Editor.
 - Make sure iOS platform is selected in the iOS section. If not, click on `iOS` and then click on `Switch Platforms`.
 - Click on `Player Settings` at the bottom left.
