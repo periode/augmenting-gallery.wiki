@@ -9,7 +9,7 @@
 
 ### 2 - Humboldt Forum - Adventure Game
 
-**Contact person**: [Julia Kuhnert](mailto:julia.kuhnert@humboldtforum.org)
+**Contact person**: [Viola Rosenau](mailto:viola.rosenau@humboldtforum.org)
 
 **Challenge**: Design an app which uses the Humboldt Forum Highlight objects to propose an adventure game to visitors from 10-18 years old. The app should be only usable on-site.
 
