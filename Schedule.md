@@ -263,7 +263,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
 - Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing) addressing those points:
 - - How can a museum be a place for utopia?
 - - Have you personally had such an experience when visiting a museum? Why? Why not?
@@ -272,6 +271,7 @@ Some of the content might overlap with what we've already covered in class. It i
 - Pick a museum website and look through their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases) or pick any other museum website).
 - Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
+***
 
 #### Week 8 - Offline Museums
 
@@ -287,7 +287,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- N/A
+- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
 
 ##### Lecture
 
@@ -297,7 +297,8 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Technical
 
 - ARKit Images
-- Presentation of Collection explorations
+- Figma intro
+- Discussion of collection activations
 
 ***
 
