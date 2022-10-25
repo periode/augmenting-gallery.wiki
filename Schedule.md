@@ -288,6 +288,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
+- Post your response of the Benjamin reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
 
 ##### Lecture
 
@@ -296,9 +297,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- ARKit Images
 - Figma intro
-- Discussion of collection activations
+- Discussion of collection exploration
 
 ***
 
@@ -329,7 +329,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a temaplte [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 - Pick _one_ reading and post your response on the [reading responses](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit)
 
 ***
