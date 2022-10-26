@@ -288,7 +288,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
-- Post your response of the Benjamin reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
 
 ##### Lecture
 
@@ -308,10 +307,11 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- [*André Malraux and Modern Interfaces to Art History*](https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1), Martin Irvine, 2016.
+- [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
 
 **optional**
 
+- [*André Malraux and Modern Interfaces to Art History*](https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1), Martin Irvine, 2016.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
 - [*Le Musée Imaginaire (The Museum without Walls)*](https://monoskop.org/images/0/0a/Malraux_Andre_1947_1974_Museum_Without_Walls.pdf), André Malraux, 1947.
 
@@ -329,8 +329,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
-- Pick _one_ reading and post your response on the [reading responses](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit)
+- Post your response of the Benjamin reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
+- Post your Figma link of your collection activation on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/10).
 
 ***
 
@@ -344,6 +344,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for _each_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 - Get in touch with your museum contact person, inquiring about any assets they might have, and possibly sharing the first ideas of your design with them.
 
 ##### Lecture
