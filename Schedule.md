@@ -343,9 +343,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Write a short response for _each_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
-- Get in touch with your museum contact person, inquiring about any assets they might have, and possibly sharing the first ideas of your design with them.
 
 ##### Lecture
 
