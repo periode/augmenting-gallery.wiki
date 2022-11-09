@@ -360,8 +360,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ### Week 11 - Augmenting Spaces
 
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
-
 ##### Readings
 
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
@@ -373,8 +371,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
+- Get in touch with your museum contact person and ask for feedback about your idea.
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
 
 ##### Lecture
 
@@ -390,6 +388,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ### Week 12 - Art Galleries
 
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
+
 ##### Readings
 
 Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
@@ -403,6 +403,7 @@ Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
 ##### Homework
 
 - Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
 - Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
 - Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance). Post it on the [same discussion topic](https://github.com/periode/augmenting-gallery/discussions/13).
 
