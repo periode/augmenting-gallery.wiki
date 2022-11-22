@@ -392,8 +392,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
-
 **optional**
 
 - [*Inside The White Cube*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/ODoherty_Brian_Inside_the_White_Cube_The_Ideology_of_the_Gallery_Space_Chap_1.pdf), Brian O'Doherty, University of California Press, 1999, pp. 13-34 (Chap. 1).
@@ -402,10 +400,7 @@ Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
 
 ##### Homework
 
-- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
-- Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
-- Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance). Post it on the [same discussion topic](https://github.com/periode/augmenting-gallery/discussions/13).
 
 ##### Lecture
 
@@ -432,7 +427,8 @@ Guest lecture by Laura Hirvi, Managing Director of VR Berlin-Brandenburg.
 ##### Homework
 
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Make progress on your final project.
+- Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
+- Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance). Post it on the [same discussion topic](https://github.com/periode/augmenting-gallery/discussions/13).
 
 ##### Lecture
 
