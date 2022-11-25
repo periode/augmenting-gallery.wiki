@@ -428,7 +428,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
-- Establish a **retroplanning** for your project, breaking down the next four weeks day by day, and post it on your blog (you can link to a google spreadsheet, for instance). Post it on the [same discussion topic](https://github.com/periode/augmenting-gallery/discussions/13).
 
 ##### Lecture
 
