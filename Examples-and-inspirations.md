@@ -18,7 +18,7 @@
 - [Flinders Quarter](https://www.eyejack.io/projects/flinders-quarter), AR art walk.
 - [Notable Women AR](https://nexusstudios.com/work/notable-women/), an AR app recasting famous women on dollar bills.
 - [SwellAR](https://refrakt.org/swellar/), AR app representing water fluxes and tides.
-
+- [berlinHistory](https://berlinhistory.app/english/), an AR app about exploring Berlin's past.
 ## Non-AR
 
 - [The Broken Archive](https://www.brokenarchive.org/), a digital repository of stories around the Mediterranean.
