@@ -19,8 +19,16 @@
 - [Notable Women AR](https://nexusstudios.com/work/notable-women/), an AR app recasting famous women on dollar bills.
 - [SwellAR](https://refrakt.org/swellar/), AR app representing water fluxes and tides.
 - [berlinHistory](https://berlinhistory.app/english/), an AR app about exploring Berlin's past.
+
 ## Non-AR
 
 - [The Broken Archive](https://www.brokenarchive.org/), a digital repository of stories around the Mediterranean.
 - [Museu Nacional](https://artsandculture.google.com/streetview/museu-nacional/uwEZsf0cq9-FFg?sv_lng=-43.2263920236378&sv_lat=-22.905532788123725&sv_h=317.95698206274955&sv_p=-18.32906563018763&sv_pid=veetca2nDSLIWZ6J9Zqqmg&sv_z=0.4274746025170665), a Google Arts&Culture restitution of the museum which was badly damaged in a fire.
 - [Vermeers's paintings](https://artsandculture.google.com/project/vermeer-paintings), thematically organized, and united online.
+- [Rhizome exhibitions](https://rhizome.org/program/), online emulation of digital-born artworks.
+- [NRW AR Biennale](https://www.nrw-forum.de/en/exhibitions/ar-biennale), an app to visit a city-wide biennale.
+- [Annecy Paysages](https://www.annecy-paysages.com/en/home-page/), like the one above, but in the city of Annecy.
+- [X Museum](https://www.xmuseum.org/), online virtual chinese exhibition.
+- [Palestine Storytelling Map](https://palopenmaps.org/about)
+- [Rijksmuseum up close](https://www.rijksmuseum.nl/en/masterpieces-up-close), Masterpieces from home.
+- [Interactive Museum of Jewish History](https://museum.yivo.org/)
