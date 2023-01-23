@@ -9,7 +9,7 @@ All homework submissions will exist as **a post on the relevant discussions topi
 
 ## Exercise 1 - Object Story
 
-### Due - 02/22 - Week 3
+### Due - 02/15 - Week 3
 
 This exercise should be done individually.
 
@@ -58,7 +58,7 @@ Learn about importing images, using Text fields, basic C# scripting, and user in
 
 ## Exercise 2 - Getting Started With ARKit
 
-### Due - 03/03 - Week 5
+### Due - 03/01 - Week 5
 
 This exercise should be done individually.
 
