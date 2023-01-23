@@ -34,7 +34,7 @@ Participation will be graded on two parts:
 
 ## Final project - 40% - Group work
 
-### Due Date - December 12th
+### Due Date - 05/03
 
 *You will design a digital project proposal for a large-scale institution’s collection, by applying your knowledge of both interaction design and broad affordances of augmentation as seen in class. This group project will include (a) a pre-emptive analysis of the site and collection that you will be working with (background research on the gallery/museum and the artist(s) exhibited, analysis of the curatorial intent, the practical installation and description of the audience), (b) an interactive wireframe and a unity prototype development of the AR, and (c) a presentation to museum professionals at the end of the semester. Submission materials will include:*
 
