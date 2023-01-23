@@ -1,6 +1,6 @@
 # Assignments guidelines
 
-## Augmented Exercises (20%)
+## Augmented Exercises (30%)
 
 *Short exercises allowing you to explore both technical practices in Unity and AR development as well as theoretical concepts mentioned in class.*
 
@@ -13,11 +13,11 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 3. Include a link to a zip file containing your whole Unity project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
 
-__Late submission will ensure a grade deduction of 5% per week after the submission deadline__. If you need an extension, reach out to your instructor!
+__Late submission will ensure a grade deduction of 5% per day after the submission deadline__. If you're stuck doing the assignment, reach out to the TA! If you need an extension, reach out to your instructor!
 
 ---
 
-## Participation - 25%
+## Participation - 30%
 
 Participation will be graded on two parts:
 
@@ -28,59 +28,25 @@ Participation will be graded on two parts:
 - bring in some examples to illustrate the points being made in the readings.
 - prepare at least two questions to open up for a class discussion
 
-
-
 3. (EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
 
-## Collection exploration - 25% - Individual work
-
-### Due Date - October 19
-
-*You will come up with a proposal for turning the online database of a museum into an augmented reality application in order to tell a story about the objects in that database. This could encompass the potentially the whole database of the museum, or only a section of it, and should have a clear message that it intends to communicate. This will involve your knowledge of cultural studies, technical development, interface design, information presentation and possibilities of augmentation as seen in class. Your report should include:*
-
-- background research on the institution and the collection chosen
-- - what kind of institution is it? rather traditional? rather contemporary? how is the collection relevant today?
-- analysis of the media available
-- - what can you work with? images? texts? 3D models? can you find complimentary material on other sources?
-- proposal for using this collection an AR app
-- - include a short version of the design document: including core features, technologies used, etc.
-- layout and mock-up of the proposed application, made with Adobe XD, Figma, or another wireframing tool of your choice.
-- - including the different interfaces, possibly interactive.
-- description of the user flow and of the user-experience
-
-
-### Submission
-
-
-1. Post a short summary to the discussions page, along with a link to the URL.
-
-### Grading rubric
-
-| Design Clarity | UI Design | Kinds of media (text, images, audio, video, 3D models) | Research process |
-| ------------------- | --------- | ------------ | ---------------- |
-| The design only incorporates the core features | The design has default art direction | One or two kinds (text/image) | The augmentation doesn't take into the account the narrative of the original collection
-| The design integrates core and additional features | The design takes into account the art direction of the original collection | Three to five kinds (text/image/sound/video/3d model) | The augmentation takes into the account the narrative of the original collection
-| The design covers the whole user experience | The design builds upon and complements the art direction of the original collection | Using interactivity as an additional media | The augmentation provides an additional narrative on top the of the existing collection
-
----
-
-## Final project - 30% - Group work
+## Final project - 40% - Group work
 
 ### Due Date - December 12th
 
-*You will complete a longer project which will be developed throughout the semester in collaboration with the [Museum4Punkt0](https://www.museum4punkt0.de/) network. This group project will include:*
+*You will design a digital project proposal for a large-scale institution’s collection, by applying your knowledge of both interaction design and broad affordances of augmentation as seen in class. This group project will include (a) a pre-emptive analysis of the site and collection that you will be working with (background research on the gallery/museum and the artist(s) exhibited, analysis of the curatorial intent, the practical installation and description of the audience), (b) an interactive wireframe and a unity prototype development of the AR, and (c) a presentation to museum professionals at the end of the semester. Submission materials will include:*
 
-- A write-up including the previously submitted application design proposal, starting from your design document, including revisions (what changed), process (how did that change happen) and implementation (how it was made) (5-6 pages). (30%)
-- A functional application implementing your design **or** two different designs realized on the wireframing tool of your choice. (30%)
+- A design document indicating the what, how and why of your application, along with a wireframe prototype. (30%)
+- A functional application implementing your design. (30%)
 - A presentation to be shown on **the day of the presentation** (15%)
 - A single-page hand-out to be given to audience members on **the day of the presentation** (15%)
 
 ### Submission
 
 1. Send an email to your instructor with a zip file including the full Unity project, the write-up, the hand-out, a documentation video and at least 3 representative screenshots.
-2. Post a documentation on your blog, including a short description of the project, the documentation video and the screenshots.
+2. Post a documentation on the discussions post, including a short description of the project, the documentation video and the screenshots.
 
 ### Grading rubric
 
