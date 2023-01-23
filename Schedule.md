@@ -7,8 +7,8 @@
 
 - [1 - Introduction](#week-1---introduction) - 25/0
 - [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 01/02
-- [3 - Interaction Design](#week-3---interaction-design) - 08/02
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 15/02
+- [3 - Augmenting Objects](#week-3---augmenting-objects) - 08/02
+- [4 - Interaction Design](#week-4---interaction-design) - 15/02
 - [5 - Museums and Utopia](#week-5---museums-and-utopia) - 22/02
 - [6 - Role of Museums](#week-6---role-of-museums) - 01/03
 - [7 - Offline Museums](#week-7---offline-museums) - 03/03
@@ -35,7 +35,7 @@
 ##### Lecture
 
 - Class Introduction
-- House Keeping
+- Housekeeping
 - The state of digital media in the world
 
 ##### Technical
@@ -98,18 +98,23 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 3 - Interaction Design
+#### Week 3 - Augmenting Objects
+
 
 ##### Readings
 
-- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
+- [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
-**Optional**
+*Optional*
 
-- [*The Rhetoric of Videogames*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
-- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
-- [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
-- [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
+- [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
+
+##### Lecture
+
+- The object
+- The art-object
+- The display
 
 ##### Videos
 
@@ -138,22 +143,20 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 4 - Augmenting Objects
+#### Week 4 - Interaction Design
+
+**DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
 ##### Readings
 
-- [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
+- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 
-*Optional*
+**Optional**
 
-- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
-- [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
-
-##### Lecture
-
-- The object
-- The art-object
-- The display
+- [*The Rhetoric of Videogames*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/04-modeling/RhetoricVideoGames.pdf), I. Bogost, The Ecology of Games: Connecting Youth, Games, and Learning, MIT Press, 2008.
+- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
+- [*The Medium is the Message*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/McLuhan_TheMediumIsTheMessage.pdf), Marshall McLuhan, Gingko Press, 2011, pp.18-35.
+- [*Interaction Design*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Preece_InteractionDesign.pdf), Jenny Preece, Helen Sharp and Yvonne Rogers, Wiley and Sharp, 2019, pp. 20-27.
 
 #### Homework
 
@@ -171,8 +174,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ***
 
 #### Week 5 - Museums and Utopia
-
-**DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
 ##### Readings
 
@@ -199,6 +200,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Week 6 - Role of Museums
 
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
+
 ##### Readings
 
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
@@ -212,8 +215,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Download [XCode](https://developer.apple.com/xcode/resources/).
-- Take a look at the [museum partners presentations](https://github.com/periode/augmenting-gallery/wiki/M4P0-use-cases) and come ready to discuss which use-case you would like to work on.
+- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
 
 ##### Lecture
 
@@ -235,8 +237,6 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Week 7 - Offline museums
 
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
 ##### Readings
 
 - [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
@@ -253,23 +253,19 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- Raycasting
+- EventTriggers and Interactions
 - Prefabs
 
 
 ##### Homework
 
-- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing) addressing those points:
-- - How can a museum be a place for utopia?
-- - Have you personally had such an experience when visiting a museum? Why? Why not?
-- - How does technology relate to utopia? How does it help, or hinder, a utopian vision?
-- Read through the [Collection Activation](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work) assignment.
-- Pick a museum website and look through their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases) or pick any other museum website).
-- Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the museum and a short paragraph of why you find it interesting, and which kind of app you would design around it.
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 ***
 
 #### Week 8 - Online Museums
+
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
 
 ##### Readings
 
@@ -282,7 +278,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
+- Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
 
 ##### Lecture
 
@@ -298,8 +294,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ***
 
 #### Week 9 - Museums, Publics and Education
-
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
 
 ##### Readings
 
@@ -319,7 +313,8 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Post your response of this week's reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
-- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
+- Choose a collection of objects that you would like to work on for your final project. This could be from a museum website and their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) or pick any other museum website, or any other coherent collection.
+- Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the collection and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
 ***
 
@@ -332,6 +327,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). You can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
 
 ##### Lecture
 
@@ -357,8 +353,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Get in touch with your museum contact person and ask for feedback about your idea.
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Finish a wireframe for your final project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
 
 ##### Lecture
 
@@ -384,7 +380,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Post a video recording and a zip link to your Augmented Exercise 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/12)
+- Make progress on your Unity prototype. Come ready to discuss it in class.
 
 ##### Lecture
 
@@ -411,7 +407,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Finish a first pass on your wireframe for your museum project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
+- Make progress on your final project. Come ready to discuss it in class.
 
 ##### Lecture
 
