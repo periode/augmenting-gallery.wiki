@@ -5,21 +5,20 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 07/09
-- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 14/09
-- [3 - Interaction Design](#week-3---interaction-design) - 21/09
-- [4 - Augmenting Objects](#week-4---augmenting-objects) - 28/09
-- [5 - Museums Partners Presentations](#week-5---museum-partners-presentation) - 05/10
-- [6 - Role of Museums](#week-6---role-of-museums) - 12/10
-- [7 - Museums and Utopia](#week-7---museums-and-utopia) - 19/10
-- [8 - Offline Museums](#week-8---offline-museums) - 26/10
-- [9 - Online Museums](#week-9---online-museums) - 02/11
-- [10 - Museums, Publics and Education](#week-10---museums-publics-and-education) - 09/11
-- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 16/11
-- [12 - Art Galleries](#week-12---art-galleries) 23/11
-- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 30/11
-- [14 - Work Session](#week-14---work-session) - 07/11
-- [15 - Final Presentations](#week-15---final-presentations) - 14/12
+- [1 - Introduction](#week-1---introduction) - 25/0
+- [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 01/02
+- [3 - Interaction Design](#week-3---interaction-design) - 08/02
+- [4 - Augmenting Objects](#week-4---augmenting-objects) - 15/02
+- [5 - Museums and Utopia](#week-5---museums-and-utopia) - 22/02
+- [6 - Role of Museums](#week-6---role-of-museums) - 01/03
+- [7 - Offline Museums](#week-7---offline-museums) - 03/03
+- [8 - Online Museums](#week-8---online-museums) - 22/03
+- [9 - Museums, Publics and Education](#week-9---museums-publics-and-education) - 29/03
+- [10 - Museums and Sustainability](#week-10---museums-and-sustainability) - 05/04
+- [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 12/04
+- [12 - Art Galleries](#week-12---art-galleries) 19/04
+- [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 26/04
+- [14 - Final Presentations](#week-14---final-presentations) - 03/05
 
 ***
 
@@ -171,17 +170,17 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 5 - Museum Partners Presentation
+#### Week 5 - Museums and Utopia
 
 **DUE: [AUGMENTED EXERCISE 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises/#exercise-1---object-story)**
 
 ##### Readings
 
-- N/A
+- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
 
 **Optional**
 
-- [*Museum4Punkt0*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Glinka_Museum4Punkt0.pdf), Katrin Glinka, in *ICOM*, vol. 70, 2018.
+- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
 
 ##### Lecture
 
@@ -194,7 +193,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
-
+- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 ***
 
@@ -234,16 +233,13 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 7 - Museums and Utopia
+#### Week 7 - Offline museums
+
+**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
 
 ##### Readings
 
-- [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
-
-**Optional**
-
-- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
-
+- [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
 
 ##### Videos
 
@@ -252,8 +248,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Lecture
 
-- The role of utopias and imagination
-- Design and development workflows.
+- The different spaces of a museum
+- Walking and orientations
 
 ##### Technical
 
@@ -273,37 +269,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 8 - Offline Museums
-
-**DUE: [AUGMENTED EXERCISE 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-2---getting-started-with-arkit)**
-
-##### Readings
-
-- [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
-
-**Optional**
-
-- [*The Library of Babel*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Borges_Library_of_Babel.pdf), José Luis Borges, in Fictions, 1961.
-
-##### Homework
-
-- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
-
-##### Lecture
-
-- The different spaces of a museum
-- Walking and orientations
-
-##### Technical
-
-- Figma intro
-- Discussion of collection exploration
-
-***
-
-#### Week 9 - Online Museums
-
-**DUE: [COLLECTION EXPLORATION](https://github.com/periode/augmenting-gallery/wiki/Assignments#collection-exploration---25---individual-work)**
+#### Week 8 - Online Museums
 
 ##### Readings
 
@@ -313,8 +279,10 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - [*André Malraux and Modern Interfaces to Art History*](https://docs.google.com/document/d/1LpdIN44T1DstgYO0BBtRlEO1qQ1Rm6bdnQ24AKfNSls/preview?pli=1), Martin Irvine, 2016.
 - [*Behind the scenes of the museum's website*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Wilson_BehindTheScenesOnlineMuseum.pdf), R.J. Wilson, Museum Management and Curatorship, 2011.
-- [*Le Musée Imaginaire (The Museum without Walls)*](https://monoskop.org/images/0/0a/Malraux_Andre_1947_1974_Museum_Without_Walls.pdf), André Malraux, 1947.
 
+##### Homework
+
+- Finish your Assignment 2 and post your submission on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/9).
 
 ##### Lecture
 
@@ -324,32 +292,50 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Technical
 
-- ARKit Images
-- Design document brainstorm
-
-##### Homework
-
-- Post your response of the Benjamin reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
-- Post your Figma link of your collection activation on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/10).
+- Figma intro
+- Discussion of collection exploration
 
 ***
 
-#### Week 10 - Museums, Publics and Education
+#### Week 9 - Museums, Publics and Education
+
+**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
 
 ##### Readings
 
 - [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
 - [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
 
-##### Homework
-
-- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
-
 ##### Lecture
 
 - The educational mission of museums
 - The social mission of museums
+
+##### Technical
+
+- ARKit Images
+- Design document brainstorm
+
+##### Homework
+
+- Post your response of this week's reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
+- Post the first draft of your design document on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). YOu can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It can consist of bullet points, but you must be able to explain it in class as a fleshed out ideas. You can leave some points open, and even work on multiple potential ideas at the same time.
+
+***
+
+#### Week 10 - Museums and Sustainability
+
+##### Readings
+
+- TBD
+
+##### Homework
+
+- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+
+##### Lecture
+
+- The environmental impact of museums.
 
 ##### Technical
 
@@ -387,8 +373,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ***
 
 ### Week 12 - Art Galleries
-
-**DUE: [AUGMENTED EXERCISE 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---augmented-object)**
 
 ##### Readings
 
@@ -441,29 +425,11 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 14 - Work Session
+#### Week 14 - Final Presentations
 
 ##### Readings
 
 - N/A
-
-##### Homework
-
-- Make progress on your prototype
-- Prepare your slides for in-person presentation.
-- Prepare a one-page poster as a hand-out.
-
-##### Lecture
-
-- N/A
-
-***
-
-#### Week 15 - Course wrap
-
-##### Readings
-
-- none
 
 ##### Homework
 
@@ -471,5 +437,5 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Lecture
 
-- Presentations to the museum partners
-- Course evaluations
+- Presentations to the museum guests
+- Course evaluations and course wrap
