@@ -1,8 +1,14 @@
 # Installing Unity
 
+---
+
+**Unity and XCode will be installed on the iMacs at St. Agnes, so you should not have to install Unity on your own laptops. However, if you want to do so in order to do your homework outside of opening times, follow the instructions below!**
+
+---
+
 1. Download [Unity Hub](https://unity3d.com/get-unity/download?ref=personal). The Unity Hub will help you manage your Unity versions.
 
-2. Once Unity Hub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2021.3.9f1 (at the beginning of the 2022 Fall semester). **If you are presented with the Manage License screen, just exit it on the top left corner of the screen and you will be able to select Installs**
+2. Once Unity Hub is downloaded and installed, click on `Installs` on the left and **Add**. Add the version 2021.3.11f1 (at the beginning of the 2023 Spring semester). **If you are presented with the Manage License screen, just exit it on the top left corner of the screen and you will be able to select Installs**
 
 2b. At some point, you will be required to [create a free Unity account](https://id.unity.com/account/new), and log in to Unity with it, so might as well do it while Unity will be downloading/installing. The Individual or Student plans are fine.
 
