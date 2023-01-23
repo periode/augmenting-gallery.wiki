@@ -10,7 +10,7 @@
 
 ## Unity Hangout / Office Hours
 
-If you have questions about the class, your assignments or Unity, you can [book a slot](https://calendar.google.com/calendar/selfsched?sstoken=UURaUkU0bUpmWWJmfGRlZmF1bHR8ZDI5OThhNzZkNDFjZjAyZWI0ODE1NTBmZjY4MTI5MTg) for Tuesday afternoons. Office hours will take place at St. Agnes, or over Zoom if it's more convenient.
+If you have questions about the class, your assignments or Unity, you can come to Unity Hangouts with Anton (times TBD),
 
 If the office hours overlap with your class schedule, [write an email to Pierre](mailto:pierre.depaz@nyu.edu) and we can figure out a time!
 
