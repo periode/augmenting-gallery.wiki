@@ -75,14 +75,14 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Write a short response to the reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-
+- Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
+- Write a short response to the reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing). What did you think? Did Licklider's hopes materialize? In what ways did they do? In what ways did they not?
 - Complete the following exercise:
-- - create at least 3 different `Plane` game objects
+- - create at least 4 different `Plane` gameObjects
 - - scale them, rotate them and position them to create floors and walls
-- - import at least 5 images and position them across the wall, as if they were hanging
+- - import at least 5 images and position them across the space, as if for an exhibition.
 - - (bonus) import 1 sound file and add it to the scene
-- Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post, with a short desc. You might need to create an account on GitHub if you don't have one already.
+- Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post, with a short description. You might need to create an account on GitHub if you don't have one already.
 
 ##### Lecture
 
