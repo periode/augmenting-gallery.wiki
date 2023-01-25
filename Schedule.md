@@ -81,8 +81,7 @@ Some of the content might overlap with what we've already covered in class. It i
 - - create at least 3 different `Plane` game objects
 - - scale them, rotate them and position them to create floors and walls
 - - import at least 5 images and position them across the wall, as if they were hanging
-- - import 1 sound file and add it to the scene
-- - (bonus) write a script which plays the sound when the user presses the space bar
+- - (bonus) import 1 sound file and add it to the scene
 - Post a screenshot of it on the [discussions](https://github.com/periode/augmenting-gallery/discussions/1) post, with a short desc. You might need to create an account on GitHub if you don't have one already.
 
 ##### Lecture
@@ -124,8 +123,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 - Complete the exercise started in lab last week:
-- - Make at least 2 GameObjects appear or disappear by using the `OnClick()` event list on a Button.
 - - Thinking of [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story), import a 3D model of an object into your Unity scene, along with images which can enrich our understanding of that object.
+- - (bonus) Add information about this object using Images or Text
 - - Find 3D models websites on the [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources#3d-models) page.
 - - Find more info on importing 3D models on the [Unity Manual](https://docs.unity3d.com/Manual/ImportingModelFiles.html)
 - Post a screenshot on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/3)
