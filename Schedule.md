@@ -77,7 +77,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 - Write a short response to the reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
-- Finish the following exercise:
+- Complete the following exercise:
 - - create at least 3 different `Plane` game objects
 - - scale them, rotate them and position them to create floors and walls
 - - import at least 5 images and position them across the wall, as if they were hanging
