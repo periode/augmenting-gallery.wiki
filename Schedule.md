@@ -159,12 +159,9 @@ Some of the content might overlap with what we've already covered in class. It i
 
 #### Homework
 
+- Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
 - Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Complete the interface Unity homework:
-- - Create a button in Screen Space to make an object appear or disappear
-- - Create a Text in World space that is related to the 3D object you've chosen
-- - Create a button in World Space which changes the content of the Text.
-- Post a screenshot of your results, and a short description, on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/5).
+
 
 ##### Technical
 
@@ -192,7 +189,11 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Finish your [Augmented Exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---object-story) and post it on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/6) as a submission
+- Complete the interface Unity homework:
+- - Create a button in Screen Space to make an object appear or disappear
+- - Create a Text in World space that is related to the 3D object you've chosen
+- - Create a button in World Space which changes the content of the Text.
+- Post a screenshot of your results, and a short description, on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/5).
 - Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 ***
