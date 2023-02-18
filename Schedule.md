@@ -174,9 +174,6 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Readings
 
 - [*The Museum: A Refuge for Utopian Thought*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/MuseumRefugeForUtopianThought.pdf), Barbara Kirshenblatt-Gimblett, in *Die Unruhe der Kultur: Potentiale des Utopischen*, eds. Jörn Rusen, Michael Fehr, Annelie Ramsbrock, Velbruck Wissenschaft, 2004.
-
-**Optional**
-
 - [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
 
 ##### Lecture
@@ -189,12 +186,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Complete the interface Unity homework:
-- - Create a button in Screen Space to make an object appear or disappear
-- - Create a Text in World space that is related to the 3D object you've chosen
-- - Create a button in World Space which changes the content of the Text.
-- Post a screenshot of your results, and a short description, on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/5).
-- Write a short response for this week's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Write a short response for __one__ of this week's readings on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
 
 ***
 
