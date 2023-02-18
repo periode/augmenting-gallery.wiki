@@ -178,11 +178,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Lecture
 
-- Intro to Figma
-- Presentation of augmented exercise 1
 - Techniques of AR
-- Presentation of museum project
-- Presentation from the museums team.
+- Building an AR App
 
 ##### Homework
 
