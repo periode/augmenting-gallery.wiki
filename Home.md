@@ -10,9 +10,9 @@
 
 ## Unity Hangout / Office Hours
 
-If you have questions about the class, your assignments or Unity, you can come to Unity Hangouts with Anton (times TBD),
+If you have questions about the class, your assignments or Unity, you can come to Unity Hangouts with Anton (Tuesdays and Thursdays, 4:00pm-6:00pm in St. Agnes),
 
-If the office hours overlap with your class schedule, [write an email to Pierre](mailto:pierre.depaz@nyu.edu) and we can figure out a time!
+If the office hours overlap with your class schedule, [write an email to Pierre](mailto:pierre.depaz@nyu.edu) or [to Anton](mailto:asf9885@nyu.edu) and we can figure out a time!
 
 ## Class Apple ID
 
@@ -21,3 +21,14 @@ If the office hours overlap with your class schedule, [write an email to Pierre]
 ID: augmenting.gallery@gmail.com
 
 PW: AugmentedPassword2019
+
+## iPads
+
+There are two iPads available for this class. The password for both is the same: `2597`.
+
+## iMacs
+
+The iMacs set up with Unity and XCode all have the same credentials:
+
+Account: `CodeAdmin`
+Password: `CodeAdmin`
