@@ -35,21 +35,19 @@ On these websites you can find free and paid 3D models (most of them require an 
 
 ### Setup in Unity
 
-- From the package manager, download the `ARFoundation` and `ARKit XR Plugin`, both at versions `5.0.2` if you're on iPhone (as of October 2022).
+- From the package manager, download the `ARFoundation` and `ARKit XR Plugin`, both at versions `4..1.13` if you're on iPhone (as of October 2022).
 - Open the **Build Preferences** in `File > Build Settings`. Add all the scenes you want in your app by ticking the list in the `Scenes in Build` section. If you don't see your scene, you can click `Add Open Scenes` to, well, add the scene that you have currently open in the Editor.
 - Make sure iOS platform is selected in the iOS section. If not, click on `iOS` and then click on `Switch Platforms`.
 - Click on `Player Settings` at the bottom left.
 
 ![Unity Build Settings](https://github.com/periode/augmenting-gallery/blob/master/resources/img/build_settings_notes.png)
 
-- At the top of the `Player Settings Window`, enter your (company) name, and the name of your App.
+- At the top of the `Player Settings Window`, enter your (company) name, and the name of your App. __Avoid spaces, dashes, accents, and other kinds of special characters__.
 
 ![Unity Player Settings](https://github.com/periode/augmenting-gallery/blob/master/resources/img/player_settings_notes.png)
 
-- In `Player > Other Settings > Bundle Identifier`, make sure to choose a unique name, such as `com.YOURNAME.THENAMEOFYOURAPP`. (It should be auto-populated by the previous step).
-- In `Architecture`, select `ARM64`.
 - In `Camera Description`, enter the message that will be displayed to the user when her approval is asked to use the camera (e.g. "Camera use required for Augmented Reality")
-- `Target Minimum iOS Version: 11.0`. The minimum version for Android is `API Level 24`
+- For iOS, set `Target Minimum iOS Version: 11.0`. The minimum version for Android is `API Level 24`
 - On the left column, go to `XR Plugin Management`, tick `ARKit required` if you're on iOS, or `ARCore required`, if you're on Android.
 
 ![Unity Build Other Settings](https://github.com/periode/augmenting-gallery/blob/master/resources/img/player_settings_other_notes.png)
@@ -60,13 +58,13 @@ On these websites you can find free and paid 3D models (most of them require an 
 
 ### Setup in XCode
 
-- XCode must be at least version 9.0 (**but the latest version is preferable**)
+- XCode must be at least version 13.0 (**but the latest version is preferable**), or version 14.0 if you're on iOS 16.
 - In XCode, you must log in to your developer account. To do so, go to `XCode > Preferences > Accounts > Apple IDs > + > Apple ID > Continue`, then enter the email associated with your Apple ID, and your password.
 - Once you've added your Apple ID, you must select it as a developer profile.
 
 ![Xcode development team](https://github.com/periode/augmenting-gallery/blob/master/resources/img/xcode_development_team.png)
 
-- Connect your iOS device to the computer and select it in the top left corner instead of `Generic iOS Device`.
+- Connect your iOS device to the computer and select it in the top left corner, instead of `Generic iOS Device`. You might need to click "Trust Computer" on your iOS device before this shows up.
 - Click Play (and make sure that your device trusts the computer; if it isn't the case, on your device, go to `Settings > General > Certificate Trust Settings`)
 - Your app should build, install itself automatically on your device, and start playing. You will be able to see all the Debug.Log() statements inside your XCode window.
 
