@@ -112,13 +112,17 @@ This exercise should be done individually.
 
 #### Prompt
 
-- Develop an application with ARKit positioning a group of objects around the physical space in order to communicate around a certain theme/idea/concept of a collection. Think about why these objects, what they mean together, what they do to people, and how they contributes to the world. Add text, images, videos, audio in order to enrich your communication, along with some basic interactivity. Following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
+- Develop an application with ARKit positioning a group of objects around the physical space in order to communicate around a certain theme/idea/concept of a collection. Think about why these objects, what they mean together, what they do to people, and how they contributes to the world.
+- Add text, images, videos, and/or audio in order to enrich your communication; following a cultural studies approach, you can start with the three broad inquiries of **production**, **mediation** and **reception**.
+- Add at least one invisible interaction by using trigger colliders
 
 #### Skills
 
-- Place at least 6 different GameObjects.
+- Place at least 6 different objects.
 - Use a Canvas UI in Screen Space to allow some interaction and some feedback to your audience.
+- Use a trigger collider to create an invisible interaction.
 - Use audio elements to reinforce your statement.
+- Use custom fonts and images to convey an artistic direction.
 
 #### Extra
 
