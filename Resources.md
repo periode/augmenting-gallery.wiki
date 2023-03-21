@@ -31,6 +31,15 @@ On these websites you can find free and paid 3D models (most of them require an 
 - [C# tutorials](https://www.youtube.com/watch?v=gfkTfcpWqAY), addresses specifically the C# language that we use in Unity.
 - [C# tutorials for Beginners, from Unity](https://unity.com/how-to/learning-c-sharp-unity-beginners)
 
+## Other AR Software
+
+- EyeJack: https://creator.eyejackapp.com/
+- Adobe AERO: https://www.adobe.com/products/aero.html
+- Spark / Instagram: https://sparkar.facebook.com/ar-studio/
+- Lens: https://docs.snap.com/lens-studio/home
+- ARize: https://arize.io/
+- ARloopa: https://studio.arloopa.com/en/auth/login
+
 ## Building your first App
 
 ### Setup in Unity
