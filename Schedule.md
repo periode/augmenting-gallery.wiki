@@ -301,7 +301,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Post your response of one this week's reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
+- Post your response of one of this week's reading on the [reading responses doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit).
 - Choose a collection of objects that you would like to work on for your final project. This could be from a museum website and their online database (you can start with the [museum databases page](https://github.com/periode/augmenting-gallery/wiki/Museum-databases)) or pick any other museum website, or any other coherent collection.
 - Post the one you would like to activate on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/8), with a link to the collection (or some objects that could consitute this collection) and a short paragraph of why you find it interesting, and which kind of app you would design around it.
 
