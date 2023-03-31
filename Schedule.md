@@ -311,12 +311,12 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- TBD
+- [*Climate museums: powering action*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/newell_climate_museum.pdf), Jenny Newell, Museum Management and Curatorship, Vol. 35, 2020.
 
 ##### Homework
 
-- Write a short response for _one_ of today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Post a first draft for your Figma prototype on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). You can find a template [here](https://github.com/periode/augmenting-gallery/blob/master/design_documents/template.md). It does not have to be perfectly detailed, but should provide a good overview of key features.
+- Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
+- Post a first draft for your Figma prototype on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/11). It does not have to be perfectly detailed, but should provide a good overview of key features.
 
 ##### Lecture
 
