@@ -14,7 +14,7 @@
 - [7 - Offline Museums](#week-7---offline-museums) - 03/03
 - [8 - Online Museums](#week-8---online-museums) - 22/03
 - [9 - Museums, Publics and Education](#week-9---museums-publics-and-education) - 29/03
-- [10 - Museums and Sustainability](#week-10---museums-and-sustainability) - 05/04
+- [10 - Museums and Nature](#week-10---museums-and-nature) - 05/04
 - [11 - Augmenting Spaces](#week-11---augmenting-spaces) - 12/04
 - [12 - Art Galleries](#week-12---art-galleries) 19/04
 - [13 - Exhibiting Digital Artworks](#week-13---exhibiting-digital-artworks) - 26/04
@@ -307,11 +307,11 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ***
 
-#### Week 10 - Museums and Sustainability
+#### Week 10 - Museums and Nature
 
 ##### Readings
 
--  [*Teddy Bear Patriarchy: Taxidermy in the Garden of Eden, New York City, 1908-1936*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Haraway_TeddyBear.pdf), Donna Haraway. Social Text, (11), 20–64. doi:10.2307/466593  
+-  [*Teddy Bear Patriarchy: Taxidermy in the Garden of Eden, New York City, 1908-1936*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Haraway_TeddyBear.pdf), Donna Haraway. Social Text, (11), 20–64. doi:10.2307/466593  __particularly section IV., pp.34-39__
 
 ##### Homework
 
