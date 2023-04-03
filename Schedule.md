@@ -311,7 +311,7 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Readings
 
-- [*Climate museums: powering action*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/newell_climate_museum.pdf), Jenny Newell, Museum Management and Curatorship, Vol. 35, 2020.
+-  [*Teddy Bear Patriarchy: Taxidermy in the Garden of Eden, New York City, 1908-1936*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Haraway_TeddyBear.pdf), Donna Haraway. Social Text, (11), 20–64. doi:10.2307/466593  
 
 ##### Homework
 
