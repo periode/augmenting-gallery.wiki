@@ -343,7 +343,7 @@ Some of the content might overlap with what we've already covered in class. It i
 ##### Homework
 
 - Write a short response for today's reading on [the google doc](https://docs.google.com/document/d/1ZrElfrONddbCDpDysahXM0t5MkHgqY1ougxztDKjj4M/edit?usp=sharing).
-- Finish a wireframe for your final project. Post it on the [discussions topic](https://github.com/periode/augmenting-gallery/discussions/13) and come ready to present it in class.
+- Set up Plastic SCM for the Unity project that you will use for your final project (check the [wiki page](https://github.com/periode/augmenting-gallery/wiki/Collaborating-with-Unity)). Get to the point where one of the group members can add assets/modify something in the project,and the other member(s) can download it on their computer.
 
 ##### Lecture
 
