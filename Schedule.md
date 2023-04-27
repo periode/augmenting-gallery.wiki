@@ -418,7 +418,8 @@ Some of the content might overlap with what we've already covered in class. It i
 
 ##### Homework
 
-- Fill in the course evaluations
+- Prepare your presentation materials, explaining what you did (overview of the project), why you did it (why this app design, and why this collection, for which audience and to what purpose), how you did it (some technical aspects) and how you would develop it further.
+- Fill in the course evaluations.
 
 ##### Lecture
 
