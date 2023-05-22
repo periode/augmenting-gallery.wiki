@@ -16,9 +16,9 @@
 - [7 - Augmenting Objects](#session-7) - 14/06
 - [8 - Lab Session](#session-8) - 15/06
 - [9 - Museums and cultural transmission](#session-9) - 21/06
-- [10 - Culture, technology and education](#session-10) - 22/06
+- [10 - Lab session](#session-10) - 22/06
 - [11 - Lab session](#session-11) - 28/06
-- [12 - Final Session](#session-12) - 29/06
+- [12 - Culture, technology and education](#session-12) - 29/06
 
 ***
 
