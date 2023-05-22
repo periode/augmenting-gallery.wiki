@@ -10,11 +10,7 @@
 
 ## Unity Hangout / Office Hours
 
-If you have questions about the class, your assignments or Unity, you can come to Unity Hangouts with Anton:
-- Monday, 15:00-17:00, Student Residences, Computer Lab
-- Tuesday, 17:00-19:00, Academic Center, Computer Lab
-
-If the office hours overlap with your class schedule, [write an email to Pierre](mailto:pierre.depaz@nyu.edu) or [to Anton](mailto:asf9885@nyu.edu) and we can figure out a time!
+If you have questions about the class or your assignments, feel free to reach out! There are no set office hours, but you can always [write an email to Pierre](mailto:pierre.depaz@nyu.edu), and we can figure out a time!
 
 ## Class Apple ID
 
