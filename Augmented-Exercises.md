@@ -1,12 +1,74 @@
+# Augmented Exercises
+
 *Here are the general descriptions of the augmented exercises, along with the steps you will have to follow in order to fulfill each exercise. These are meant to guide you in the overall direction.*
 
 ## Submission
 
 All homework submissions will exist as **a post on the relevant discussions topic** with:
-- a google drive link to your zipped Unity project
+
+- a google drive link to your zipped source code
 - a screen recording (video) of your project working
 - a short description of the project
 
+***
+
+## Exercise 1 - Invisible stories
+
+### Due - 07/06
+
+### Prompt
+
+Develop a simple app that documents the story of a culture that you feel is under-represented in public narratives. You can define culture and public narratives the way you want it. The app should convey some information to the reader, with at least text, images, and hyperlinks, and using components.
+
+### Skills
+
+- Develop familiarity with React, and basic components.
+- Get used to the development workflow
+- Get familiar with component-based architecture
+
+### Grading
+
+tbd
+
+***
+
+## Exercise 2 - Multimedia compendium
+
+### Due - 21/06
+
+### Prompt
+
+Develop an app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artefacts, library records, references to other fields, etc. You should use text, images, hyperlinks, audio, 3D objects and networked resources through APIs.
+
+### Skills
+
+- Include additional libraries in React Native
+- Work with multimedia assets to contribute to a coherent whole
+- Research on a topic and communicate it to a wide audience in a pocket format
+
+### Grading
+
+***
+
+## Final project - Berlin guide
+
+### Due - 29/06
+
+### Prompt
+
+This should include photo, audio, 3D objects and live data pulled from an API. It should act as a guide to the city, from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. Try to capture the experience of arriving, living and departing in a particular place, at a particular time, and restitute it in digital form. Your app should use all of the above, along with some sort user input.
+
+### Skills
+
+- Learn to archive and document your stay
+- Learn how to map physical space to digital space
+- Learn how to handle and store user input
+
+### Grading
+
+tbd
+
+<!--
 ## Exercise 1 - Object Story
 
 ### Due - 02/15 - Week 3
@@ -159,3 +221,4 @@ This exercise can be done in groups.
 
 #### Extra
   - Set your story in at least 4 places, with at least one permanent and one temporary.
+  -->

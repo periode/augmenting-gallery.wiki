@@ -1,3 +1,42 @@
+# Examples and Inspirations
+
+## Digital collections
+
+- [Owned By Others](https://ownedbyothers.org/)
+- [A Digital Tale of the Nakba](https://today.visualizingpalestine.org/)
+- [Air Pressure](https://www.airpressure.info/)
+- [Driftbacks in the Agean Sea](https://forensic-architecture.org/investigation/drift-backs-in-the-aegean-sea)
+- [Archive of our own](https://archiveofourown.org/)
+- [HHELLBLAUU](https://hhellblauu.tumblr.com/)
+- [Text Mode](https://text-mode.tumblr.com/)
+- [512k.club](https://512kb.club/)
+- [trash heap](https://trashheap.party/issues/)
+- [zorotl.com](https://www.zorotl.com/index.php)
+- [rugs of war](https://rugsofwar.wordpress.com/)
+- [Growing Regions](http://npl.wiki/view/welcome-visitors/view/growing-regions)
+- [Human Programming Interface](https://beepb00p.xyz/hpi.html)
+- [Digital garden](https://maggieappleton.com/garden-history)
+- [Amplify Unspeakable things](https://eaiaiaiaoi.w-i-t-m.net/)
+- [elliot.fish](https://special.fish/)
+- [webring](https://webring.xxiivv.com/)
+- [digitally published zines](https://sync.abue.io/)
+- [List of aesthetics](https://aesthetics.fandom.com/wiki/List_of_Aesthetics)
+- [Polynesian Stick Charts](http://thenonist.com/index.php/thenonist/permalink/stick_charts/)
+- [Letterform archive](https://oa.letterformarchive.org/)
+- [Mobile Akademie](https://mobileacademy-berlin.com/en/front-page/)
+- [wizard zines](https://wizardzines.com/comics/)
+- [acoustic cameras](http://www.acousticcameras.org/)
+- [off-technology](https://off-technology.website/)
+- [girls - C64](http://girls.c64.org/a__girls64.php) (nsfw)
+- [travel to japan](https://www.jetro.go.jp/en/eccj/ind_tourism/)
+- [wonders of street view](https://neal.fun/wonders-of-street-view/)
+- [four books of architecture](https://c82.net/architecture/preface)
+- [hiking diary](https://walkkumano.com/iseji/#day4)
+- [handpring](https://www.handprint.com/HP/WCL/water.html)
+- [developh](https://developh.org/library/)
+- [UNESCO languages](https://en.wal.unesco.org/discover/languages)
+
+
 ## AR
 
 - [Ping!](https://www.landesmuseum.de/en/ping), the museum app to find your perfect companion.
