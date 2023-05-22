@@ -5,7 +5,7 @@
 
 ## Table of contents
 
-- [1 - Introduction](#week-1---introduction) - 25/0
+- [1 - Introduction](#week-1---introduction) - 25/01
 - [2 - Augmenting Technologies](#week-2---augmenting-technologies) - 01/02
 - [3 - Augmenting Objects](#week-3---augmenting-objects) - 08/02
 - [4 - Interaction Design](#week-4---interaction-design) - 15/02
