@@ -1,5 +1,9 @@
 # Technical Resources
 
+## React Native
+
+- [Setting up a project](https://reactnative.dev/docs/environment-setup)
+
 ## Unity
 
 - [Unity 101](https://code.tutsplus.com/tutorials/introduction-to-unity3d--mobile-10752) - From 0 to 100.
