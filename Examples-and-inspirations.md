@@ -2,39 +2,40 @@
 
 ## Digital collections
 
-- [Owned By Others](https://ownedbyothers.org/)
-- [A Digital Tale of the Nakba](https://today.visualizingpalestine.org/)
-- [Air Pressure](https://www.airpressure.info/)
-- [Driftbacks in the Agean Sea](https://forensic-architecture.org/investigation/drift-backs-in-the-aegean-sea)
-- [Archive of our own](https://archiveofourown.org/)
-- [HHELLBLAUU](https://hhellblauu.tumblr.com/)
-- [Text Mode](https://text-mode.tumblr.com/)
-- [512k.club](https://512kb.club/)
-- [trash heap](https://trashheap.party/issues/)
-- [zorotl.com](https://www.zorotl.com/index.php)
-- [rugs of war](https://rugsofwar.wordpress.com/)
-- [Growing Regions](http://npl.wiki/view/welcome-visitors/view/growing-regions)
-- [Human Programming Interface](https://beepb00p.xyz/hpi.html)
-- [Digital garden](https://maggieappleton.com/garden-history)
-- [Amplify Unspeakable things](https://eaiaiaiaoi.w-i-t-m.net/)
-- [elliot.fish](https://special.fish/)
-- [webring](https://webring.xxiivv.com/)
-- [digitally published zines](https://sync.abue.io/)
-- [List of aesthetics](https://aesthetics.fandom.com/wiki/List_of_Aesthetics)
-- [Polynesian Stick Charts](http://thenonist.com/index.php/thenonist/permalink/stick_charts/)
-- [Letterform archive](https://oa.letterformarchive.org/)
+- [Owned By Others](https://ownedbyothers.org/), a guide to art installations in Berlin
+- [A Digital Tale of the Nakba](https://today.visualizingpalestine.org/), a guide to the histories of displaced Palestinians
+- [Air Pressure](https://www.airpressure.info/), a multimedia archive of airspace violations in Lebanon
+- [Driftbacks in the Agean Sea](https://forensic-architecture.org/investigation/drift-backs-in-the-aegean-sea), an interactive archive of pushbacks in the Mediterranean
+- [Archive of our own](https://archiveofourown.org/), an archive of fanfictions, fanlits, etc.
+- [HHELLBLAUU](https://hhellblauu.tumblr.com/), a collection of the 'tech-blue'
+- [Text Mode](https://text-mode.tumblr.com/), a collection of typewriter art
+- [512k.club](https://512kb.club/), a collection of websites weighing less than 512kb
+- [trash heap](https://trashheap.party/issues/), a collection of trash zines
+- [zorotl.com](https://www.zorotl.com/index.php), a fake archive for a fake alien species
+- [rugs of war](https://rugsofwar.wordpress.com/), a documentation of the rug of war cultural practices in Afghanistan
+- [Growing Regions](http://npl.wiki/view/welcome-visitors/view/growing-regions), a collection of urban planning patterns
+- [Human Programming Interface](https://beepb00p.xyz/hpi.html), a documentation of one's own life
+- [Digital garden](https://maggieappleton.com/garden-history), a report on the concept of digital gardens
+- [Amplify Unspeakable things](https://eaiaiaiaoi.w-i-t-m.net/), a collection of feminist voices
+- [elliot.fish](https://special.fish/), a collection of websites that are friends
+- [webring](https://webring.xxiivv.com/), a webring, a network of collections which refer to each other
+- [digitally published zines](https://sync.abue.io/), an archive of zines-as-pdf
+- [List of aesthetics](https://aesthetics.fandom.com/wiki/List_of_Aesthetics), a wiki listing all the aesthetics
+- [Polynesian Stick Charts](http://thenonist.com/index.php/thenonist/permalink/stick_charts/), an amateur guide to polynesian stick charts
+- [Letterform archive](https://oa.letterformarchive.org/), an interactive archive of typography
 - [Mobile Akademie](https://mobileacademy-berlin.com/en/front-page/)
-- [wizard zines](https://wizardzines.com/comics/)
-- [acoustic cameras](http://www.acousticcameras.org/)
+- [wizard zines](https://wizardzines.com/comics/), zines about programming
+- [acoustic cameras](http://www.acousticcameras.org/), a collection of live video feeds curated by artists
 - [off-technology](https://off-technology.website/)
-- [girls - C64](http://girls.c64.org/a__girls64.php) (nsfw)
-- [travel to japan](https://www.jetro.go.jp/en/eccj/ind_tourism/)
-- [wonders of street view](https://neal.fun/wonders-of-street-view/)
-- [four books of architecture](https://c82.net/architecture/preface)
-- [hiking diary](https://walkkumano.com/iseji/#day4)
-- [handpring](https://www.handprint.com/HP/WCL/water.html)
-- [developh](https://developh.org/library/)
-- [UNESCO languages](https://en.wal.unesco.org/discover/languages)
+- [girls - C64](http://girls.c64.org/a__girls64.php) (nsfw), a collection of early sexual material on 1970s personal computers
+- [travel to japan](https://www.jetro.go.jp/en/eccj/ind_tourism/), an archive of all the things to do in japan
+- [wonders of street view](https://neal.fun/wonders-of-street-view/), a collection of funny street view moments
+- [four books of architecture](https://c82.net/architecture/preface), a digital rendering of a print classic
+- [hiking diary](https://walkkumano.com/iseji/#day4), a multimedia diary of going on a hike
+- [handprint](https://www.handprint.com/HP/WCL/water.html), a digital book about watercolors
+- [shenyue and mingtang](https://www.chaz.org/Arch/China/Architecture/Mingtang.html), an amateur archive of classical chinese urbanism
+- [developh](https://developh.org/library/), a collection of readings for trans-disciplinary Filipino technologists
+- [UNESCO languages](https://en.wal.unesco.org/discover/languages), a collection of all languages
 
 
 ## AR
