@@ -54,13 +54,17 @@ What is interaction design? What is the difference between an interface and and 
 #### Readings
 
 - [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
+
+**optional**
+
 - [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 
 #### Homework
 
-- Download XCode (iOS) or Android Studio (Android)
-- Bring a cable to connect your phone to your computer
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Create a new HTML page, including at least one heading, one link, one paragraph and one image
+- Start thinking about [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---invisible-stories), and start adding some exploratory content on your website.
+
 
 #### Lecture
 
