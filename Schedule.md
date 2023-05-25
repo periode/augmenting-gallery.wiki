@@ -90,7 +90,7 @@ How does technological improvements affect the creation and archival of culture?
 
 #### Homework
 
-- Bring a wireframe ([[1](https://webdesign.tutsplus.com/articles/introducing-wireframes-to-your-design-process--webdesign-13284)], [[2](https://blog.hubspot.com/website/website-wireframe)]), sketching out what your [invisible story website](./Augmented-Exercises.md) will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
+- Bring a wireframe ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your [invisible story website](./Augmented-Exercises.md) will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
