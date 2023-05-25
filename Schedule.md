@@ -86,11 +86,11 @@ How does technological improvements affect the creation and archival of culture?
 #### Readings
 
 - [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
-- [*In Our Glory: Photography and Black life*](https://archive.org/details/artonmymindvisua0000hook_g0b8/page/n7/mode/2up), bell hooks, W.W. Norton, NY, 1995.
+- [*In Our Glory: Photography and Black life*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/bell_hooks_Art_on_my_mind_Photography_Black_Life.pdf), bell hooks, W.W. Norton, NY, 1995.
 
 #### Homework
 
-- Bring a wireframe, sketching out what your [exercise 1](./Augmented-Exercises.md) will look like.
+- Bring a wireframe ([[1](https://webdesign.tutsplus.com/articles/introducing-wireframes-to-your-design-process--webdesign-13284)], [[2](https://blog.hubspot.com/website/website-wireframe)]), sketching out what your [invisible story website](./Augmented-Exercises.md) will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
