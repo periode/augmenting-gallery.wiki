@@ -18,13 +18,13 @@ All homework submissions will exist as **a post on the relevant discussions topi
 
 ### Prompt
 
-Develop a simple app that documents the story of a culture that you feel is under-represented in public narratives. You can define culture and public narratives the way you want it. The app should convey some information to the reader, with at least text, images, and hyperlinks, and using components.
+Develop a simple app that documents the story of a culture that you feel is under-represented in public narratives. You can define culture and public narratives the way you want it. The app should convey some information to the reader, with at least text, images, and hyperlinks, and some interactivity.
 
 ### Skills
 
-- Develop familiarity with React, and basic components.
-- Get used to the development workflow
-- Get familiar with component-based architecture
+- Develop familiarity with web development, HTML, CSS and JS.
+- Get used to the UI and UX thinking
+- Get familiar with manipulating and organizing digital collections
 
 ### Grading
 
