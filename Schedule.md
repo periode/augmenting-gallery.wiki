@@ -110,12 +110,12 @@ What is information architecture? How can different pieces of content can be con
 
 #### Readings
 
-- [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
+- n/a
 
 #### Homework
 
 - Make progress on the development of your [exercise 1](./Augmented-Exercises.md).
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+
 
 #### Lecture
 
@@ -124,7 +124,7 @@ What is information architecture? How can different pieces of content can be con
 
 #### Technical
 
-- Components in React-Native
+- Responsive design
 
 ***
 
@@ -167,6 +167,7 @@ We will also visit the Grosser Wasserspeicher to take a look at temporary art in
 
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 - [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
+- [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 
 #### Homework
 
