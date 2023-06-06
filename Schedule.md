@@ -143,8 +143,7 @@ What were the visions of early computer pioneers as they developed new technolog
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Build a simple app on your phone, documenting a particular culture of the 21st century
-- It should include simple navigation through links, some text, and some images
+- Finish the [exercise 1](./Augmented-Exercises.md#exercise-1---invisible-stories)
 
 #### Lecture
 
