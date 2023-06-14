@@ -56,7 +56,7 @@ Develop an app that asks as a compendium for a knowledge field of your choice. T
 
 ### Prompt
 
-This should include photo, audio, 3D objects and live data pulled from an API. It should act as a guide to the city, from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. Try to capture the experience of arriving, living and departing in a particular place, at a particular time, and restitute it in digital form. Your app should use all of the above, along with some sort user input.
+This should include photo, audio, 3D objects and/or live data pulled from an API. It should act as a guide to the city, from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. Try to capture the experience of arriving, living and departing in a particular place, at a particular time, and restitute it in digital form. Your app should use all of the above, along with some sort user input.
 
 ### Skills
 
