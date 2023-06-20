@@ -15,10 +15,8 @@
 - [6 - Augmenting Spaces](#session-6) - 08/06
 - [7 - Augmenting Objects](#session-7) - 14/06
 - [8 - Lab Session](#session-8) - 15/06
-- [9 - Museums and cultural transmission](#session-9) - 21/06
-- [10 - Lab session](#session-10) - 22/06
-- [11 - Lab session](#session-11) - 28/06
-- [12 - Culture, technology and education](#session-12) - 29/06
+- [9 - Museums and cultural transmission](#session-9) - 22/06
+- [10 - Culture, technology and education](#session-10) - 29/06
 
 ***
 
@@ -237,8 +235,6 @@ Work session.
 
 ### Session 9
 
-__DUE - [EXERCISE 2: MULTIMEDIA COMPENDIUM](./Augmented-Exercises.md#exercise-2---multimedia-compendium)__
-
 What is the role of a museum? How has it changed in the past decades? What kind of culture is it talking about?
 
 #### Readings
@@ -248,6 +244,7 @@ What is the role of a museum? How has it changed in the past decades? What kind 
 
 #### Homework
 
+- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Come prepared to discuss ideas for your final project.
 
 #### Lecture
@@ -256,55 +253,11 @@ What is the role of a museum? How has it changed in the past decades? What kind 
 
 #### Technical
 
-- none
+- using APIs in React
 
 ***
 
 ### Session 10
-
-Work session to make progress on your final project.
-
-#### Readings
-
-- none
-
-#### Homework
-
-- none
-
-#### Lecture
-
-- Work session
-
-#### Technical
-
-- Work session
-
-***
-
-### Session 11
-
-Work session to make progress on your final project.
-
-#### Readings
-
-- none
-
-#### Homework
-
-- Make progress on your final project
-
-#### Lecture
-
-- Work session
-
-#### Technical
-
-- Making an app into a website
-
-***
-
-### Session 12
 
 __DUE - [FINAL PROJECT: BERLIN GUIDE](./Augmented-Exercises.md#final-project---berlin-guide)__
 
