@@ -259,7 +259,7 @@ What is the role of a museum? How has it changed in the past decades? What kind 
 
 ### Session 10
 
-__DUE - [FINAL PROJECT: BERLIN GUIDE](./Augmented-Exercises.md#final-project---berlin-guide)__
+__DUE - [FINAL PROJECT: BERLIN GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#final-project---berlin-guide)__
 
 What is the relationship between culture, education and technology? How does digital media open up avenues for education, and how does it reinforce systems of power? All in all, what does the future hold?
 
