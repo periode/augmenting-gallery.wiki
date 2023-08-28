@@ -7,16 +7,21 @@
 
 ## Table of contents
 
-- [1 - Introduction](#session-1) - 24/05
-- [2 - Lab Session](#session-2) - 25/05
-- [3 - Digital Collections](#session-3) - 31/05
-- [4 - Interaction Design](#session-4) - 01/06
-- [5 - Augmenting Technologies](#session-5) - 07/06
-- [6 - Augmenting Spaces](#session-6) - 08/06
-- [7 - Augmenting Objects](#session-7) - 14/06
-- [8 - Lab Session](#session-8) - 15/06
-- [9 - Museums and cultural transmission](#session-9) - 22/06
-- [10 - Culture, technology and education](#session-10) - 29/06
+- [1 - Introduction](#session-1) - 06/09
+- [2 - Augmenting Technologies](#session-2) - 13/09
+- [3 - Cultural Artefacts](#session-3) - 20/09
+- [4 - Interaction Design](#session-4) - 27/09
+- [5 - Digital Writing](#session-5) - 04/10
+- [6 - Museums, Technology and Education](#session-6) - 11/10
+- [7 - Information Architectures](#session-7) - 18/10
+- [8 - Copying Media](#session-8) - 25/10
+- [9 - Mobile Computing](#session-9) - 01/11
+- [10 - Networked Media](#session-10) - 08/11
+- [11 - Augmenting Objects](#session-11) - 15/11
+- [12 - Born-digital artefacts](#session-12) - 22/11
+- [13 - Galleries and the Digital](#session-13) - 29/11
+- [14 - Work Session](#session-14) - 06/12
+- [15 - Final Presentations](#session-15) - 13/12
 
 ***
 
@@ -47,180 +52,215 @@ What is this class? What are we going to think about? What are we going to build
 
 ### Session 2
 
-What is interaction design? What is the difference between an interface and and experience? What are all the layers of technology that exist in order to allow us to tap a button on our phone?
+What were the visions of early computer pioneers as they developed new technologies, such as the Internet and the computer screen? How did they envision humans and computers cooperating? Did it turn out to be true or not?
 
 #### Readings
 
-- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
+##### Required
 
-**optional**
+- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 
-- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
+##### Optional
+
+- [*The Computer as a Prosthetic Organ of Philosophy*](http://www.dichtung-digital.de/2003/issue/3/Rokeby.htm), D. Rokeby, 2003.
+- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
 #### Homework
 
+- Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Create a new HTML page, including at least one heading, one link, one paragraph and one image
 - Start thinking about [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---invisible-stories), and start adding some exploratory content on your website.
 
-
 #### Lecture
 
-- Interaction design and interface design
-- User Interfaces (UI) and User Experiences (UX)
+- Humans, technology and augmentation.
 
 #### Technical
 
-- Setting up react-native
-- Building your first app
+- Introduction to web development
 - Introduction to Figma
 
 ***
 
 ### Session 3
 
-How does technological improvements affect the creation and archival of culture? How does infinite perfect reproducibility affect the status of the artwork? How can under-represented communities and narratives use those technologies to sustain their social and cultural histories at various scales?
+What is culture? How does it circulate and how  is it immobilized? How do networks of imagination get instantiated in specific artefacts? How do museums contribute to a certain conception of culture?
 
 #### Readings
 
-- [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
-- [*In Our Glory: Photography and Black life*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/bell_hooks_Art_on_my_mind_Photography_Black_Life.pdf), bell hooks, W.W. Norton, NY, 1995.
+##### Required
+
+- [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
+
+##### Optional
+
+- [*In defense of the poor image*](https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/), Hito Steyerl, e-flux, vol 70, 2016.
+- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
 
 #### Homework
 
-- Bring a wireframe ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your [invisible story website](./Augmented-Exercises.md) will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
 
-- Technological reproduction and art practice
-- Physical and Digital Archives
+- Cultural artefacts
+- Institutional and grassroots cultures
 
 #### Technical
 
-- Intro to JSX
+- Intro to JS
 
 ***
 
 ### Session 4
 
-What is information architecture? How can different pieces of content can be connected, both conceptually and practically? How do some of the actions that we take for granted are actually affordances for a particular worldview?
+**DUE - [EXERCISE 1: INVISIBLE STORIES](./Augmented-Exercises.md#exercise-1---invisible-stories)**
+
+How do we shape a dynamic system to give meaning and agency to a reader? What kinds of manipulations of possible of a digital object? How do we provide metaphors to make those manipulations understandable?
 
 #### Readings
 
-- n/a
+##### Required
+
+- [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
+
+##### Optional
+
+- [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
+- [*Reading Interface*](https://www.cambridge.org/core/journals/pmla/article/abs/reading-interface/2C2213C390BC214760F90F98637F1A5B), J. Drucker, Cambridge University Press, 2020.
 
 #### Homework
 
-- Make progress on the development of your [exercise 1](./Augmented-Exercises.md).
-
+- Finish your [exercise 1](./Augmented-Exercises.md), submit it [here](https://github.com/periode/augmenting-galler/discussions) and come prepared to present it in class.
 
 #### Lecture
 
-- Information architecture
-- Mobile design
+- Interaction design
+- UI and UX
 
 #### Technical
 
-- Responsive design
+- Introduction to React
 
 ***
 
 ### Session 5
 
-__DUE - [EXERCISE 1: INVISIBLE STORIES](./Augmented-Exercises.md#exercise-1---invisible-stories)__
-
-What were the visions of early computer pioneers as they developed new technologies, such as the Internet and the computer screen? How did they envision humans and computers cooperating? Did it turn out to be true or not?
+What is the difference between physical and digital writing? What are some similarities?
 
 #### Readings
 
-- [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
-- [*As We May Think*](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/), V. Bush, The Atlantic, 1945.
-- [*Always In*](https://reallifemag.com/always-in/), Drew Austin, Real Life, 2019.
+##### Required
+
+- [*The Software Arts*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/SackSoftwareArts.pdf), W. Sack, MIT PRESS, 2019, Introduction.
+<!-- http://computationalculture.net/out-of-bounds-language-limits-language-planning-and-the-definition-of-distance-in-the-new-spaces-of-linguistic-capitalism/ -->
+
+##### Optional
+
+- [*Intermediation: Textuality and the Regime of Computation*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/HaylesIntermediation.pdf), N. Katherine Hayles, in *My Mother Was a Computer*, University of Chicago Press.
+- Dennis Tennen: Plain Text
+<!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Finish the [exercise 1](./Augmented-Exercises.md#exercise-1---invisible-stories)
+- Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 
 #### Lecture
 
-- Augmenting human intellect
-- Human-machine relationships
+- From speech to print to web
+- Information technology as memory devices
 
 #### Technical
 
-- API calls and Networked information
+- More React
 
 ***
 
 ### Session 6
 
-How does digital technology affect our relationship to the public? What remains private? Under which conditions? Are there old and new public spaces?
+**DUE - [EXERCISE 2: MULTIMEDIA COMPENDIUM](./Augmented-Exercises.md#exercise-2---multimedia-compendium)**
 
-We will also visit the Grosser Wasserspeicher to take a look at temporary art in heavily layered historical spaces.
+Museum, technology and education: how do museums educate? How successful are they? And how are digital technologies changing those approaches?
 
 #### Readings
 
-- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
-- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
-- [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
+##### Required
+
+- [*Museums in the Digital Age*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bautista_MuseumsDigitalAge.pdf), Susanna Bautista, AltaMira Press, 2013, *Framing A Changing Museology In The Digital Age*, pp.7-30.
+
+##### Optional
+
+- [*BBC Series on the contemporary challenges of museums*](https://www.bbc.co.uk/programmes/m000d8xm/episodes/player)
+- [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
 
 #### Homework
 
+- Finish your [exercise 2](./Augmented-Exercises.md).
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
 
-- Visit to the Großer Wasserspeicher
-- Augmenting spaces
-- Digital and public life
+- Museum education
+- Interactivity, culture and collecting
 
 #### Technical
 
-- 3D models with React-Fiber
-- Audio files with Track-Player
+- Introduction to React-Native
 
 ***
 
 ### Session 7
 
-What are the stories that exist in objects? What do they say about us? What is the need for a physical thing in a digial world? What is a digital object and how different is it from a physical one?
+How does space organize knowledge? How does it differ between physical space and virtual space?
+
+What is information architecture? How can different pieces of content can be connected, both conceptually and practically? How do some of the actions that we take for granted are actually affordances for a particular worldview?
 
 #### Readings
 
-- [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
-- [*The Challenges of Preserving Digital Art*](https://artsandculture.google.com/story/jAWhVzI4SsOmJQ), V. Cerf, Google Arts & Culture, 2019.
-- [*The Role of Archives in Digital Preservation*](https://dl.acm.org/doi/pdf/10.1145/3169085), V. Cerf, Communications of the ACM, 2018.
+##### Required
+
+- [*The Poetics of Augmented Space*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Manovich_PoeticsOfAugmentedSpace.pdf), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
+
+##### Optional
+
+- tbd.
 
 #### Homework
 
-- Bring a wireframe, sketching out what your [exercise 2](./Augmented-Exercises.md) will look like.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
 
-- Digital and physical objects
-- Intangible heritage
+- Augmented reality
+- Information spaces
 
 #### Technical
 
-- Photogrammetry
+- Geolocation and Compass
 
 ***
 
 ### Session 8
 
-Work session.
+How does technological improvements affect the creation and archival of culture? How does infinite perfect reproducibility affect the status of the artwork? How can under-represented communities and narratives use those technologies to sustain their social and cultural histories at various scales?
 
 #### Readings
 
-- [*Mobile Computing*](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/mobile-computing), Interaction Design Foundation.
+##### Required
+
+- [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
+- [*In Our Glory: Photography and Black life*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/bell_hooks_Art_on_my_mind_Photography_Black_Life.pdf), bell hooks, W.W. Norton, NY, 1995.
+
+##### Optional
+
+<!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Make progress on your [exercise 2](./Augmented-Exercises.md).
+- Finish your [exercise 3](./Augmented-Exercises.md).
 
 #### Lecture
 
@@ -229,18 +269,20 @@ Work session.
 #### Technical
 
 - Photo and Camera Access
-- Geolocation and Compass
 
 ***
 
 ### Session 9
 
-What is the role of a museum? How has it changed in the past decades? What kind of culture is it talking about?
+**DUE - [EXERCISE 3: FIELD GUIDE](./Augmented-Exercises.md#exercise-3---field-guide)**
+
+What changes when we can move around with a computer? What are the pros and cons of portable devices? How do they integrate into the world, and with our bodies?
 
 #### Readings
 
-- [*A Tank on a Pedestal: Museums in the age of Planetary Civil War*](https://www.e-flux.com/journal/70/60543/a-tank-on-a-pedestal-museums-in-an-age-of-planetary-civil-war/), Hito Steyerl, e-flux, vol 70, 2016.
-- [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
+##### Required
+
+- [*Mobile Computing*](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/mobile-computing), Interaction Design Foundation.
 
 #### Homework
 
@@ -249,7 +291,37 @@ What is the role of a museum? How has it changed in the past decades? What kind 
 
 #### Lecture
 
-- The role of the museum
+- The turn to mobile
+
+#### Technical
+
+- Intro to React Native
+
+***
+
+### Session 10
+
+How does our constant access to everything across the globe change the concept of information? of communication? of community?
+
+#### Readings
+
+##### Required
+
+- [*Hypertext and the Female Imaginary*](https://www.upress.umn.edu/book-division/books/hypertext-and-the-female-imaginary)
+
+##### Optional
+
+- [*Literary Machines*](http://www.eastgate.com/catalog/LiteraryMachines.html), T. Nelson, 2008, Eastgate Systems.
+- [*Objects of Intense Feeling: The Case of the Twitter API*](http://computationalculture.net/objects-of-intense-feeling-the-case-of-the-twitter-api/), T. Bucher, 2013.
+
+#### Homework
+
+- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+
+#### Lecture
+
+- Hypertextuality
+- Networked reading
 
 #### Technical
 
@@ -257,25 +329,126 @@ What is the role of a museum? How has it changed in the past decades? What kind 
 
 ***
 
-### Session 10
+### Session 11
 
-__DUE - [FINAL PROJECT: BERLIN GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#final-project---berlin-guide)__
-
-What is the relationship between culture, education and technology? How does digital media open up avenues for education, and how does it reinforce systems of power? All in all, what does the future hold?
+What are objects? What stories do they hold?
 
 #### Readings
 
-- [*The Ignorant Art Museum: Beyond Meaning Making*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, in Journal of Lifelong Education, 2018, pp. 73-87.
-- [*Distinction*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Bourdieu_Distinction.pdf), Pierre Bourdieu, Distinction: Social Critique of Judgment of Taste, Introduction, MIT Press, 1984.
+#### Required
+
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp.396-147.
+
+##### Optional
+
+- [*A history of amulets in ten objects*](http://journal.sciencemuseum.ac.uk/browse/issue-11/a-history-of-amulets-in-ten-objects/), Annie Thwaite, Science Museum Group Journal, 2019.
 
 #### Homework
 
-- Finish your final project, and submit it [here](https://github.com/periode/augmenting-gallery/discussions/16)
+- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Bring a wireframe ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
+
+#### Lecture
+
+- Objects and artefacts
+
+#### Technical
+
+- Photogrammetry
+- 3D objects with React-Fiber
+
+***
+
+### Session 12
+
+What about born-digital art?
+
+#### Readings
+
+##### Required
+
+- [*Re-collecting the Museum*](http://computationalculture.net/re-collecting-the-museum/), A. Dekker, Computational Culture, 2014.
+
+##### Optional
+
+- [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in *Digital Art*, Thames and Hudson, 2007.
+- [*The Challenges of Preserving Digital Art*](https://artsandculture.google.com/story/jAWhVzI4SsOmJQ), V. Cerf, Google Arts & Culture, 2019. and [*The Role of Archives in Digital Preservation*](https://dl.acm.org/doi/pdf/10.1145/3169085), V. Cerf, Communications of the ACM, 2018.
+
+#### Homework
+
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
 
-- Culture, technology and education
+- born-digital art
+
+#### Technical
+
+- Audio in React-Native
+
+***
+
+### Session 13
+
+What about art galleries?
+
+#### Readings
+
+- [*Politics of Art: Contemporary Art and the Transition to Post-Democracy*](https://www.e-flux.com/journal/21/67696/politics-of-art-contemporary-art-and-the-transition-to-post-democracy/), H. Steyerl, e-flux, 2010.
+
+#### Homework
+
+- Make progress on your final project and come ready to discuss it in class.
+- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+
+#### Lecture
+
+- The history of the art gallery
+- Modern vs. Contemporary
+- The curator
+
+#### Technical
+
+- none
+
+***
+
+### Session 14
+
+Work session.
+
+#### Readings
+
+- none
+
+#### Homework
+
+- Make progress on your final project.
+
+#### Lecture
+
+- none
+
+#### Technical
+
+- none
+
+***
+
+### Session 15
+
+**DUE - [FINAL PROJECT: POCKET MUSEUM](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#final-project---pocket-museum)**
+
+#### Readings
+
+- none
+
+#### Homework
+
+- Finish your final project, and submit it [here](https://github.com/periode/augmenting-gallery/discussions/16)
+
+#### Lecture
+
 - Final project presentations
 - End of semester reflection
 
