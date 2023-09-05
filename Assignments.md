@@ -8,12 +8,12 @@ Details and walkthroughs on the [Augmented Exercises page](https://github.com/pe
 
 ### Submission
 
-1. Write a short blog post about what you did, how you did it, and why you did it (max. 1 paragrapgh).
+1. Write a short post about what you did, how you did it, and why you did it (max. 1 paragrapgh).
 2. Include at least one static image and one video.
 3. Include a link to a zip file containing your whole code project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
 
-**Late submission will ensure a grade deduction of 5% per day after the submission deadline**. If you're stuck doing the assignment, reach out to the TA! If you need an extension, reach out to your instructor!
+**Late submission will ensure a grade deduction of 5% per day after the submission deadline**. If you're stuck doing the assignment, here are two pro tips: don't start at the last minute, and reach out (also if you need an extension)!
 
 ---
 
@@ -37,7 +37,7 @@ Participation will be graded on two parts:
 
 ### Due Date - 13/12
 
-*Develop an app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artefacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, audio, 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strenghts and affordances of the digital medium, .*
+*Develop an app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artefacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, audio, 3D objects, interactivity and networked resources through APIs, and overall try to keep in mind what are some of the strenghts and affordances of the digital medium.*
 
 - A functional mobile application implementing your design. (70%)
 - A presentation to be shown on **the day of the presentation** (15%)
@@ -51,7 +51,7 @@ Post a documentation on the discussions post, including a short description of t
 
 | Overall, UI & UX design      | Implementation | Media & Interactivity                                  | Research process |
 | -------------------          | ---------      | ------------                                           | ---------------- |
-| The design isn't clear, and doesn't match the institution's guidelines                       | The implementation has major bugs | The application has a majority of placeholder assets | The research process incorporates all elements provided by the institution |
-| The design is clear, easy to navigate, and matches the institution's guidelines              | The implementation has minor bugs | The application only has a minority of placeholder assets   | The research process builds on the provided elements and provides additional information |
-| The design is clear and innovative, and adds to the institution's guidelines in a unique way | The implementation is bug-free    | The application has a variety of high-quality, non-placeholder assets | The research process questions the information provided by the institution and provides additional perspectives |
+| The design and navigation are confusing, it's not clear what this is about | The implementation has major bugs | The application few media assets and minimal interactivity | The research process covers basic questions about the chosen field |
+| The design is clear and easy to navigate            | The implementation has minor bugs | The application has varied media assets and advanced interactivity   | The research process builds on basic questions to suggest connections to other, expected, fields |
+| The design is clear and easy to navigate, and suggests some innovative means of interaction | The implementation is bug-free    | The application has a variety of high-quality, original assets, and includes unique interactions  | The research process highlights the connections to other fields and asks higher-level, philosophical questions. |
 |                              |                |                                                        |                  |

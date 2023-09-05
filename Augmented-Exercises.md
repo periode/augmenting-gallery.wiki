@@ -44,7 +44,7 @@ Translate your invisible story to a React application. In the process, add more 
 
 - Learn how to use React
 - Work with multimedia assets to contribute to a coherent whole
-- Research on a topic and communicate it to a wide audience in a pocket format
+- Research on a topic and communicate it to a wide audience in an interactive format
 
 ***
 
@@ -58,6 +58,6 @@ Translate your React application into a React Native application. Add at least o
 
 ### Skills
 
-- Learn to archive and document your stay
+- Learn how to use React Native
 - Learn how to map physical space to digital space
-- Learn how to handle and store user input
+- Learn how to handle native APIs (such as user input and GPS location)
