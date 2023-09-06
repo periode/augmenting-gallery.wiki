@@ -69,7 +69,7 @@ What were the visions of early computer pioneers as they developed new technolog
 
 - Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Create a new HTML page, including at least one heading, one link, one paragraph and one image
+- Create a new HTML page, including at least one heading, one [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a), one paragraph and one image. Check our the [video tutorial](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) if needed.
 - Start thinking about [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---invisible-stories), and start adding some exploratory content on your website.
 
 #### Lecture
