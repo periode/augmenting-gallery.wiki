@@ -437,7 +437,7 @@ Work session.
 
 ### Session 15
 
-**DUE - [FINAL PROJECT: POCKET MUSEUM](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#final-project---pocket-museum)**
+**DUE - [FINAL PROJECT: FIELD GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide)**
 
 #### Readings
 
