@@ -101,6 +101,7 @@ What is culture? How does it circulate and how  is it immobilized? How do networ
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Bring a wireframe ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what the layout of your first exercise will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
 
 #### Lecture
 
