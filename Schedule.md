@@ -129,11 +129,11 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 ##### Optional
 
 - [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
-- [*Reading Interface*](https://www.cambridge.org/core/journals/pmla/article/abs/reading-interface/2C2213C390BC214760F90F98637F1A5B), J. Drucker, Cambridge University Press, 2020.
+- [*Reading Interface*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/Drucker_ReadingInterface.pdf), J. Drucker, Cambridge University Press, 2020.
 
 #### Homework
 
-- Finish your [exercise 1](./Augmented-Exercises.md), submit it [here](https://github.com/periode/augmenting-galler/discussions) and come prepared to present it in class.
+- Finish your [exercise 1](./Augmented-Exercises.md), submit it [here](https://github.com/periode/augmenting-galler/discussions/17) and come prepared to present it in class. 
 
 #### Lecture
 
