@@ -134,6 +134,7 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 #### Homework
 
 - Finish your [exercise 1](./Augmented-Exercises.md), submit it [here](https://github.com/periode/augmenting-galler/discussions/17) and come prepared to present it in class. 
+- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
 
