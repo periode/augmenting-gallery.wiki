@@ -161,7 +161,7 @@ What is the difference between physical and digital writing? What are some simil
 ##### Optional
 
 - [*Intermediation: Textuality and the Regime of Computation*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/HaylesIntermediation.pdf), N. Katherine Hayles, in *My Mother Was a Computer*, University of Chicago Press.
-- Dennis Tennen: Plain Text
+- [*‘Electric Zine Maker’ Thrives as a Creative Open Source DIY Tool*](https://observer.com/2021/03/electric-zine-maker-diy-open-souce-tool/), N. Froio, observer.com, 2021.
 <!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
 #### Homework
