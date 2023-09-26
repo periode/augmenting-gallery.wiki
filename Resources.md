@@ -8,6 +8,7 @@
 ## React
 
 - [Getting started](https://react.dev/learn/start-a-new-react-project)
+- [Download NodeJS](https://nodejs.org/en/download)
 
 ## React Native
 
