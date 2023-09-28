@@ -155,12 +155,12 @@ What is the difference between physical and digital writing? What are some simil
 
 ##### Required
 
-- [*The Software Arts*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/SackSoftwareArts.pdf), W. Sack, MIT PRESS, 2019, Introduction.
+- [*The Software Arts*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/SackSoftwareArts.pdf), W. Sack, MIT PRESS, 2019, Introduction.
 <!-- http://computationalculture.net/out-of-bounds-language-limits-language-planning-and-the-definition-of-distance-in-the-new-spaces-of-linguistic-capitalism/ -->
 
 ##### Optional
 
-- [*Intermediation: Textuality and the Regime of Computation*](https://github.com/pierredepaz/politics-of-code/blob/master/assets/readings/HaylesIntermediation.pdf), N. Katherine Hayles, in *My Mother Was a Computer*, University of Chicago Press.
+- [*Intermediation: Textuality and the Regime of Computation*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/HaylesIntermediation.pdf), N. Katherine Hayles, in *My Mother Was a Computer*, University of Chicago Press.
 - [*‘Electric Zine Maker’ Thrives as a Creative Open Source DIY Tool*](https://observer.com/2021/03/electric-zine-maker-diy-open-souce-tool/), N. Froio, observer.com, 2021.
 <!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
