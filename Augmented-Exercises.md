@@ -38,7 +38,7 @@ tbd
 
 ### Prompt
 
-Translate your invisible story to a React application. In the process, add more content by including different kinds of media (video, audio).
+Translate your invisible story to a React application, using multiple components. In the process, add more content by including different kinds of media ([video,](https://support.google.com/youtube/answer/171780?hl=en) [audio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)).
 
 ### Skills
 
