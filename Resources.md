@@ -7,9 +7,10 @@
 
 ## React
 
-- [React Documentation](https://react.dev/learn/start-a-new-react-project)
+- [React Documentation](https://react.dev/learn/start-a-new-react-project) - general tutorials
 - [Download NodeJS](https://nodejs.org/en/download)
-- [Create a new react app](https://create-react-app.dev/docs/getting-started/)
+- [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project
+- [React Router](https://reactrouter.com/en/main/start/tutorial) - how to make links in react
 
 ## React Native
 
