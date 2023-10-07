@@ -199,7 +199,7 @@ Museum, technology and education: how do museums educate? How successful are the
 
 #### Homework
 
-- Finish your [exercise 2](./Augmented-Exercises.md).
+- Finish your [exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises.md) and submit it on the [discussions post](https://github.com/periode/augmenting-gallery/discussions/22).
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
