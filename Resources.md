@@ -2,9 +2,10 @@
 
 ## HTML & CSS
 
-- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-- [Border CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
-- [Responsive Web Design](https://web.dev/responsive-web-design-basics/)
+- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - how to lay out elements nicely
+- [Border CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/border) - how to style borders
+- [Responsive Web Design](https://web.dev/responsive-web-design-basics/) -  a guide on the principles of how to make a webpage work on desktop and mobile.
+- [Practical examples of width media queries](https://www.freecodecamp.org/news/media-query-css-example-max-and-min-screen-width-for-mobile-responsive-design/) - how to write some CSS to adapt to the size of the device it's being viewed on.
 
 ## React
 
