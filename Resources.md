@@ -11,6 +11,7 @@
 - [Download NodeJS](https://nodejs.org/en/download)
 - [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project
 - [React Router](https://reactrouter.com/en/main/start/tutorial) - how to make links in react
+- [React Leaflet](https://react-leaflet.js.org/docs/start-introduction/) - making maps in react
 
 ## React Native
 
