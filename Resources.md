@@ -4,6 +4,7 @@
 
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 - [Border CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
+- [Responsive Web Design](https://web.dev/responsive-web-design-basics/)
 
 ## React
 
