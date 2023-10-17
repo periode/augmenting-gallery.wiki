@@ -50,14 +50,14 @@ Translate your invisible story to a React application, using multiple components
 
 ## Exercise 3 - Field Guide
 
-### Due - 01/11
+### Due - 25/10
 
 ### Prompt
 
-Translate your React application into a React Native application. Add at least one page that connects your topic to a specific physical location in Berlin (it's up to you how to interpret the connection).
+Make your application portable by (1) being designed for mobile and (2) including a map component. You should use media-queries to make your webpage designed for mobile, and you should have one component that includes a map and connects your topic to a specific physical location (in Berlin or elsewhere).
 
 ### Skills
 
-- Learn how to use React Native
-- Learn how to map physical space to digital space
-- Learn how to handle native APIs (such as user input and GPS location)
+- Learn how to use media queries with CSS modules.
+- Learn how to use React plugins such as `react-router` and `react-native`.
+- Extend your research topic by adding a geospatial component to your research.
