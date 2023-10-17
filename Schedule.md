@@ -246,6 +246,8 @@ What is information architecture? How can different pieces of content can be con
 
 ### Session 8
 
+**DUE - [EXERCISE 3: FIELD GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide)**
+
 How does technological improvements affect the creation and archival of culture? How does infinite perfect reproducibility affect the status of the artwork? How can under-represented communities and narratives use those technologies to sustain their social and cultural histories at various scales?
 
 #### Readings
@@ -262,21 +264,20 @@ How does technological improvements affect the creation and archival of culture?
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Finish your [exercise 3](./Augmented-Exercises.md).
+- Finish your [exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide).
 
 #### Lecture
 
-- none
+- Originals and reproduction
+- Dominant media and underdog media
 
 #### Technical
 
-- Photo and Camera Access
+- Discussing the final project.
 
 ***
 
 ### Session 9
-
-**DUE - [EXERCISE 3: FIELD GUIDE](./Augmented-Exercises.md#exercise-3---field-guide)**
 
 What changes when we can move around with a computer? What are the pros and cons of portable devices? How do they integrate into the world, and with our bodies?
 
