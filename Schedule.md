@@ -263,6 +263,7 @@ How does technological improvements affect the creation and archival of culture?
 
 #### Homework
 
+- Submit your assignment 3 on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/23).
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Finish your [exercise 3](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide).
 
