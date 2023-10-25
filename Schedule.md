@@ -315,11 +315,11 @@ How does our constant access to everything across the globe change the concept o
 
 ##### Required
 
-- [*Hypertext and the Female Imaginary*](https://www.upress.umn.edu/book-division/books/hypertext-and-the-female-imaginary)
+- [*Hypertext as Subversive?*](https://web.archive.org/web/20070816165747/http://culturemachine.tees.ac.uk/Cmach/Backissues/j002/articles/art_kolb/introduction_143.html), David Kolb, 1997.
 
 ##### Optional
 
-- [*Literary Machines*](http://www.eastgate.com/catalog/LiteraryMachines.html), T. Nelson, 2008, Eastgate Systems.
+- [*Literary Machines*](https://archive.org/details/literarymachines00nels_3/mode/2up), T. Nelson, 1981, Eastgate Systems.
 - [*Objects of Intense Feeling: The Case of the Twitter API*](http://computationalculture.net/objects-of-intense-feeling-the-case-of-the-twitter-api/), T. Bucher, 2013.
 
 #### Homework
