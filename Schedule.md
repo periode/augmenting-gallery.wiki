@@ -286,6 +286,10 @@ What changes when we can move around with a computer? What are the pros and cons
 
 ##### Required
 
+- [*Personal Dynamic Media*](http://worrydream.com/refs/Kay%20-%20Personal%20Dynamic%20Media.pdf), Alan Kay and Adele Goldberg, Computer, 1977.
+
+##### Optional
+
 - [*Mobile Computing*](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/mobile-computing), Interaction Design Foundation.
 
 #### Homework
