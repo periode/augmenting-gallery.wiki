@@ -295,7 +295,7 @@ What changes when we can move around with a computer? What are the pros and cons
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Come prepared to discuss ideas for your final project.
+- Post three ideas for your final project on the [discussion topic](https://github.com/periode/augmenting-gallery/discussions/24). Come prepared to discuss them in class.
 
 #### Lecture
 
@@ -303,7 +303,7 @@ What changes when we can move around with a computer? What are the pros and cons
 
 #### Technical
 
-- Intro to React Native
+- User interactivity.
 
 ***
 
