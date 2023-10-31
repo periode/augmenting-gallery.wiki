@@ -325,6 +325,7 @@ How does our constant access to everything across the globe change the concept o
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write up a description of the field that you will be representing on your website (one per group). Post in on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/25).
 
 #### Lecture
 
