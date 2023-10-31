@@ -333,6 +333,7 @@ How does our constant access to everything across the globe change the concept o
 
 #### Technical
 
+- interactive wireframing with Figma
 - using APIs in React
 
 ***
