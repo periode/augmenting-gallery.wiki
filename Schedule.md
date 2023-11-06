@@ -319,7 +319,7 @@ How does our constant access to everything across the globe change the concept o
 
 ##### Optional
 
-- [*Literary Machines*](https://archive.org/details/literarymachines00nels_3/mode/2up), T. Nelson, 1981, Eastgate Systems.
+- [*Literary Machines*](https://archive.org/details/literarymachines00nels_3/page/n45/mode/2up), chap. 2. T. Nelson, 1981, Eastgate Systems.
 - [*Objects of Intense Feeling: The Case of the Twitter API*](http://computationalculture.net/objects-of-intense-feeling-the-case-of-the-twitter-api/), T. Bucher, 2013.
 
 #### Homework
