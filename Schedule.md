@@ -356,7 +356,7 @@ What are objects? What stories do they hold?
 #### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Bring a wireframe ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. You can use any tool you feel comfortable with, from Figma to a drawing app and pen and paper.
+- Make an interactive prototype ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. Post your Figma link on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/26).
 
 #### Lecture
 
