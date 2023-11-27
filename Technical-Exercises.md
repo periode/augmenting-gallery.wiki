@@ -1,6 +1,6 @@
-# Augmented Exercises
+# Technical Exercises
 
-*Here are the general descriptions of the augmented exercises, along with the steps you will have to follow in order to fulfill each exercise. These are meant to guide you in the overall direction.*
+*Here are the general descriptions of the technical exercises, along with the steps you will have to follow in order to fulfill each exercise. These are meant to guide you in the overall direction.*
 
 ## Submission
 
