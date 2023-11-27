@@ -1,10 +1,10 @@
 # Assignments guidelines
 
-## Augmented Exercises (30%)
+## Technical Exercises (30%)
 
 *Short exercises allowing you to explore both technical practices in mobile design and development as well as theoretical concepts mentioned in class.*
 
-Details and walkthroughs on the [Augmented Exercises page](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises).
+Details and walkthroughs on the [Technical Exercises page](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises).
 
 ### Submission
 
