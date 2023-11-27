@@ -70,7 +70,7 @@ What were the visions of early computer pioneers as they developed new technolog
 - Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Create a new HTML page, including at least one heading, one [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a), one paragraph and one image. Check our the [video tutorial](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) if needed. Post the result [here](https://github.com/periode/augmenting-gallery/discussions/21).
-- Start thinking about [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-1---invisible-stories), and start adding some exploratory content on your website.
+- Start thinking about [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises#exercise-1---invisible-stories), and start adding some exploratory content on your website.
 
 #### Lecture
 
@@ -116,7 +116,7 @@ What is culture? How does it circulate and how  is it immobilized? How do networ
 
 ### Session 4
 
-**DUE - [EXERCISE 1: INVISIBLE STORIES](./Augmented-Exercises.md#exercise-1---invisible-stories)**
+**DUE - [EXERCISE 1: INVISIBLE STORIES](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises/Augmented-Exercises.md#exercise-1---invisible-stories)**
 
 How do we shape a dynamic system to give meaning and agency to a reader? What kinds of manipulations of possible of a digital object? How do we provide metaphors to make those manipulations understandable?
 
@@ -133,7 +133,7 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 
 #### Homework
 
-- Finish your [exercise 1](./Augmented-Exercises.md), submit it [on the discussions page](https://github.com/periode/augmenting-gallery/discussions/17) and come prepared to present it in class. 
+- Finish your [exercise 1](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises/Augmented-Exercises), submit it [on the discussions page](https://github.com/periode/augmenting-gallery/discussions/17) and come prepared to present it in class. 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
@@ -182,7 +182,7 @@ What is the difference between physical and digital writing? What are some simil
 
 ### Session 6
 
-**DUE - [EXERCISE 2: MULTIMEDIA COMPENDIUM](./Augmented-Exercises.md#exercise-2---multimedia-compendium)**
+**DUE - [EXERCISE 2: MULTIMEDIA COMPENDIUM](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises/Augmented-Exercises#exercise-2---multimedia-compendium)**
 
 Museum, technology and education: how do museums educate? How successful are they? And how are digital technologies changing those approaches?
 
@@ -199,7 +199,7 @@ Museum, technology and education: how do museums educate? How successful are the
 
 #### Homework
 
-- Finish your [exercise 2](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises.md) and submit it on the [discussions post](https://github.com/periode/augmenting-gallery/discussions/22).
+- Finish your [exercise 2](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises) and submit it on the [discussions post](https://github.com/periode/augmenting-gallery/discussions/22).
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 #### Lecture
@@ -246,7 +246,7 @@ What is information architecture? How can different pieces of content can be con
 
 ### Session 8
 
-**DUE - [EXERCISE 3: FIELD GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide)**
+**DUE - [EXERCISE 3: FIELD GUIDE](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises#exercise-3---field-guide)**
 
 How does technological improvements affect the creation and archival of culture? How does infinite perfect reproducibility affect the status of the artwork? How can under-represented communities and narratives use those technologies to sustain their social and cultural histories at various scales?
 
