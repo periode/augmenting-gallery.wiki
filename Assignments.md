@@ -51,7 +51,7 @@ Post a documentation on the discussions post, including a short description of t
 
 | Overall, UI & UX design      | Implementation | Media & Interactivity                                  | Research process |
 | -------------------          | ---------      | ------------                                           | ---------------- |
-| The design and navigation are confusing, it's not clear what this is about | The implementation has major bugs | The application few media assets and minimal interactivity | The research process covers basic questions about the chosen field |
+| The design and navigation are confusing, it's not clear what this is about | The implementation has major bugs | The application includes only few media assets and minimal interactivity | The research process covers basic questions about the chosen field |
 | The design is clear and easy to navigate            | The implementation has minor bugs | The application has varied media assets and advanced interactivity   | The research process builds on basic questions to suggest connections to other, expected, fields |
 | The design is clear and easy to navigate, and suggests some innovative means of interaction | The implementation is bug-free    | The application has a variety of high-quality, original assets, and includes unique interactions  | The research process highlights the connections to other fields and asks higher-level, philosophical questions. |
 |                              |                |                                                        |                  |
