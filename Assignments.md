@@ -45,7 +45,7 @@ Participation will be graded on two parts:
 
 ### Submission
 
-Post a documentation on the discussions post, including a short description of the project, the documentation video and the screenshots.
+Post a documentation on [the discussions post](https://github.com/periode/augmenting-gallery/discussions/16), including a short description of the project, the documentation video and the screenshots.
 
 ### Grading rubric
 
