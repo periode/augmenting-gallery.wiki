@@ -4,6 +4,7 @@
 
 - [Owned By Others](https://ownedbyothers.org/), a guide to art installations in Berlin
 - [A Digital Tale of the Nakba](https://today.visualizingpalestine.org/), a guide to the histories of displaced Palestinians
+- [Xenodatasets](https://www.xenovisualstudies.com/), a database of Weird images for machine learning.
 - [Air Pressure](https://www.airpressure.info/), a multimedia archive of airspace violations in Lebanon
 - [Driftbacks in the Agean Sea](https://forensic-architecture.org/investigation/drift-backs-in-the-aegean-sea), an interactive archive of pushbacks in the Mediterranean
 - [Archive of our own](https://archiveofourown.org/), an archive of fanfictions, fanlits, etc.
@@ -36,6 +37,7 @@
 - [shenyue and mingtang](https://www.chaz.org/Arch/China/Architecture/Mingtang.html), an amateur archive of classical chinese urbanism
 - [developh](https://developh.org/library/), a collection of readings for trans-disciplinary Filipino technologists
 - [UNESCO languages](https://en.wal.unesco.org/discover/languages), a collection of all languages
+- [The Library of Missing Datasets](https://mimionuoha.com/the-library-of-missing-datasets), a project on archiving what is usually overlooked.
 
 
 ## AR
