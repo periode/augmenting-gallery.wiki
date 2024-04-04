@@ -1,5 +1,7 @@
 # Schedule
 
+# __ The updated schedule is on Brightspace! __
+
 ## Important notes
 
 - __The updated schedule is on Brightspace__
