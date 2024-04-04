@@ -1,5 +1,7 @@
 # Assignments guidelines
 
+# __!!! The updated assignments can be found on the Brightspace Learning Management System. This page is for archival purposes only!!!__
+
 ## Technical Exercises (30%)
 
 *Short exercises allowing you to explore both technical practices in mobile design and development as well as theoretical concepts mentioned in class.*
@@ -34,8 +36,6 @@ Participation will be graded on two parts:
 ---
 
 ## Final project - 40%
-
-### Due Date - 13/12
 
 *Develop an app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artefacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, interactivity and audio, and if possible 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strengths and affordances of the digital medium.*
 
