@@ -1,7 +1,5 @@
 # Assignments guidelines
 
-# __!!! The updated assignments can be found on the Brightspace Learning Management System. This page is for archival purposes only!!!__
-
 ## Technical Exercises (30%)
 
 *Short exercises allowing you to explore both technical practices in mobile design and development as well as theoretical concepts mentioned in class.*
