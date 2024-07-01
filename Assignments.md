@@ -1,10 +1,8 @@
 # Assignments guidelines
 
-## Technical Exercises (30%)
+## Technical Exercises (35%)
 
-*Short exercises allowing you to explore both technical practices in mobile design and development as well as theoretical concepts mentioned in class.*
-
-Details and walkthroughs on the [Technical Exercises page](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises).
+*During the first part of the semester, you will complete weekly short technical exercises in order to develop familiarity with the web design and development workflow from webpage to mobile application. Each week, the technical exercise due for the following week will be described at the end of the class, and each assignment builds on the previous one, ensuring that students master each skill at each level. Students are expected to submit the result of their technical exercise before class, and to be able to present their progress each week to the class.*
 
 ### Submission
 
@@ -17,7 +15,9 @@ Details and walkthroughs on the [Technical Exercises page](https://github.com/pe
 
 ---
 
-## Participation - 30%
+## Participation - 20%
+
+Participation includes (a) in-class presentation of readings, (b) posting your weekly reading responses online, and (c) contributing to the class resources — whether by finding current exhibitions and cultural events, or innovative web- or mobile-based projects not mentioned during class, and sharing them with your instructor and classmates.
 
 Participation will be graded on two parts:
 
@@ -33,9 +33,9 @@ Participation will be graded on two parts:
 
 ---
 
-## Final project - 40%
+## Final group project - 45%
 
-*Develop an app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artefacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, interactivity and audio, and if possible 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strengths and affordances of the digital medium.*
+*Develop a web app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artifacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, interactivity and audio, and if possible 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strengths and affordances of the digital medium.*
 
 - A functional mobile application implementing your design. (70%)
 - A presentation to be shown on **the day of the presentation** (15%)
