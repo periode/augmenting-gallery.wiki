@@ -37,7 +37,7 @@ For a successful presentation, you should:
 
 ## Final group project - 45%
 
-*Due on the last session (Wednesday, 11 December) - Develop a web app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artifacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, interactivity and audio, and if possible 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strengths and affordances of the digital medium.*
+Due on the last session (Wednesday, 11 December) - Develop a web app that asks as a compendium for a knowledge field of your choice. Think about the many ways a field of knowledge is maintained: human testimonies, artifacts, library records, references to other fields, etc. It should act as a guide to this particular field of knowledge, told from your perspective. It can be as personal and quirky as you want, as specific as you deem it necessary, or as broad and exhaustive as you can. You should use text, images, hyperlinks, interactivity and audio, and if possible 3D objects and networked resources through APIs, and overall try to keep in mind what are some of the strengths and affordances of the digital medium.
 
 - A functional mobile application implementing your design. (70%)
 - A presentation to be shown on **the day of the presentation** (15%)
