@@ -443,7 +443,7 @@ This session is dedicated to putting the finishing touches on the final projects
 
 This session will focus on the students presenting their work, and wrapping up the semester.
 
-**DUE - [FINAL PROJECT: FIELD GUIDE](https://github.com/periode/augmenting-gallery/wiki/Augmented-Exercises#exercise-3---field-guide)**
+**DUE - [FINAL PROJECT](https://github.com/periode/augmenting-gallery/wiki/Assignments#final-group-project---45)**
 
 #### Readings
 
