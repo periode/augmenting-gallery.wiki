@@ -115,8 +115,6 @@ What is culture? How does it circulate and how is it immobilized? How do network
 
 ### Session 4
 
-**DUE - [EXERCISE 1: INVISIBLE STORIES](https://github.com/periode/augmenting-gallery/wiki/Technical-Exercises/Augmented-Exercises.md#exercise-1---invisible-stories)**
-
 How do we shape a dynamic system to give meaning and agency to a reader? What kinds of manipulations of possible of a digital object? How do we provide metaphors to make those manipulations understandable?
 
 #### Readings
