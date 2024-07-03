@@ -2,7 +2,7 @@
 
 ## Technical Exercises (35%)
 
-*During the first part of the semester, you will complete weekly short technical exercises in order to develop familiarity with the web design and development workflow from webpage to mobile application. Each week, the technical exercise due for the following week will be described at the end of the class, and each assignment builds on the previous one, ensuring that students master each skill at each level. Students are expected to submit the result of their technical exercise before class, and to be able to present their progress each week to the class.*
+During the first part of the semester, you will complete weekly short technical exercises in order to develop familiarity with the web design and development workflow from webpage to mobile application. Each week, the technical exercise due for the following week will be described at the end of the class, and each assignment builds on the previous one, ensuring that students master each skill at each level. Students are expected to submit the result of their technical exercise before class, and to be able to present their progress each week to the class.
 
 ### Submission
 
@@ -22,12 +22,14 @@ Participation includes (a) in-class presentation of readings, (b) posting your w
 Participation will be graded on two parts:
 
 1. Posting your weekly reading responses online.
-2. Giving a presentation of the weeks required and optional readings. For a successful presentation, you should:
+2. Giving a presentation of the weeks required and optional readings.
 
-- read the readings, and provide a summary of each individual readings and how they articulate together.
+For a successful presentation, you should:
+
+- read the readings (obvs), provide a short summary of each individual readings and how they articulate together.
 - highlight out some of the most interesting points, in your opinion, and whether or not you agree with them.
 - bring in some examples to illustrate the points being made in the readings.
-- prepare at least two questions to open up for a class discussion
+- prepare at least three questions to open up for a class discussion
 
 (EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
 
