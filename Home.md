@@ -11,7 +11,14 @@
 
 If you have questions about the class or your assignments, feel free to reach out! There are no set office hours, but you can always [write an email to Pierre](mailto:pierre.depaz@nyu.edu), and we can figure out a time!
 
-## Class Apple ID
+## Computers and Software
+
+There are two iPads available for this class. The password for both is the same: `2597`.
+
+The iMacs set up with Unity, XCode, and all necessary software, and all have the same credentials:
+
+Account: `CodeAdmin`
+Password: `CodeAdmin`
 
 *if necessary, here is a collective Apple ID that you can use to log in to Xcode*
 
@@ -19,13 +26,5 @@ ID: augmenting.gallery@gmail.com
 
 PW: AugmentedPassword2019
 
-## iPads
 
-There are two iPads available for this class. The password for both is the same: `2597`.
 
-## iMacs
-
-The iMacs set up with Unity and XCode all have the same credentials:
-
-Account: `CodeAdmin`
-Password: `CodeAdmin`
