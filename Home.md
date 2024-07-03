@@ -4,7 +4,7 @@
 
 - [Schedule](https://github.com/periode/augmenting-gallery/wiki/Schedule) - week by week schedule of the class, including readings and homework due for each session.
 - [Assignments](https://github.com/periode/augmenting-gallery/wiki/Assignments) - description of all the assessment components of the class, including how to submit each assignment.
-- [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) - miscellaneous links focusing on AR and mobile application development, tutorials and assets lists.
+- [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) - miscellaneous links focusing on mobile application development, digital culture,  tutorials and assets lists. Check it out for productive procrastination!
 <!-- - [Blogs](https://github.com/periode/augmenting-gallery/wiki/Blogs) - links to all student blogs. -->
 
 ## Code Hangouts / Office Hours
