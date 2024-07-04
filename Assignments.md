@@ -6,7 +6,7 @@ During the first part of the semester, you will complete weekly short technical 
 
 ### Submission
 
-1. Write a short post about what you did, how you did it, and why you did it (max. 1 paragrapgh).
+1. Write a short post about what you did, how you did it, and why you did it (max. 1 paragraph).
 2. Include at least one static image and one video.
 3. Include a link to a zip file containing your whole code project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
 4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions) post.
@@ -31,7 +31,7 @@ For a successful presentation, you should:
 - bring in some examples to illustrate the points being made in the readings.
 - prepare at least three questions to open up for a class discussion
 
-(EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting AR projects not mentioned during class, and sharing them with your instructors and classmates.
+(EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting web projects not mentioned during class, and sharing them with your instructors and classmates.
 
 ---
 
