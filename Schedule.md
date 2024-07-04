@@ -153,7 +153,6 @@ What is the difference between physical and digital writing? What are some simil
 ##### Required
 
 - [Reading Interfaces](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Drucker_ReadingInterface.pdf), J. Drucker, PMLA, 2013.
-- [*The Software Arts*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/SackSoftwareArts.pdf), W. Sack, MIT PRESS, 2019, Introduction.
 <!-- http://computationalculture.net/out-of-bounds-language-limits-language-planning-and-the-definition-of-distance-in-the-new-spaces-of-linguistic-capitalism/ -->
 
 ##### Optional
