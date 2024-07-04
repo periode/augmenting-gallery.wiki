@@ -297,7 +297,7 @@ This week focuses on the idea and the reality of what an “object” is. What a
 
 #### Technical
 
-- User interactivity.
+- Displaying 3D objects in React.
 
 ***
 
