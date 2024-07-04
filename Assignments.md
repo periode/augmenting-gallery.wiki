@@ -31,8 +31,6 @@ For a successful presentation, you should:
 - bring in some examples to illustrate the points being made in the readings.
 - prepare at least three questions to open up for a class discussion
 
-(EXTRA 5%) contribution to the class resources —whether by finding interesting exhibitions in the city, or interesting web projects not mentioned during class, and sharing them with your instructors and classmates.
-
 ---
 
 ## Final group project - 45%
