@@ -1,12 +1,10 @@
-# Schedule
-
-## Important notes
+# Important notes
 
 - If you have any questions about an assignment, please don't hesitate to [email me at pierre.depaz@nyu.edu](mailto:pierre.depaz@nyu.edu). I'm happy to help clarify any possible confusion!
 - [Technical Exercises](https://github.com/periode/augmenting-gallery/wiki/Assignments#technical-exercises-35) are due *on the week they are mentioned*.
 - [Reading responses](https://github.com/periode/augmenting-gallery/wiki/Assignments#participation---20) are due *the day before the class*. Reading responses should typically feature a couple of paragraphs for each of the readings that week, highlighting what you found most interesting (whether you agree or disagree with it!).
 
-## Table of contents
+# Table of contents
 
 - [1 - Introduction](#session-1) - 04/09
 - [2 - Augmenting Technologies](#session-2) - 11/09
@@ -26,438 +24,438 @@
 
 ***
 
-### Session 1
+## Session 1
 
 This session first covers housekeeping matters, introduces course materials, learning objectives, and technological tools. The second part introduces students to the changing landscape of cultural archival and transmission in the 21st century, as well as to the current state of technology in mobile computing. We will also ask questions about the relationship between the digital and the physical. How does technology augment the spaces, objects, and persons that it is applied to? How is storytelling, education and learning being changed by digital technologies?
 
-#### Readings
+### Readings
 
 - none
 
-#### Homework
+### Homework
 
 - none
 
-#### Lecture
+### Lecture
 
 - Class Introduction
 - Housekeeping
 - The state of digital media in the world
 
-#### Technical
+### Technical
 
 - Setting up a development environment
 - Writing digitally: HTML, CSS and JavaScript (JS)
 
 ***
 
-### Session 2
+## Session 2
 
 What were the visions of early computer pioneers as they developed new technologies, such as the Internet and the computer screen? How did they envision humans and computers cooperating? Did it turn out to be true or not? This session traces the history of digital technologies as processes for augmenting intellect, also questioning the implications of such “augmentation.”
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*Man-Computer Symbiosis*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Licklider_ManComputerSymbiosis.pdf), J. C. R. Licklider, IRE Transactions on Human Factors in Electronics, volume HFE-1, 1960.
 
-##### Optional
+#### Optional
 
 - [*The Computer as a Prosthetic Organ of Philosophy*](http://www.dichtung-digital.de/2003/issue/3/Rokeby.htm), D. Rokeby, 2003.
 - [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 
-#### Homework
+### Homework
 
 - Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit).
 - [Technical Exercise](https://github.com/periode/augmenting-gallery/tree/main/resources/readings): Create a new HTML page, including at least one heading, one [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a), one paragraph and one image. Check our the [video tutorial](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) if needed.
 
-#### Lecture
+### Lecture
 
 - Humans, technology and augmentation.
 - Computational revolution
 
-#### Technical
+### Technical
 
 - Introduction to web development
 
 ***
 
-### Session 3
+## Session 3
 
 What is culture? How does it circulate and how is it immobilized? How do networks of imagination get instantiated in specific artifacts? How do museums contribute to a certain conception of culture? This session will introduce students to a framework for thinking about the cultural implications of a (set of) cultural artifact(s).
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*Doing Cultural Studies: The Story of the Sony Walkman*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/DuGay_DoingCulturalStudies_SonyWalkman.pdf), Paul Du Gay and Stuart Hall, The Open University, 1997.
 
-##### Optional
+#### Optional
 
 - [*In defense of the poor image*](https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/), Hito Steyerl, e-flux, vol 70, 2016.
 - [*The End of the Museum?*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Goodman_TheEndOfTheMuseum.pdf), Nelson Goodman, Journal of Aesthetic Education, University of Illinois Press, Summer 1985, pp.53-62.
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Technical exercise: Add a second page, some text and images to your website. Start thinking about what your website will be about.
 
-#### Lecture
+### Lecture
 
 - Cultural artefacts
 - Institutional and grassroots cultures
 
-#### Technical
+### Technical
 
 - Intro to JavaScript (JS)
 
 ***
 
-### Session 4
+## Session 4
 
 How do we shape a dynamic system to give meaning and agency to a reader? What kinds of manipulations of possible of a digital object? How do we provide metaphors to make those manipulations understandable?
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*A Cultural Approach to Interaction Design*](https://github.com/NYUAD-IM/Comm-Lab/blob/master/Assets/Readings/InventingTheMedium_JanetMurray.pdf), Janet Murray, MIT Press, 2011.
 
-##### Optional
+#### Optional
 
 - [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
 - [*Magic Ink*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Drucker_ReadingInterface.pdf), B. Victor, worrydream.com, 2013.
 
-#### Homework
+### Homework
 
 - Technical exercise: Add a simple JavaScript interaction on your website
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
-#### Lecture
+### Lecture
 
 - Interaction design
 - UI and UX
 
-#### Technical
+### Technical
 
 - Introduction to React
 
 ***
 
-### Session 5
+## Session 5
 
 What is the difference between physical and digital writing? What are some similarities? 5000 years after the invention of the alphabet, the emergence of a new kind of connected, mathematical writing emerges as a unique semiotic system. This session traces this history and concludes on the continuous role of writing as a mnemotechnics.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [Reading Interfaces](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Drucker_ReadingInterface.pdf), J. Drucker, PMLA, 2013.
 <!-- http://computationalculture.net/out-of-bounds-language-limits-language-planning-and-the-definition-of-distance-in-the-new-spaces-of-linguistic-capitalism/ -->
 
-##### Optional
+#### Optional
 
 - [Computational Poetics](https://brightspace.nyu.edu/d2l/le/lessons/344245/units/9590955), D. Tennen, Stanford University press, 2017.
 - [*‘Electric Zine Maker’ Thrives as a Creative Open Source DIY Tool*](https://observer.com/2021/03/electric-zine-maker-diy-open-souce-tool/), N. Froio, observer.com, 2021.
 <!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 - Technical exercise: Modify the `App.js` of your project to look like the landing page of your first assignment
 
-#### Lecture
+### Lecture
 
 - From speech to print to web
 - Information technology as memory devices
 
-#### Technical
+### Technical
 
 - Components in React
 
 ***
 
-### Session 6
+## Session 6
 
 How does our constant access to everything across the globe change the concept of information? of communication? of the community? This session looks at the concept of hyperlinking from a historical and epistemological perspective, from the creation of indexes in the Encyclopédie to the development of web technologies.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*Hypertext as Subversive?*](https://web.archive.org/web/20070816165747/http://culturemachine.tees.ac.uk/Cmach/Backissues/j002/articles/art_kolb/introduction_143.html), David Kolb, 1997.
 
-##### Optional
+#### Optional
 
 - [*Literary Machines*](https://archive.org/details/literarymachines00nels_3/mode/2up), T. Nelson, 1981, Eastgate Systems.
 - [*Objects of Intense Feeling: The Case of the Twitter API*](http://computationalculture.net/objects-of-intense-feeling-the-case-of-the-twitter-api/), T. Bucher, 2013.
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Technical exercise: add two new components on your landing page, and pass them some data from the main page.
 
-#### Lecture
+### Lecture
 
 - Hyperlinks
 - Relational models of information
 
-#### Technical
+### Technical
 
 - Routing and Navigation in React
 
 ***
 
-### Session 7
+## Session 7
 
 What changes when we can move around with a computer? What are the pros and cons of portable devices? How do they integrate into the world, and with our bodies? This session looks at the history of mobile computing from an educational perspective, and at the current developments in contextual computing.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [Personal Dynamic Media](http://worrydream.com/refs/Kay%20-%20Personal%20Dynamic%20Media.pdf), Alan Kay and Adele Goldberg, Computer, 1977.
 
-##### Optional
+#### Optional
 
 - [Mobile Computing](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/mobile-computing), Interaction Design Foundation.
 - [The Poetics of Augmented Space](https://brightspace.nyu.edu/d2l/le/lessons/344245/units/9590955), Lev Manovich, Journal of Visual Communication, 2006. (You can skip the "Electronic Vernacular" and "Learning from Prada" sections).
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Technical exercise: add three different pages to your app with the react router.
 
-#### Lecture
+### Lecture
 
 - History of mobile computing
 - Dynabook and educational media
 
-#### Technical
+### Technical
 
 - Media queries and responsive web design
 
 ***
 
-### Session 8
+## Session 8
 
 How do technological improvements affect the creation and archival of culture? How does infinite perfect reproducibility affect the status of the artwork? How can under-represented communities and narratives use those technologies to sustain their social and cultural histories at various scales? This session focuses on the fundamental shift that digital media brings in by making information reproducible at no cost, questioning notions of authorship, authenticity and originality.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*The Work of Art in the Age of Mechanical Reproduction*](https://web.mit.edu/allanmc/www/benjamin.pdf), Walter Benjamin, in Illuminations, edited by Hannah Arendt, 1969.
 - [*In Our Glory: Photography and Black life*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/bell_hooks_Art_on_my_mind_Photography_Black_Life.pdf), bell hooks, W.W. Norton, NY, 1995.
 
-##### Optional
+#### Optional
 
 - n/a
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Technical exercise: Make your website responsive by adding mobile styles.
 
-#### Lecture
+### Lecture
 
 - Originals and reproduction
 - Dominant media and underdog media
 
-#### Technical
+### Technical
 
 - Discussing the final project.
 
 ***
 
-### Session 9
+## Session 9
 
 This week focuses on the idea and the reality of what an “object” is. What are some of the visible properties of an object? What are the invisible ones? If objects also symbolize things beyond themselves, how can we use digital technology to bring those aspects to the forefront? We will make distinctions between object, artifact and tool.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [*Artefacts and the Meaning of Things*](https://brightspace.nyu.edu/d2l/le/lessons/344245/units/9590955), Daniel Miller, Routledge, 1994, pp. 96-147
 
-##### Optional
+#### Optional
 
 - [*A History of the amulet in ten objects*](https://journal.sciencemuseum.ac.uk/article/history-of-amulets/), Annie Thwaite, 2019
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Post three ideas for your final project on the [discussion topic](https://github.com/periode/augmenting-gallery/discussions/24). Come prepared to discuss them in class.
 
-#### Lecture
+### Lecture
 
 - The object, the art-object and the display.
 - Objects in anthropology.
 
-#### Technical
+### Technical
 
 - Displaying 3D objects in React.
 
 ***
 
-### Session 10
+## Session 10
 
 While an increasing number of artworks include a software component, the question of how to present and preserve them has proven to be complicated. How is the exhibition of a piece of software art faithful to its original intent and situation? What about cultural objects that were born online? This session looks at the cultural status of digital objects and connects it to the larger history of intangible heritage.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [Re-collecting the Museum](http://computationalculture.net/re-collecting-the-museum/), A. Dekker, Computational Culture, 2014.
 
-##### Optional
+#### Optional
 
 - [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in Digital Art, Thames and Hudson, 2007.
 - [*The Challenges of Preserving Digital Art*](https://artsandculture.google.com/story/jAWhVzI4SsOmJQ), V. Cerf, Google Arts & Culture, 2019.
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Write up a description of the field that you will be representing on your website (one per group). Post in on [the Discussions page](https://github.com/periode/augmenting-gallery/discussions/25).
 
-#### Lecture
+### Lecture
 
 - Preserving digital heritage and web archival
 - Using APIs
 
-#### Technical
+### Technical
 
 - Using APIs
 - Using Figma for wireframing
 
 ***
 
-### Session 11
+## Session 11
 
 This session focuses on the different types of interactivity which make a document dynamic, with a focus on the short term.
 
-#### Readings
+### Readings
 
-#### Required
+### Required
 
 - [*Situating Constructionism*](http://papert.org/articles/SituatingConstructionism.html), Seymour Papert and Idit Harel, 1985.
 
-##### Optional
+#### Optional
 
 - n/a
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Make an interactive prototype ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. Post your Figma link on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/26).
 
-#### Lecture
+### Lecture
 
 - Typologies of interactivity
 - Reactive documents
 
 
-#### Technical
+### Technical
 
 - using Hooks in React
 
 ***
 
-### Session 12
+## Session 12
 
 This session focuses on the different types of interactivity which make a document dynamic, with a focus on the long term.
 
-#### Readings
+### Readings
 
-##### Required
+#### Required
 
 - [The Humane Representation of Thought](https://vimeo.com/115154289), Brett Victor, 2014
 
-##### Optional
+#### Optional
 
 - n/a
 
-#### Homework
+### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
-#### Lecture
+### Lecture
 
 - Databases
 
-#### Technical
+### Technical
 
 - `sessionStorage`
 
 ***
 
-### Session 13
+## Session 13
 
 From the local computer to the world wide web. How does one publish online? How is it different from previous modes of publishing? What does it mean to “make public”? This session will look at the changes in the publishing industry, through the dual notions of platformization and open access.
 
-#### Readings
+### Readings
 
 - [Search, compile, publish: Towards a new artist’s web-to-print practice.](https://soulellis.com/writing/2013/05/search-compile-publish/), Paul Soulelis, 2013.
 
-#### Homework
+### Homework
 
 - Make progress on your final project and come ready to discuss it in class.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
-#### Lecture
+### Lecture
 
 - Publishing workflows
 - Making public
 
-#### Technical
+### Technical
 
 - using PagedJS to export a website to PDF
 
 ***
 
-### Session 14
+## Session 14
 
 This session is dedicated to putting the finishing touches on the final projects.
 
-#### Readings
+### Readings
 
 - none
 
-#### Homework
+### Homework
 
 - Make progress on your final project.
 
-#### Lecture
+### Lecture
 
 - none
 
-#### Technical
+### Technical
 
 - none
 
 ***
 
-### Session 15
+## Session 15
 
 This session will focus on the students presenting their work, and wrapping up the semester.
 
 **DUE - [FINAL PROJECT](https://github.com/periode/augmenting-gallery/wiki/Assignments#final-group-project---45)**
 
-#### Readings
+### Readings
 
 - none
 
-#### Homework
+### Homework
 
 - Finish your final project, and submit it [here](https://github.com/periode/augmenting-gallery/discussions/16)
 
-#### Lecture
+### Lecture
 
 - Final project presentations
 - End of semester reflection
 
-#### Technical
+### Technical
 
 - none
