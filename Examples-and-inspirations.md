@@ -73,5 +73,9 @@
 - [Annecy Paysages](https://www.annecy-paysages.com/en/home-page/), like the one above, but in the city of Annecy.
 - [X Museum](https://www.xmuseum.org/), online virtual chinese exhibition.
 - [Palestine Storytelling Map](https://palopenmaps.org/about)
-- [Rijksmuseum up close](https://www.rijksmuseum.nl/en/masterpieces-up-close), Masterpieces from home.
+- [Rijksmuseum up close](https://www.rijksmuseum.nl/en/masterpieces-up-close), Masterpieces up close.
 - [Interactive Museum of Jewish History](https://museum.yivo.org/)
+
+## Publishing houses
+
+- [Microcosm Publishing](https://microcosmpublishing.com/about), an indie publishing house from Portland, OR.
