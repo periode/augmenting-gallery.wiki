@@ -164,7 +164,7 @@ What is the difference between physical and digital writing? What are some simil
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
-- Technical exercise: Modify the `App.js` of your project to look like the landing page of your first assignment
+- Technical exercise: Modify the `App.js` of your project to look like the landing page of your plain HTML website
 
 ### Lecture
 
