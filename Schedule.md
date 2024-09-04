@@ -125,7 +125,7 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 #### Optional
 
 - [*The Anti-Mac Interface*](https://www.nngroup.com/articles/anti-mac-interface/), Jakob Nielsen, Nielsen Group, 1996.
-- [*Magic Ink*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Drucker_ReadingInterface.pdf), B. Victor, worrydream.com, 2013.
+- [*Magic Ink*](http://worrydream.com/MagicInk/), B. Victor, worrydream.com, 2013.
 
 ### Homework
 
