@@ -156,7 +156,7 @@ What is the difference between physical and digital writing? What are some simil
 
 #### Optional
 
-- [Computational Poetics](https://brightspace.nyu.edu/d2l/le/lessons/344245/units/9590955), D. Tennen, Stanford University press, 2017.
+- [Computational Poetics](https://github.com/periode/augmenting-gallery/blob/main/resources/readings/Tennen_PlainText_Introduction.pdf), D. Tennen, Stanford University press, 2017.
 - [*‘Electric Zine Maker’ Thrives as a Creative Open Source DIY Tool*](https://observer.com/2021/03/electric-zine-maker-diy-open-souce-tool/), N. Froio, observer.com, 2021.
 <!-- https://tc3.canopycanopycanopy.com/issues/9/contents/mao__king_kong__and_the_future_of_the_book -->
 
