@@ -99,7 +99,7 @@ What is culture? How does it circulate and how is it immobilized? How do network
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: Add a second page, some text and images to your website. Start thinking about what your website will be about.
+- Technical exercise: Add a second page, some text and images to your website. Start thinking about what your website will be about. Post a screenshot of the result on the [Technical Exercises page](https://github.com/periode/augmenting-gallery/discussions/27).
 
 ### Lecture
 
