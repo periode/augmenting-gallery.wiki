@@ -10,6 +10,7 @@
 ### Flexbox and layout
 
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) - how to lay out elements nicely
+- [An interactive guide to Flexbox](https://web.dev/learn/css/flexbox/) - by Google's web dev tutorials
 - [Positioning in CSS](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) - what the position attributes (`relative`, `absolute`, `static`, etc.) really work.
 
 ### Responsive design and media queries
