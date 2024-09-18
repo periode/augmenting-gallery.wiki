@@ -129,7 +129,7 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 
 ### Homework
 
-- Technical exercise: Add a simple JavaScript interaction on your website
+- Technical exercise: Update your CSS layout on your webpages, making sure that they look good. Update the CSS layout so that it also looks good on mobile. (see [how to view the mobile version on chrome](https://www.howtogeek.com/739812/how-to-view-mobile-websites-on-your-computer-in-chrome/))
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 ### Lecture
