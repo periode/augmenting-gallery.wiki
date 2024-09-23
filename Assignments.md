@@ -22,14 +22,18 @@ Participation includes (a) in-class presentation of readings, (b) posting your w
 Participation will be graded on two parts:
 
 1. Posting your weekly reading responses online.
-2. Giving a presentation of the weeks required and optional readings.
+2. Giving a presentation of the week's required and optional readings.
 
 For a successful presentation, you should:
 
-- read the readings (obvs), provide a short summary of each individual readings and how they articulate together.
-- highlight out some of the most interesting points, in your opinion, and whether or not you agree with them.
+- prepare a visual support for your presentation (slideshow/canva/figma/website/etc.) and try not to read from your notes.
+- make eye contact, speak slowly and take pauses between points ant themes.
+- read all of the readings, provide a short summary of each individual readings and, more importantly, touch on how they articulate together.
+- highlight out some of the points you find most interesting, and whether or not you agree with them.
 - bring in some examples to illustrate the points being made in the readings.
-- prepare at least three questions to open up for a class discussion
+- prepare at least three questions to open up for a class discussion, which you will be leading.
+
+The presentation should be between 15 and 20 minutes.
 
 ---
 
