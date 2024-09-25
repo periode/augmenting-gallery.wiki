@@ -163,8 +163,7 @@ What is the difference between physical and digital writing? What are some simil
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
-- Technical exercise: Modify the `App.js` of your project to look like the landing page of your plain HTML website
+- Technical exercise: Add some interaction to your website using Javascript (e.g. change a CSS style, reveal some text)
 
 ### Lecture
 
@@ -195,6 +194,7 @@ How does our constant access to everything across the globe change the concept o
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
 - Technical exercise: add two new components on your landing page, and pass them some data from the main page.
 
 ### Lecture
