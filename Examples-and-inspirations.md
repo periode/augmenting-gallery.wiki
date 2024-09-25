@@ -75,6 +75,7 @@
 - [Palestine Storytelling Map](https://palopenmaps.org/about)
 - [Rijksmuseum up close](https://www.rijksmuseum.nl/en/masterpieces-up-close), Masterpieces up close.
 - [Interactive Museum of Jewish History](https://museum.yivo.org/)
+- [World Museum of Playing Cards](https://www.wopc.co.uk)
 
 ## Publishing houses
 
