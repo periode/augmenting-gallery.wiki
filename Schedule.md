@@ -11,7 +11,7 @@
 - [3 - Cultural Artefacts](#session-3) - 18/09
 - [4 - Interaction Design](#session-4) - 25/09
 - [5 - Digital Writing](#session-5) - 02/10
-- [6 - Museums, Technology and Education](#session-6) - 09/10
+- [6 - Connected Writing](#session-6) - 09/10
 - [7 - Information Architectures](#session-7) - 16/10
 - [8 - Copying Media](#session-8) - 23/10
 - [9 - Mobile Computing](#session-9) - 29/11
