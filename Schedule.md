@@ -194,8 +194,8 @@ How does our constant access to everything across the globe change the concept o
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Read [*Getting Started with React*](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/React_getting_started)
-- Technical exercise: add two new components on your landing page, and pass them some data from the main page.
+- Read [*Getting Started with React*](https://react.dev/learn) up to, and including _Displaying Data_.
+- Technical exercise: complete the [Online React Exploration](https://github.com/periode/augmenting-gallery/discussions/28) by making your React website look like your HTML website. Post the results on the [discussion page](https://github.com/periode/augmenting-gallery/discussions/28).
 
 ### Lecture
 
@@ -205,6 +205,7 @@ How does our constant access to everything across the globe change the concept o
 ### Technical
 
 - Routing and Navigation in React
+- Passing data to components
 
 ***
 
@@ -226,7 +227,7 @@ What changes when we can move around with a computer? What are the pros and cons
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: add three different pages to your app with the react router.
+- Technical exercise: add three different pages to your app with the react router; within some of those pages, add at least two different components to your project, and pass some data to them.
 
 ### Lecture
 
