@@ -227,7 +227,7 @@ What changes when we can move around with a computer? What are the pros and cons
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: add three different pages to your app with the react router; within some of those pages, add at least two different components to your project, and pass some data to them.
+- Technical exercise: finish translating your website from Glitch to local React. Add at least __two__ different components to your project, and pass some data to them.
 
 ### Lecture
 
@@ -236,7 +236,7 @@ What changes when we can move around with a computer? What are the pros and cons
 
 ### Technical
 
-- Media queries and responsive web design
+- React Routing
 
 ***
 
