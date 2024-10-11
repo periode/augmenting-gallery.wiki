@@ -5,6 +5,7 @@
 ### General
 
 - [Tutorial on HTML and CSS](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) - recorded for the Comm Lab class at NYU Abu Dhabi
+- [HTML For People](https://htmlforpeople.com), a gentle introduction to HTML and CSS.
 - [Border CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/border) - how to style borders
 
 ### Flexbox and layout
