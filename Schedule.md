@@ -12,9 +12,9 @@
 - [4 - Interaction Design](#session-4) - 25/09
 - [5 - Digital Writing](#session-5) - 02/10
 - [6 - Connected Writing](#session-6) - 09/10
-- [7 - Information Architectures](#session-7) - 16/10
+- [7 - Mobile Computing](#session-7) - 16/10
 - [8 - Copying Media](#session-8) - 23/10
-- [9 - Mobile Computing](#session-9) - 29/11
+- [9 - Augmenting Objects](#session-9) - 30/10
 - [10 - Networked Media](#session-10) - 06/11
 - [11 - Augmenting Objects](#session-11) - 13/11
 - [12 - Born-digital artefacts](#session-12) - 20/11
