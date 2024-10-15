@@ -283,6 +283,7 @@ This week focuses on the idea and the reality of what an “object” is. What a
 
 #### Optional
 
+- [Radical Technologies](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 - [*A History of the amulet in ten objects*](https://journal.sciencemuseum.ac.uk/article/history-of-amulets/), Annie Thwaite, 2019
 
 ### Homework
