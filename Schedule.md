@@ -258,7 +258,7 @@ How do technological improvements affect the creation and archival of culture? H
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: Make your website responsive by adding mobile styles.
+- Technical exercise: Continue to re-create your website in React. Add a `react-router` (instructions [here](https://github.com/periode/augmenting-gallery/tree/main/code/fall_2024/session_7)) to add more pages. Come ready to show the website in class.
 
 ### Lecture
 
