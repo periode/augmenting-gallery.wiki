@@ -283,13 +283,14 @@ This week focuses on the idea and the reality of what an “object” is. What a
 
 #### Optional
 
-- [Radical Technologies](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
+- [*Radical Technologies*](https://github.com/periode/augmenting-gallery/blob/master/resources/readings/Greenfield_RadicalTechnologies.pdf), Adam Greenfield, Verso, 2017, pp.59-76.
 - [*A History of the amulet in ten objects*](https://journal.sciencemuseum.ac.uk/article/history-of-amulets/), Annie Thwaite, 2019
 
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Post three ideas for your final project on the [discussion topic](https://github.com/periode/augmenting-gallery/discussions/24). Come prepared to discuss them in class.
+- Upload your midterm website to the [Technical Exercises](https://github.com/periode/augmenting-gallery/discussions/27) discussion. You should create a `.zip` archive of the folder including at least the `src` folder and the `package.json` file. __Delete the node_modules folder before you create the archive!__ The `node_modules` folder can be recreated from the `package.json`.
+- Post two ideas for your final project on the [discussion topic](https://github.com/periode/augmenting-gallery/discussions/25). Come prepared to discuss them in class.
 
 ### Lecture
 
