@@ -279,7 +279,7 @@ This week focuses on the idea and the reality of what an “object” is. What a
 
 #### Required
 
-- [*Artefacts and the Meaning of Things*](https://brightspace.nyu.edu/d2l/le/lessons/344245/units/9590955), Daniel Miller, Routledge, 1994, pp. 96-147
+- [*Artefacts and the Meaning of Things*](https://github.com/periode/augmenting-gallery/blob/main/resources/readings/Miller_Artefacts.pdf), Daniel Miller, Routledge, 1994, pp. 96-147
 
 #### Optional
 
