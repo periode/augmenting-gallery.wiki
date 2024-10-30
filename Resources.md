@@ -39,12 +39,13 @@ That's it! The project is created inside the folder NAME_OF_PROJECT. To __run an
 2. `npm install` (which should install all plugins needed)
 3. `npm run dev` which will start the React server!
 
-### External tutorials
+### Tutorials
 
 - [React Tutorials](https://react.dev/learn)
 - [React Documentation](https://react.dev/learn/start-a-new-react-project) - general tutorials
 - [Download NodeJS](https://nodejs.org/en/download)
 - [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project
+- [Displaying inputs in React](https://react.dev/reference/react-dom/components/input)
 - [React Router](https://reactrouter.com/en/main/start/tutorial) - how to make links in react
 - [React Leaflet](https://react-leaflet.js.org/docs/start-introduction/) - making maps in react
 - [Preparing the Leaflet CSS, JS and HTML](https://leafletjs.com/examples/quick-start/)
