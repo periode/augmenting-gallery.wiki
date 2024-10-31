@@ -321,7 +321,8 @@ While an increasing number of artworks include a software component, the questio
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Write up a description of the field that you will be representing on your website (one per group). Post in on [the Discussions page](https://github.com/periode/augmenting-gallery/discussions/25).
+- Make a mindmap of the domain/culture that you will be representing on your website (one per group). Post in on [the Discussions page](https://github.com/periode/augmenting-gallery/discussions/25).
+- Make an interactive prototype ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. Post your Figma link on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/26).
 
 ### Lecture
 
@@ -352,7 +353,6 @@ This session focuses on the different types of interactivity which make a docume
 ### Homework
 
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Make an interactive prototype ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. Post your Figma link on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/26).
 
 ### Lecture
 
