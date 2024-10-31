@@ -1,5 +1,11 @@
 # Technical Resources
 
+## Wireframes
+
+- [What is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)
+- [How to create a wireframe - Sketch](https://www.sketch.com/blog/how-to-create-a-wireframe/)
+- [How to wireframe - Figma](https://www.figma.com/blog/how-to-wireframe/)
+
 ## HTML & CSS
 
 ### General
@@ -46,6 +52,7 @@ That's it! The project is created inside the folder NAME_OF_PROJECT. To __run an
 - [Download NodeJS](https://nodejs.org/en/download)
 - [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project
 - [Displaying inputs in React](https://react.dev/reference/react-dom/components/input)
+- [useState and variables in React](https://react.dev/learn/state-a-components-memory
 - [React Router](https://reactrouter.com/en/main/start/tutorial) - how to make links in react
 - [React Leaflet](https://react-leaflet.js.org/docs/start-introduction/) - making maps in react
 - [Preparing the Leaflet CSS, JS and HTML](https://leafletjs.com/examples/quick-start/)
