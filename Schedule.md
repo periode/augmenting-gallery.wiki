@@ -311,11 +311,11 @@ While an increasing number of artworks include a software component, the questio
 
 #### Required
 
-- [Re-collecting the Museum](http://computationalculture.net/re-collecting-the-museum/), A. Dekker, Computational Culture, 2014.
+- [*The internet will not remember you: curation of autobiographical online materials in Russia in Spring 2022*](https://www.cambridge.org/core/journals/memory-mind-and-media/article/internet-will-not-remember-you-curation-of-autobiographical-online-materials-in-russia-in-spring-2022/823DC56A96477049FA82707C5680C35A). Anya Shchetvina, 2024.
 
 #### Optional
 
-- [*Presenting and Preserving New Media*](http://www.neme.org/texts/preserving-new-media), Christiane Paul in Digital Art, Thames and Hudson, 2007.
+- [*Digital Social Memory and the Case of the Online Archive of Internet Art*](http://www.newcriticals.com/digital-social-memory-and-the-case-of-the-online-archive-of-internet-art), Lozana Rossenova, New Criticals, 2017.
 - [*The Challenges of Preserving Digital Art*](https://artsandculture.google.com/story/jAWhVzI4SsOmJQ), V. Cerf, Google Arts & Culture, 2019.
 
 ### Homework
