@@ -28,6 +28,8 @@
 
 ## React
 
+- [React in 100 seconds](https://www.youtube.com/watch?v=Tn6-PIqc4UM)
+
 ### Installing and running React
 
 These following steps should only be done once, when you want to __create a new project__.
