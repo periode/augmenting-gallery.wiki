@@ -352,12 +352,12 @@ This session focuses on the different types of interactivity which make a docume
 
 ### Homework
 
+- Make progress on your final project. Come ready to discuss it in class.
 - Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 
 ### Lecture
 
 - Typologies of interactivity
-- Reactive documents
 
 
 ### Technical
