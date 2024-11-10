@@ -16,9 +16,9 @@
 - [8 - Copying Media](#session-8) - 23/10
 - [9 - Augmenting Objects](#session-9) - 30/10
 - [10 - Networked Media](#session-10) - 06/11
-- [11 - Augmenting Objects](#session-11) - 13/11
-- [12 - Born-digital artefacts](#session-12) - 20/11
-- [13 - Galleries and the Digital](#session-13) - 27/11
+- [11 - Learning Styles](#session-11) - 13/11
+- [12 - Dynamic Documents](#session-12) - 20/11
+- [13 - Publishing](#session-13) - 27/11
 - [14 - Work Session](#session-14) - 4/12
 - [15 - Final Presentations](#session-15) - 11/12
 
@@ -348,7 +348,7 @@ This session focuses on the different types of interactivity which make a docume
 
 #### Optional
 
-- n/a
+- [*The ignorant art-museum: beyond meaning-making*](https://github.com/periode/augmenting-gallery/blob/main/resources/readings/Sitzia_IgnorantArtMuseum.pdf), Emilie Sitzia, International Journal of Lifelong Education, 2018.
 
 ### Homework
 
