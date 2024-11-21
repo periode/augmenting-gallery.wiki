@@ -6,21 +6,21 @@
 
 # Table of contents
 
-- [1 - Introduction](#session-1) - 04/09
-- [2 - Augmenting Technologies](#session-2) - 11/09
-- [3 - Cultural Artefacts](#session-3) - 18/09
-- [4 - Interaction Design](#session-4) - 25/09
-- [5 - Digital Writing](#session-5) - 02/10
-- [6 - Connected Writing](#session-6) - 09/10
-- [7 - Mobile Computing](#session-7) - 16/10
-- [8 - Copying Media](#session-8) - 23/10
-- [9 - Augmenting Objects](#session-9) - 30/10
-- [10 - Networked Media](#session-10) - 06/11
-- [11 - Learning Styles](#session-11) - 13/11
-- [12 - Dynamic Documents](#session-12) - 20/11
-- [13 - Publishing](#session-13) - 27/11
-- [14 - Work Session](#session-14) - 4/12
-- [15 - Final Presentations](#session-15) - 11/12
+- [1 - Introduction](#session-1) - 22/01
+- [2 - Augmenting Technologies](#session-2) - 29/01
+- [3 - Cultural Artefacts](#session-3) - 05/02
+- [4 - Interaction Design](#session-4) - 12/02
+- [5 - Digital Writing](#session-5) - 19/02
+- [6 - Connected Writing](#session-6) - 26/02
+- [7 - Mobile Computing](#session-7) - 05/03
+- [8 - Copying Media](#session-8) - 12/03
+- [9 - Augmenting Objects](#session-9) - 19/03
+- [10 - Networked Media](#session-10) - 02/04
+- [11 - Learning Styles](#session-11) - 09/04
+- [12 - Dynamic Documents](#session-12) - 16/04
+- [13 - Publishing](#session-13) - 23/04
+- [14 - Work Session](#session-14) - 30/04
+- [15 - Final Presentations](#session-15) - 07/05
 
 ***
 
