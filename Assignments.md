@@ -45,9 +45,15 @@ Due on the last session (Wednesday, 11 December) - Develop a web app that asks a
 - A presentation to be shown on **the day of the presentation** (15%)
 - A short write-up explaining what you did, how you did it, and why. (15%)
 
+### Presentation day
+
+- 20 minutes presentation maximum, followed by questions
+- discuss __what__ you did, __why__ and __how__, as well as some of the concepts you drew on from the class.
+- demonstrate your website
+
 ### Submission
 
-Post a documentation on [the discussions post](https://github.com/periode/augmenting-gallery/discussions/16), including a short description of the project, the documentation video and the screenshots.
+Post a documentation on [the discussions post](https://github.com/periode/augmenting-gallery/discussions/16), including a 750 word description of the project, and your Glitch URL (if you haven't done your website on Glitch, include a zip file with the source code)
 
 ### Grading rubric
 
