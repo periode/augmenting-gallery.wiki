@@ -17,16 +17,23 @@ During the first part of the semester, you will complete weekly short technical 
 
 ## Participation - 20%
 
-Participation includes (a) in-class presentation of readings, (b) posting your weekly reading responses online, and (c) contributing to the class resources — whether by finding current exhibitions and cultural events, or innovative web- or mobile-based projects not mentioned during class, and sharing them with your instructor and classmates.
+Participation includes (a) in-class presentation of readings, (b) developing your weekly reading websites, and (c) contributing to the class resources — whether by finding current exhibitions and cultural events, or innovative web- or mobile-based projects not mentioned during class, and sharing them with your instructor and classmates.
 
 Participation will be graded on two parts:
 
-1. Posting your weekly reading responses online.
-2. Giving a presentation of the week's required and optional readings.
+1. Making a weekly website to post your reading responses.
+2. Once per semester, giving a presentation of a week's required and optional readings.
+
+For reading webpages, you should:
+
+- create a new page on your Glitch website.
+- add a link from your home page to your new response page.
+- write the content and styling markup according to the week's prompts.
+- write a few paragraphs for the required reading of the week. what did you think? what did you agree with? what did you disagree with? are there any things that resonate with something you've read previously? are there anythings that you feel have been overlooked?
 
 For a successful presentation, you should:
 
-- prepare a visual support for your presentation (slideshow/canva/figma/website/etc.) and try not to read from your notes.
+- prepare a visual support for your presentation (slideshow/canva/figma/website/etc.) and do not to read from your notes.
 - make eye contact, speak slowly and take pauses between points ant themes.
 - read all of the readings, provide a short summary of each individual readings and, more importantly, touch on how they articulate together.
 - highlight out some of the points you find most interesting, and whether or not you agree with them.
