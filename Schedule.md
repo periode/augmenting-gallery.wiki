@@ -67,8 +67,7 @@ What were the visions of early computer pioneers as they developed new technolog
 ### Homework
 
 - Take a look at the [Readings Presentation](https://github.com/periode/augmenting-gallery/discussions/14) page. Write a comment with one or two choices for which week you'd like to present the readings.
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit).
-- Technical Exercise: Create a new HTML page, including at least one heading, one [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a), one paragraph and one image. Check our the [video tutorial](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) if needed. Post a screenshot of the result on the [Technical Exercises page](https://github.com/periode/augmenting-gallery/discussions/27).
+- Post a link to your Glitch website on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/30). It should include at least one heading, one [link](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a), one paragraph and one image. Check our the [video tutorial](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) if needed.
 
 ### Lecture
 
@@ -98,8 +97,7 @@ What is culture? How does it circulate and how is it immobilized? How do network
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: Add a second page, some text and images to your website. Start thinking about what your website will be about. Post a screenshot of the result on the [Technical Exercises page](https://github.com/periode/augmenting-gallery/discussions/27).
+- Write your reading response on a new page on your website. Add some images, and use `flexbox` to lay them out nicely. Add some `margin` and `padding` to organize white space. Make sure the layout is responsive on mobile, using `media-query` (see [how to view the mobile version on chrome](https://www.howtogeek.com/739812/how-to-view-mobile-websites-on-your-computer-in-chrome/))
 
 ### Lecture
 
@@ -129,8 +127,7 @@ How do we shape a dynamic system to give meaning and agency to a reader? What ki
 
 ### Homework
 
-- Technical exercise: Update your CSS layout on your webpages, making sure that they look good. Update the CSS layout so that it also looks good on mobile. (see [how to view the mobile version on chrome](https://www.howtogeek.com/739812/how-to-view-mobile-websites-on-your-computer-in-chrome/))
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write your reading response on a new page on your website. Add __two__ different interactions with JavaScript.
 
 ### Lecture
 
@@ -162,8 +159,8 @@ What is the difference between physical and digital writing? What are some simil
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: Add some interaction to your website using Javascript (e.g. change a CSS style, reveal some text)
+- Create a new Glitch website as a React template, and post the link on [the discussions page](https://github.com/periode/augmenting-gallery/discussions/30).
+- Post your reading response on your main React webpage, modifying the styles.
 
 ### Lecture
 
@@ -193,9 +190,8 @@ How does our constant access to everything across the globe change the concept o
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
 - Read [*Getting Started with React*](https://react.dev/learn) up to, and including _Displaying Data_.
-- Technical exercise: complete the [Online React Exploration](https://github.com/periode/augmenting-gallery/discussions/28) by making your React website look like your HTML website. Post the results on the [discussion page](https://github.com/periode/augmenting-gallery/discussions/28).
+- Create a new component for this week's reading response. Display it on another page using the React routing mechanism.
 
 ### Lecture
 
@@ -205,7 +201,6 @@ How does our constant access to everything across the globe change the concept o
 ### Technical
 
 - Routing and Navigation in React
-- Passing data to components
 
 ***
 
@@ -226,8 +221,7 @@ What changes when we can move around with a computer? What are the pros and cons
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: finish translating your website from Glitch to local React. Add at least __two__ different components to your project, and pass some data to them.
+- Modify your reading response component to accept a `title` prop. Add a page to your website where you display all of your responses so far, including the one for this week.
 
 ### Lecture
 
@@ -236,7 +230,7 @@ What changes when we can move around with a computer? What are the pros and cons
 
 ### Technical
 
-- React Routing
+- Passing data to components
 
 ***
 
@@ -257,8 +251,7 @@ How do technological improvements affect the creation and archival of culture? H
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Technical exercise: Continue to re-create your website in React. Add a `react-router` (instructions [here](https://github.com/periode/augmenting-gallery/tree/main/code/fall_2024/session_7)) to add more pages. Come ready to show the website in class.
+- Write your reading response on your Glitch website. Add some JS interactivity.
 
 ### Lecture
 
@@ -288,8 +281,7 @@ This week focuses on the idea and the reality of what an “object” is. What a
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
-- Upload your midterm website to the [Technical Exercises](https://github.com/periode/augmenting-gallery/discussions/27) discussion. You should create a `.zip` archive of the folder including at least the `src` folder and the `package.json` file. __Delete the node_modules folder before you create the archive!__ The `node_modules` folder can be recreated from the `package.json`.
+- Write your reading response on your Glitch website.
 - Post two ideas for your final project on the [discussion topic](https://github.com/periode/augmenting-gallery/discussions/25). Come prepared to discuss them in class.
 
 ### Lecture
@@ -320,7 +312,7 @@ While an increasing number of artworks include a software component, the questio
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write your reading response on your Glitch website.
 - Make a mindmap of the domain/culture that you will be representing on your website (one per group). Post in on [the Discussions page](https://github.com/periode/augmenting-gallery/discussions/29).
 - Make an interactive prototype ([what is a wireframe?](https://balsamiq.com/learn/articles/what-are-wireframes/)), sketching out what your final project will look like. Post your Figma link on the [discussions page](https://github.com/periode/augmenting-gallery/discussions/26).
 
@@ -353,7 +345,7 @@ This session focuses on the different types of interactivity which make a docume
 ### Homework
 
 - Make progress on your final project. Come ready to discuss it in class.
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write your reading response on your Glitch website.
 
 ### Lecture
 
@@ -382,7 +374,7 @@ This session focuses on the different types of interactivity which make a docume
 
 ### Homework
 
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write your reading response on your Glitch website.
 
 ### Lecture
 
@@ -405,7 +397,7 @@ From the local computer to the world wide web. How does one publish online? How 
 ### Homework
 
 - Make progress on your final project and come ready to discuss it in class.
-- Write your reading response on [the google doc](https://docs.google.com/document/d/19O5APFD5MY0V1XnC5E1Tnmj7SruoFlYZvyfi2WH4gkc/edit?usp=sharing).
+- Write your reading response on your Glitch website.
 
 ### Lecture
 
