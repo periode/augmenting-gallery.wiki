@@ -2,29 +2,28 @@
 
 ## Technical Exercises (35%)
 
-During the first part of the semester, you will complete weekly short technical exercises in order to develop familiarity with the web design and development workflow from webpage to mobile application. Each week, the technical exercise due for the following week will be described at the end of the class, and each assignment builds on the previous one, ensuring that students master each skill at each level. Students are expected to submit the result of their technical exercise before class, and to be able to present their progress each week to the class.
+You will complete weekly technical exercises for the first nine weeks of class, to develop familiarity with web design and development workflow from webpage to mobile application. Each week, you will create a new webpage to host your reading response for that week. Each week, the technical exercise will include some special prompts, which will be described at the end of the class, and each assignment builds on the previous one, ensuring that students master each skill at each level. Students are expected to submit the result of their technical exercise before class since it is part, and to be able to present their progress each week to the class.
 
 ### Submission
 
-1. Write a short post about what you did, how you did it, and why you did it (max. 1 paragraph).
-2. Include at least one static image and one video.
-3. Include a link to a zip file containing your whole code project on Google Drive, with the sharing settings set to: **Anyone at New York University can view**.
-4. Post it on the appropriate [Discussions](https://github.com/periode/augmenting-gallery/discussions/27) post.
+All technical exercises will be part of the Glitch website you will be creating on the first session of class, and which will be listed on [the discussions page](https://github.com/periode/augmenting-gallery/discussions/30).
 
-**Late submission will ensure a grade deduction of 5% per day after the submission deadline**. If you're stuck doing the assignment, here are two pro tips: don't start at the last minute, and reach out (also if you need an extension)!
+See the section below for more details.
+
+**Late submission will ensure a grade deduction of 5% per day after the submission deadline**. If you're stuck doing the assignment, here are two pro tips: don't start at the last minute, and reach out (also if you need an extension; extensions will not be granted less than 24 hours before the due date)!
 
 ---
 
 ## Participation - 20%
 
-Participation includes (a) in-class presentation of readings, (b) developing your weekly reading websites, and (c) contributing to the class resources — whether by finding current exhibitions and cultural events, or innovative web- or mobile-based projects not mentioned during class, and sharing them with your instructor and classmates.
+Participation includes (a) in-class presentation of readings, (b) writing a weekly response to the required readings on your Glitch websites, and (c) contributing to the class resources — whether by finding current exhibitions and cultural events, or innovative web- or mobile-based projects not mentioned during class, and sharing them with your instructor and classmates.
 
 Participation will be graded on two parts:
 
 1. Making a weekly website to post your reading responses.
 2. Once per semester, giving a presentation of a week's required and optional readings.
 
-For reading webpages, you should:
+For reading responses, you should:
 
 - create a new page on your Glitch website.
 - add a link from your home page to your new response page.
