@@ -1,4 +1,4 @@
-# [Full Syllabus](https://docs.google.com/document/d/1rbdARlNkoG2mAd_A_LZ5eQBeBHzAG1drYSUhvHeEi8E/)
+# The full schedule is on [the syllabus doc](https://docs.google.com/document/d/1rbdARlNkoG2mAd_A_LZ5eQBeBHzAG1drYSUhvHeEi8E/)
 
 Some notes:
 
