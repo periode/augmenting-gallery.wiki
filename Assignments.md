@@ -23,14 +23,14 @@ Participation will be graded on two parts:
 1. Making a weekly website to post your reading responses.
 2. Once per semester, giving a presentation of a week's required and optional readings.
 
-For reading responses, you should:
+For __reading responses__, you should:
 
 - create a new page on your Glitch website.
 - add a link from your home page to your new response page.
 - write the content and styling markup according to the week's prompts.
 - write a few paragraphs for the required reading of the week. what did you think? what did you agree with? what did you disagree with? are there any things that resonate with something you've read previously? are there anythings that you feel have been overlooked?
 
-For a successful presentation, you should:
+For a successful __presentation__, you should:
 
 - prepare a visual support for your presentation (slideshow/canva/figma/website/etc.) and do not to read from your notes.
 - make eye contact with your audience, speak slowly and take pauses between points and themes.
