@@ -10,9 +10,10 @@
 
 ### General
 
+- Videos on [what makes up a website](https://www.youtube.com/watch?v=vzdA66d6xDs) and [where are websites stored](https://www.youtube.com/watch?v=QXnxvZOhswA).
 - [Tutorial on HTML and CSS](https://www.youtube.com/watch?v=STPUv_f1IIw&list=PLyQtZRmg0ogeK2CitMK4fiQa8228_rxiV&index=3) - recorded for the Comm Lab class at NYU Abu Dhabi
 - [HTML For People](https://htmlforpeople.com), a gentle introduction to HTML and CSS.
-- [Border CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/border) - how to style borders
+- [Basic HTML Syntax](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax), a good foundation for how to write HTML.
 
 ### Flexbox and layout
 
