@@ -14,4 +14,4 @@ If you have questions about the class or your assignments, feel free to reach ou
 
 ## Glitch website
 
-Here is the link of the website that Pierre uses for tech demos in class: [augmenting-gallery-s25.glitch.me](https://augmenting-gallery-s25.glitch.me).
+Here is the link of the website that Pierre uses for tech demos in class: [augmenting-gallery-s25.glitch.me](https://glitch.com/edit/#!/augmenting-gallery-s25).
