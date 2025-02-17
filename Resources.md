@@ -31,7 +31,7 @@
 
 - [React in 100 seconds](https://www.youtube.com/watch?v=Tn6-PIqc4UM)
 
-### Installing and running React
+<!-- ### Installing and running React
 
 These following steps should only be done once, when you want to __create a new project__.
 
@@ -48,14 +48,16 @@ That's it! The project is created inside the folder NAME_OF_PROJECT. To __run an
 2. `npm install` (which should install all plugins needed)
 3. `npm run dev` which will start the React server!
 
+-->
+
 ### Tutorials
 
 - [React Tutorials](https://react.dev/learn)
 - [React Documentation](https://react.dev/learn/start-a-new-react-project) - general tutorials
-- [Download NodeJS](https://nodejs.org/en/download)
-- [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project
+- [What is a React Component?](https://www.youtube.com/watch?v=d5ooYpXioqE)
+<!-- - [Create a new react app](https://create-react-app.dev/docs/getting-started/) - how to create a new react project -->
 - [Displaying inputs in React](https://react.dev/reference/react-dom/components/input)
-- [useState and variables in React](https://react.dev/learn/state-a-components-memory
+- [useState and variables in React](https://react.dev/learn/state-a-components-memory), how to store things in React
 - [React Router](https://reactrouter.com/en/main/start/tutorial) - how to make links in react
 - [React Leaflet](https://react-leaflet.js.org/docs/start-introduction/) - making maps in react
 - [Preparing the Leaflet CSS, JS and HTML](https://leafletjs.com/examples/quick-start/)
