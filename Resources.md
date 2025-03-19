@@ -65,3 +65,7 @@ That's it! The project is created inside the folder NAME_OF_PROJECT. To __run an
 ## React Native
 
 - [Setting up a project](https://reactnative.dev/docs/environment-setup)
+
+### 3D models
+
+- [Creazilla](https://creazilla.com/section/3d-model)
