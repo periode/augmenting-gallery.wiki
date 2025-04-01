@@ -36,7 +36,7 @@
 - [handprint](https://www.handprint.com/HP/WCL/water.html), a digital book about watercolors
 - [shenyue and mingtang](https://www.chaz.org/Arch/China/Architecture/Mingtang.html), an amateur archive of classical chinese urbanism
 - [developh](https://developh.org/library/), a collection of readings for trans-disciplinary Filipino technologists
-- [UNESCO languages](https://en.wal.unesco.org/discover/languages), a collection of all languages
+- [UNESCO languages](https://en.wal.unesco.org/discover/languages), a collection of all languages vs. [WikiTongues](https://wikitongues.org)
 - [The Library of Missing Datasets](https://mimionuoha.com/the-library-of-missing-datasets), a project on archiving what is usually overlooked.
 
 
