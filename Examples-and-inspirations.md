@@ -3,6 +3,7 @@
 ## Digital collections
 
 - [Owned By Others](https://ownedbyothers.org/), a guide to art installations in Berlin
+- [Digital Archives of Artist Publishing](https://daap.network/about), an archive of unique publications
 - [A Digital Tale of the Nakba](https://today.visualizingpalestine.org/), a guide to the histories of displaced Palestinians
 - [Xenodatasets](https://www.xenovisualstudies.com/), a database of Weird images for machine learning.
 - [Air Pressure](https://www.airpressure.info/), a multimedia archive of airspace violations in Lebanon
