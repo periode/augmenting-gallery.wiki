@@ -2,7 +2,7 @@
 
 ## Class resources
 
-- The weekly schedule can be found on the [Syllabus](https://docs.google.com/document/d/1rbdARlNkoG2mAd_A_LZ5eQBeBHzAG1drYSUhvHeEi8E/).
+- The weekly schedule can be found on the [Syllabus](https://docs.google.com/document/d/1QbwqXRs4R_xe0B1htI9Vn7Oi-mRc9S8sEbwnCixmUY0).
 - [Assignments](https://github.com/periode/augmenting-gallery/wiki/Assignments) - description of all the assessment components of the class, including how to submit each assignment.
 - [Resources](https://github.com/periode/augmenting-gallery/wiki/Resources) - miscellaneous links focusing on mobile application development, digital culture,  tutorials and assets lists. Check it out for productive procrastination!
 - [Examples and Inspirations](https://github.com/periode/augmenting-gallery/wiki/Examples-and-inspirations), cool websites that deal with archiving and presenting some kind of art and/or some kind of culture.
